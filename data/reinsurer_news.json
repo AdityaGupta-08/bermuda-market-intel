@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:34:28Z",
+  "updated": "2026-11-28T23:42:46Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 10,
       "error": null
     },
     {
@@ -154,7 +154,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
       "source": "Yahoo! Finance Canada",
       "feed": "Google News: RGA",
-      "date": "2026-11-27T04:37:26Z",
+      "date": "2026-11-27T18:23:26Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -225,7 +225,7 @@
       "title": "AM Best Affirms Global Atlantic Group Ratings",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkVDcW8yclNsMGVyQnRjZVBsQnhpckpVenc5bnFGNFhwcWU2OEZLWGxIU3JGd0MtcW1ubkQzWHZpNkNpZEdWYzdYX05ZRVl3QVFnc0xobnNCZWdIU2dhREVRUFZDdWRibDZJTkNsV1JnUVB5S2Zva1NZVGs3VmhVNmFIVGlrQ3VscjdpMjVzTQ?oc=5",
       "source": "Wisevoter",
-      "feed": "Google News: Fortitude Re",
+      "feed": "Google News: Global Atlantic",
       "date": "2026-11-20T23:51:40Z",
       "summary": "",
       "companies": [

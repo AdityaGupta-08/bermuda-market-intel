@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:29:50.647753Z",
+  "updated": "2026-11-29T17:53:58.761395Z",
   "countries": {
     "us": {
       "series": "CPIAUCSL",
@@ -45,5 +45,5 @@
       "source": "OECD SDMX (FRED series discontinued)"
     }
   },
-  "_fetched": "2026-11-29T07:29:50.647756Z"
+  "_fetched": "2026-11-29T17:53:58.761398Z"
 }

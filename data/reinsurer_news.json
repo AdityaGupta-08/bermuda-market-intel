@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:30:14Z",
+  "updated": "2026-11-29T17:54:21Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -473,18 +473,6 @@
       ]
     },
     {
-      "id": "b1463ef87ff9",
-      "title": "Global Atlantic Expands Retirement Income Suite with the Introduction of ForeIncome Flex",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWJkSTZrdUg2S0JmQmRsZlpmQi1LYUtfUlQ5WTZjVk1GX0d5MmxjcTFoVHNxR0d6djE1OVMtb0RMMTg1SGIxeFA5QlhoVjhzQ240bWxoN0JXNGUxYkFDd2ExZnVSQjM4Y0J4V3IwaWRSU0ZnSGlDUjNXZlpQaTdxT2JWLVQ4SFRocGNqb1JTUTQ1MkZma0Z5SEE4QTEtNGItU2JCbHU5M0JDYm9CZUpKenVZWlZfMDdOZ0tPYVZfeENDdURJN2F2Y1VrN0ZXSFNSS2sxYXRZOVlMMjNkRmc?oc=5",
-      "source": "Business Wire",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-16T12:00:00Z",
-      "summary": "",
-      "companies": [
-        "Global Atlantic"
-      ]
-    },
-    {
       "id": "387a36594988",
       "title": "Reinsurance Group Of America (RGA), Why Is The Market Paying Closer Attention?",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVRaU1g4QmhVUlp3ZXlmQmlMeHNYTm9LSFRqSmptWmZVM0dIU1QzbTlZMTNSYnpmQjd1WDFvTHYzd29KRlVySGxRbm0xd1l0Y2hMTGFucWJXVTZEN0F0SkxxNFl3RVI0cW1OUGV2RzIwYmE4VFdZbC1ISkhNN2tFWW4wRXlUTG5lWlBsdU0yMkZDU1Q1OFJMNzdnSDZob1JKcUgzTlI5WHFtT21ZMFUyMnNwRGxGTllpX1d1T1FSTW1icUxBeXd6Si05TVF5YWNndV9lUHFSUldBN0IwMkHSAeMBQVVfeXFMUFJ5d0ZuUmZ0N1lpNW1TdmxHYTBwbndkWW9wQUFpeTVMZHhwbmw4eHZPbmpZTEZqTGZQSGF6d2s2UVBnWkR4UTF3S3V6NW1IajVTMk5Makhjb2R6Rms2RGVRTzRYZ29RQVdSNUdlUjNyZUlJcUFHM3FWY000U2tYUXJFNVlYRVJPY25YbFVhTlVmbjNFWlI4OFBGcXBTdmJCcG93YVUyOENJZkVwX21Zd2lUMGIxci1IeGxfUmV4RVppU2hqRjJIYVRqcnZwRkVTMU9hOWlaZzlyMXNiSnF2VllRek0?oc=5",
@@ -506,6 +494,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "b1463ef87ff9",
+      "title": "Global Atlantic Expands Retirement Income Suite with the Introduction of ForeIncome Flex",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWJkSTZrdUg2S0JmQmRsZlpmQi1LYUtfUlQ5WTZjVk1GX0d5MmxjcTFoVHNxR0d6djE1OVMtb0RMMTg1SGIxeFA5QlhoVjhzQ240bWxoN0JXNGUxYkFDd2ExZnVSQjM4Y0J4V3IwaWRSU0ZnSGlDUjNXZlpQaTdxT2JWLVQ4SFRocGNqb1JTUTQ1MkZma0Z5SEE4QTEtNGItU2JCbHU5M0JDYm9CZUpKenVZWlZfMDdOZ0tPYVZfeENDdURJN2F2Y1VrN0ZXSFNSS2sxYXRZOVlMMjNkRmc?oc=5",
+      "source": "Business Wire",
+      "feed": "Google News: Global Atlantic",
+      "date": "2026-11-16T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Global Atlantic"
       ]
     },
     {
@@ -1919,30 +1919,6 @@
       "source": "Yahoo Finance Australia",
       "feed": "Google News: RGA",
       "date": "2026-10-17T21:45:12Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "53a46545e2b1",
-      "title": "J.P. Morgan Maintains Reinsurance Group of America(RGA.US) With Buy Rating, Raises Target Price to $297",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNU1BVE1RQlY0c212OFg5Mk95ZHZlWUg5NzFjdk9RcXpueHRITGVuaE84T3ZvVUFDN0x2d2VHZEpQRFRMSzA2YWhfTm5lTkhKai1NWmtHVkFhM2hqdFg0a0VocWUtMi12YjR2aDdfUWdFcDA0MlhHYUdjZnIxaHlOLUhYakdPd2t1Mm94djhVRVpUcldiaElsTU9xWVU4NVAyanRPLXgydGIzbUE?oc=5",
-      "source": "Moomoo",
-      "feed": "Google News: RGA",
-      "date": "2026-10-15T12:34:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "2fdc1c528866",
-      "title": "Wells Fargo Maintains Reinsurance Group of America(RGA.US) With Buy Rating, Raises Target Price to $292",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2dGN01KY3Q2VDNoMFhLY2QzaUZxRlpuR29yYlJEWVp5M0xsdi1FT3JmbDhwekY1REF0RlkwejdpYXNxMmx1SzF2UmtMVG14aTVGZEJpS3RaMDR6NkZjRzRpR290ZnZFS0UtUkQ1cnAwRkk3LXp1SU5zQVVUZXIyYmZZYV85Z2UzaTlseVZmSkFZdmVubFg2cko3QW9wNEhyOGVqTU1YdDhCOVh6aXc?oc=5",
-      "source": "Moomoo",
-      "feed": "Google News: RGA",
-      "date": "2026-10-15T11:41:35Z",
       "summary": "",
       "companies": [
         "RGA"

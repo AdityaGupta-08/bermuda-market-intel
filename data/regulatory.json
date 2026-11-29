@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:42:44Z",
+  "updated": "2026-11-29T07:30:12Z",
   "naic": [
     {
       "id": "a9eb547b39ad",
@@ -553,7 +553,7 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWE14cXQtaTMwSDZrRTRQZ1BVaGlmMUl6VWUtNklIZkxDd0hSbnBfNEoxTzc0VFl2dnYtakFwek9YcEdmZ0lQUEVCdWdGSjlHWUQ1NHh6OWxUU3NjWXF0SV9NZUljVW1QLW81UmRWeEtrSmJCLW1ISzk1OXZST3ZVOWZEWGZqLXdGUmNLeE9IQkk?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0aa7041fb4b7",
@@ -563,7 +563,7 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVlRZl94VmR2UmFPeE85TFQyQXhPaklEelRwQmRkTnFmMG8wWEk0TVdRREF3TGx1ejZuNnIwdUxVM2pYZm53QmZrTWpTZmRGTGhQc3ptRE8zRE1EVnMwck5abzlRaEtDYW9PMzBvQ0ZyZ0Fxd2x6LThvTUpxSy1yOU16Tl9pd2paTGR1Vm5UWWxMUWZrNlYzdmkwclJLT1E?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "15368dcc13e7",
@@ -656,6 +656,16 @@
       "isNew": false
     },
     {
+      "id": "19e52e2060af",
+      "title": "Cayman Islands Digital Assets - October 2026 Update",
+      "date": "2026-10-14",
+      "cat": "Investment",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWg2UUYxY3pnOUZyZ1RoTVhraEItazQ5SVFsdDNzZVlrZlJKdDRHZU9nS2F2dnpVWUJ4blZDNm83UlVhTTZ1M1djYzRNZVZQSlpBa2tQNGtvdzh0cU4yVTktVC0tT25XdTFYeEY0VnRPdzNwTzdWQTd3Zkg5QldiVE8zLXN2MF9qdnJvMWpHX01Vd0I2d0VmaUFtaTQ4ZnhJaDFuWlh5OUxGdElkb2RWbmw2Vy1LcTV3eHdEOFR4RQ?oc=5",
+      "isNew": false
+    },
+    {
       "id": "dc304d4b5e76",
       "title": "CIMA removals hit record high in 2026",
       "date": "2026-10-03",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeF9SQlBiWDh0TjQtUlhxMTZyV2dqei1RSzNVVS1qczJ4cWktWmtmTGNCTG9XcS1CamotVlNRV285MmJWRWNpOUhDZjBLR0JFQ1RCLWllQVJCOFB3cGFOUnVjVTNST21RMXVndUlySEc5SXF6dmd1ZUFFbmxVUzlnZ2c1cWdNaGJiN2hORmZSWlNFMzc1dEU5a3J0bUhtOGM?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "9a24df768fa9",
-      "title": "CIMA revokes Progressive Grocers licence after five breaches",
-      "date": "2026-09-07",
-      "cat": "General",
-      "summary": "",
-      "source": "Captive Insurance Times",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzJhcm5kQkxmTHgxMXl3NTZXZnpDYmZFV2NUOTQzOHhsaUoxY1hrcU9nNGdiU0RPWVRBSXpjdTVEbmlKWmxBdGhnSU81Ymx1Rjl4TVoyZWo1dmdDbE1yUTQ1YzN6eVhpQkJmdm1hZEs2ZHlsSGZRemU1alNaNHJ5U01YLS1YS0prLV9Mc2hSaHptZFNwUFk3dGN5TEVKNk43RS0tRDhCLVNUeGZ4T19RNy1vYTlfWi1OMFZiOUpyczgtemhTT0lNb2NndnA1d1JRV3c2REtfbmlPUzRsV0JWZ2JaRlU4Zw?oc=5",
       "isNew": false
     }
   ]

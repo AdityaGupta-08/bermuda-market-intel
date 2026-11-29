@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:42:46Z",
+  "updated": "2026-11-29T07:30:14Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "Google News: Catalina",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 17,
+      "count": 16,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -149,12 +149,24 @@
       ]
     },
     {
+      "id": "4c09a46a01e5",
+      "title": "Caisse, Ontario Teachers' to exit Catalina Holdings with Apollo buy",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaGVYZnZXUUk4NEZ1d3l1NjBXU1pPUFV4ODRsT0NUQWtPWjB0VVVrZDJPb3dEclhXQkc1NU9YRVhnRFJoWmdvdGhsMHNEWXRkM0Eyd3FxR203dGZtMFhHZQ?oc=5",
+      "source": "PEI Private Equity",
+      "feed": "Google News: Catalina",
+      "date": "2026-11-27T14:55:29Z",
+      "summary": "",
+      "companies": [
+        "Catalina"
+      ]
+    },
+    {
       "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
+      "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
-      "date": "2026-11-27T18:23:26Z",
+      "date": "2026-11-27T04:33:56Z",
       "summary": "",
       "companies": [
         "RGA"

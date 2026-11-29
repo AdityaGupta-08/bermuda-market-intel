@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:42:44Z",
+  "updated": "2026-11-29T07:30:12Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "dd674c152e97",
+      "title": "Is Brookfield Asset Management (TSX:BAM) A Bargain Following The Catalyst Brands Write Down?",
+      "source": "Yahoo Finance",
+      "date": "2026-11-27T16:11:50Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ItaE0yUG1IQTZENU9tOWdadzFRdkJvTVk2c2VGMWVQalQ5U19DYUZLeV9HemFnSnk3bnZtRklTS2F4WXcyR19TYnFrdUtUUGdlcnBsZVpFaEpLNjc2QnlXcVEzRVp3eXk2bW54cVhoZ3pYYW1hcFJvb3JSRzZoUmZLWjQ0eWVRb1BvZU9zOTlQOGFiVzRuX3JYYXBqSmJRUnc?oc=5",
+      "isNew": false
+    },
     {
       "id": "6ea47116be29",
       "title": "Cedar Trace receives Lloyd\u2019s permission for US$300m Syndicate 1503",
@@ -41,10 +51,20 @@
       "id": "08b0fbe1f64a",
       "title": "Hern\u00e1ndez de Cos Set to Succeed Lagarde: Where Next for ECB Interest Rates?",
       "source": "Morningstar",
-      "date": "2026-11-26T14:44:30Z",
+      "date": "2026-11-26T14:31:06Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFNzckoxVG5FSkM2MDd1N1VFUktvRTdhd1k4R0l6UllTbWtJTTNKNS1tWXJwZkNVaW1qV3k3SjVxNHBpQlRPSmp4RW1Bd0xQS3pqSnlQNUNWejNnUnMxTjVDOXFKUkIySEdncHZmWGVOeTRVaFVQZUxuZHZxVWhjWVBGaUdtVDJVUW5wWnBVOTVadkdMbWlrS1l1Zy00NHVuUUdLamFzWURVUE9hUWlZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFRHem8yMEZ5N0lDVUlkaW5OeGZSbVlWUlRaM0J5WEFLY2F2RHNvRTRYYmZHUFlXaXRXd0dmWUdNclVNN0hqdEVlRS1YTE1HeEpWZTg2d0FyT1R4OE10cGFlaUxkV3pSbTI3b3VhR2pvYUxVc1lKcDhqSklVQ1hMWnZERU4yREJkOXJ0YmU5b3JxRUtNVjJmak1kUDlHZ3Q4T2tSdkdlTmJtRDBfOHRR?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "656dac08eb77",
+      "title": "The LPs setting the pace in private equity",
+      "source": "PEI Private Equity",
+      "date": "2026-11-26T12:23:09Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejNpZXpjUEZqelJnc3hsMTZ3aXBwd3c4eUFzRGZiQUdGMG9RejVqQzhkX3g1OXVYWHRaWldDY1JabVRDd3FkMTVROVZvNnlXVjdicVJtUEczcV9TVnJrV3AwTU5lSWQ1cjd6cFhBMnZZd1g3eFhWZDRPQ2JsV3BOdXllUjBkVmVrSjRVQ1lmVQ?oc=5",
       "isNew": false
     },
     {
@@ -140,7 +160,7 @@
     {
       "id": "c42f84c96162",
       "title": "Top 10 Insurance Company Commitments: 2026",
-      "source": "www.dakota.com",
+      "source": "dakota.com",
       "date": "2026-11-25T00:14:25Z",
       "topic": "Private Credit",
       "summary": "",
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBOV1JkUG5VWHhvOE9VZEFvalhOUmExSjg4X1Y1SnVSUGt2S21aMUtVcWlsVFlmRFE5bW1veGxJc2NaenlkSk1MLUhOUVoxbzktUUptakFodGpHWm15YTZLQnpxNS1LU3F5M21WOTlLaWd4NlZnd01udUxHRUM2N0huV0l1cHgzUkFnOEVIRjRVaTlmTzJLWlJCWDBOLUg1eGNCTEJkUExiZmZxU0RXaUtwOHhodw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "32e1a35bfd69",
-      "title": "UK Markets Brief: Why Supermarket Stocks Are Rising and Where Oil Prices Go Next",
-      "source": "Morningstar",
-      "date": "2026-11-23T09:42:38Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTZvLV9kZlJ4dnRUcXctX3hnVmJWcDloOGxuTE56bW9jWGY0bGtQZUNoU2JpVGNMeUJRT0Q2RE4tdmdtUVdjTC1nMVAtSFg2Sm1TMjlORnE5Zm11QXlDZGJLNktUcUJLTTVwdENTTWVVUFNrdC1NaFdvMU5JeHNpVlNvU3hzck84c1hPZ0tOWGRiNDlpekF0QVliX3RZZGhNSHd0cFRlNWxDMEV5NmdHWGRCTFhHb284Tk1WWA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e2345c6afaaf",
-      "title": "Insurers drive RNF, CFO surge",
-      "source": "Alternative Credit Investor",
-      "date": "2026-11-23T09:39:27Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2J4R0w3dGNnMUFXaG5kVUt6UlQ4cDY5STlkNUpqREJST3FiVm96bWwtYW14MEhKZGdXdkUzT295cDlWNnlNZFM0eVRyY21wcHk4X2pFLUdkMjFfM2p4NDFkaV9TRkxRcDkzSkZQT2Y3VDRhRUNSTHhRYVRuVlFrTm5mdWk?oc=5",
       "isNew": false
     }
   ]

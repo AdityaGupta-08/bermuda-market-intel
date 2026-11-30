@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:19:18Z",
+  "updated": "2026-11-30T13:44:05Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 15,
+      "count": 11,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
@@ -137,18 +137,6 @@
       ]
     },
     {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News: RGA",
-      "date": "2026-11-27T22:13:01Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
       "id": "32a14d4f2706",
       "title": "Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5",
@@ -170,6 +158,18 @@
       "summary": "",
       "companies": [
         "Catalina"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News: RGA",
+      "date": "2026-11-27T04:33:56Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {

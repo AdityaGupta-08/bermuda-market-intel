@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:19:16Z",
+  "updated": "2026-11-30T13:44:03Z",
   "naic": [
     {
       "id": "a9eb547b39ad",
@@ -274,6 +274,16 @@
       "isNew": true
     },
     {
+      "id": "6e839d293fc0",
+      "title": "BMA Tokenisation Guidance Note: Key takeaways for clients engaged in tokenised activities",
+      "date": "2026-11-23",
+      "cat": "General",
+      "summary": "",
+      "source": "Walkers Global",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlVrU1BjbnJrTWpHTU5KRDNOUENNczFpM2ljQzZwMTZKTlhjTjlLVjgteFZZUWJYSkRYOXlnZ0c5R3gzWktFQVpJcnlFY21wS1Y3SktuOVh3b05IYW40R3FfanhnWHpCd2JhSUhxbkN1X21tejZGQUppVy1VSXN1aFVVN3hOcms?oc=5",
+      "isNew": false
+    },
+    {
       "id": "a3a7fa1ca151",
       "title": "Fund Financing And Bermuda\u2019s Fund-structuring Toolkit",
       "date": "2026-11-19",
@@ -491,16 +501,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMklJSHdYSzVwMndCOWI2RUFOSjhOYXYwMXFnRU9UdGJMSkZSN2kzTHFmUkgzQ2lhQl9yT0FtOVY4WlN2ODVoaVZiVFc5RkxScTAzZE8tdzRYRmR0ZEp4Y2VwN3JfbTVaV3kzQUNHNFpjNkNyTVQ3ZGlMQkl4NDU3aWNKR3FTZmsxTWVrQWJJVjJnemFIel9CV1NubHg0alg2a3BsTVVILVVUV3QyVU1NVXc2RXZMUnhHNUNjbHpB?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f71bfba80589",
-      "title": "Bermuda Investment Funds - Summer 2026 Update",
-      "date": "2026-09-15",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDg0Y3ZxRmpfdlBhRnkwcFEzTXNobkRKeXNNR2EyWnJNVzZxZFFCbFo0a3M1bFMyT2ZCSzVaUm10cTZWT1VYOHBOMkJhR0pjbFgwUFJaM2dQYmU2aVpRbE84WGFPMmsySFFpaHdQcDFwWkItbTA4anRVemY5OWVfc1k1SjFsSWxQYm5jVkh4dVk2QkV1UzBVNnFYSTFETTd6TXlFTGFwQ2ZGZmx4X2c?oc=5",
       "isNew": false
     }
   ],

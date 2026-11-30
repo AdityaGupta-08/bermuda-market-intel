@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "source": "TradingEconomics / Swissquote (gold spot) / Yahoo Finance (crude spot, futures) / FRED",
   "gold": {
-    "spot": 3644.05,
+    "spot": 3626.59,
     "spot_date": "2026-11-30",
     "spot_source": "TradingEconomics",
     "spot_kind": "spot",
@@ -19,7 +19,7 @@
     "prior_2y_date": "2024-11-29",
     "futures": {
       "3M": {
-        "price": 3714.8,
+        "price": 3657.2,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Feb 2027",
@@ -38,7 +38,7 @@
         "prior_2y_contract": "GCG25"
       },
       "6M": {
-        "price": 3778.0,
+        "price": 3720.4,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Jun 2027",
@@ -57,7 +57,7 @@
         "prior_2y_contract": "GCM25"
       },
       "12M": {
-        "price": 3871.1,
+        "price": 3828.0,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Dec 2027",
@@ -97,7 +97,7 @@
     }
   },
   "wti": {
-    "spot": 83.32,
+    "spot": 84.13,
     "spot_date": "2026-11-30",
     "spot_source": "Yahoo CL=F (front month)",
     "spot_kind": "front",
@@ -114,7 +114,7 @@
     "prior_2y_date": "2024-11-29",
     "futures": {
       "3M": {
-        "price": 82.11,
+        "price": 82.9,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Feb 2027",
@@ -133,7 +133,7 @@
         "prior_2y_contract": "CLG25"
       },
       "6M": {
-        "price": 78.49,
+        "price": 79.25,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "May 2027",
@@ -152,8 +152,8 @@
         "prior_2y_contract": "CLK25"
       },
       "12M": {
-        "price": 72.78,
-        "price_date": "2026-11-27",
+        "price": 73.45,
+        "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Nov 2027",
         "contract": "CLX27",
@@ -192,12 +192,12 @@
     }
   },
   "brent": {
-    "spot": 90.75,
+    "spot": 89.11,
     "spot_date": "2026-11-30",
     "spot_source": "Yahoo BZ=F (front month)",
     "spot_kind": "front",
     "unit": "USD/barrel",
-    "prior_1d": 90.84,
+    "prior_1d": 95.44,
     "prior_1d_date": "2026-11-27",
     "prior_1m": 117.64,
     "prior_1m_date": "2026-10-29",
@@ -209,7 +209,7 @@
     "prior_2y_date": "2024-11-29",
     "futures": {
       "3M": {
-        "price": 90.75,
+        "price": 91.86,
         "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "Feb 2027",
@@ -228,8 +228,8 @@
         "prior_2y_contract": "BZG25"
       },
       "6M": {
-        "price": 84.31,
-        "price_date": "2026-11-27",
+        "price": 84.73,
+        "price_date": "2026-11-30",
         "price_source": "Yahoo",
         "expiry": "May 2027",
         "contract": "BZK27",
@@ -287,7 +287,7 @@
     }
   },
   "usdinr": {
-    "spot": 92.98,
+    "spot": 92.32,
     "spot_date": "2026-11-30",
     "spot_source": "Yahoo INR=X",
     "unit": "INR per USD",
@@ -303,7 +303,7 @@
     "prior_2y_date": "2024-12-02",
     "futures": {
       "3M": {
-        "price": 93.5,
+        "price": 92.83,
         "price_date": "",
         "price_source": null,
         "expiry": "3M",
@@ -322,7 +322,7 @@
         "prior_2y_contract": "INRG25"
       },
       "6M": {
-        "price": 93.95,
+        "price": 93.28,
         "price_date": "",
         "price_source": null,
         "expiry": "6M",
@@ -341,7 +341,7 @@
         "prior_2y_contract": "INRK25"
       },
       "12M": {
-        "price": 94.74,
+        "price": 94.07,
         "price_date": "",
         "price_source": null,
         "expiry": "12M",
@@ -360,7 +360,7 @@
         "prior_2y_contract": "INRX25"
       },
       "24M": {
-        "price": 96.55,
+        "price": 96.07,
         "price_date": "",
         "price_source": null,
         "expiry": "24M",
@@ -381,5 +381,5 @@
     }
   },
   "note": "Gold spot is physical XAU/USD (TradingEconomics, then Swissquote / gold-api.com), sanity-checked against the front-month future. WTI/Brent spot is the front-month future (Yahoo), with FRED's weekly EIA series as fallback. Spot priors come from the same series as spot (1d = previous session). Futures history is roll-aware by target date, backed by data/commodities_history.jsonl where Yahoo no longer lists expired contracts. USD/INR latest spot: FRED DEXINUS, then Yahoo INR=X / keyless FX APIs when FRED lags; forwards fall back to CIP derivation from India/UST curves when market quotes are unavailable.",
-  "_fetched": "2026-11-30T00:18:49.861562Z"
+  "_fetched": "2026-11-30T13:43:37.911635Z"
 }

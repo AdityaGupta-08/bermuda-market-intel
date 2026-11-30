@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 29 items
-Generated Sun 29 Nov 2026, 20:19 AST
+Bermuda life & annuity watchlist — last 14 days — 27 items
+Generated Mon 30 Nov 2026, 09:44 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 54 items
+- ✅ **Google News (16 of 16 companies)** — 47 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -15,8 +15,6 @@ Generated Sun 29 Nov 2026, 20:19 AST
 - **2026-11-20** — InvestmentNews — [Global Atlantic touts lifetime income, flexibility, with new fixed index annuity](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFgyRWYwV1lRZ2xfRzdaeVAwdFRnbG5wc0tsVVY1VFRSdW9udFBCcncxdEJ3ajBoQ0VqNHlweWsta1dqNDFQdUVfcFNRS0NabU5NdHVrYU10eTZtd1RTTGI1VVNjM0FnNk9ROFZzdE85NkdvVVFrNWFvNkJzRU5qeVJZQVhQcUxlOF9hVll5UHRWWDBwSXRIamczbk9ld2JWYVlUQUtlMU9oZ0pOaXBCaU1Fa1VNVFNVWkdGamVxUHgzR1AxcnFITkpXTzFZQ3A0bk1Gc2NxSDlHQXhwQ1E?oc=5)
 - **2026-11-20** — Insurance News Net — [AM Best Affirms Credit Ratings of Global Atlantic Financial Group Limited and Its Subsidiaries](https://news.google.com/rss/articles/CBMizwFBVV95cUxORlptdGJSNDhHZnNUbEp2VTNFSHhVNkNHTngtc0J0R0oySXFDRUlQX2k0UGxmdDdhLThyeGZ0OW5Gb01IM0JtMWJ0OU5iMlFuQVJINzFlZWViWnA0SVVqNXU5UnFxN215dnNLS3BudXlXcUZaM3lXb1EzX3lvRnZEd0FqSHJreW1tU2xxSk1pN1lfbjdIZ056azNSTFJJazdnOENxV3U0b0tuMzJyT2tNZ1UxZFdkOFYzemtuRTU5LS1qY1k1TVlGd2dRZ2hjcnc?oc=5)
 - **2026-11-20** — Traders Union — [Global Atlantic ratings affirmed by AM Best with stable outlook](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFVuQkt2ejkxWTRMSVdYeU9tMTQxd0hfLXRNZG1pRXgzbnk5ZkRKMkRUQjRJSUxFeEpXVnYyLVNqdk1GVGw5M28xbWNCWHBzSVl2d1JQSjNPRmJha3NnOHhqdl82eWxJUFVXR2w3VW5kSDc4Z1Jsdm8weTV3OUNlVXpsUWpEclZua09VMWhIX19pUFVNT0Vj?oc=5)
-- **2026-11-16** — InsuranceNewsNet — [Global Atlantic launches ForeIncome Flex](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXZCLXdNU0dYbVpCODFWUlV0SjZiVlJsRjR4Yjltem5XMFRWNDh5bXdicldBUVpfME1KRmZnVC0tcmRhdkJERkFqQ1pBaDJUaXh4aE9NUjZnOUZLTFNzYzdKZGplSjdGWVFUWjRCT0ZBZUF3WlNnNW9hS0FqSzNnYnhLYUY3bVE?oc=5)
-- **2026-11-16** — Business Wire — [Global Atlantic Expands Retirement Income Suite with the Introduction of ForeIncome Flex](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWJkSTZrdUg2S0JmQmRsZlpmQi1LYUtfUlQ5WTZjVk1GX0d5MmxjcTFoVHNxR0d6djE1OVMtb0RMMTg1SGIxeFA5QlhoVjhzQ240bWxoN0JXNGUxYkFDd2ExZnVSQjM4Y0J4V3IwaWRSU0ZnSGlDUjNXZlpQaTdxT2JWLVQ4SFRocGNqb1JTUTQ1MkZma0Z5SEE4QTEtNGItU2JCbHU5M0JDYm9CZUpKenVZWlZfMDdOZ0tPYVZfeENDdURJN2F2Y1VrN0ZXSFNSS2sxYXRZOVlMMjNkRmc?oc=5)
 
 ## Fortitude Re
 
@@ -38,8 +36,8 @@ Generated Sun 29 Nov 2026, 20:19 AST
 ## RGA
 
 - **2026-11-28** — MarketBeat — [Reinsurance Group of America, Incorporated $RGA Stock: Toronto Dominion Bank Increases Position](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOek5oYXh0SnJYMmYyUzlfWkdqa1BaamduVHpSS1c0RWRyYVppZm0wWXBBaUFCdHNuR2t1VG9xNC1PX0k0QzJQMFF1LXNiaHlUUk93ZlJrb3kzMVhoeHJPc3RudVJJN3dwMnNCOFM2cUJJOTlwc1pqdVpaYzJUWTRnNUFEWkRndmp2YVJHYkdrSWRTdUMzaWU0ZUdtejh1RlhCNWdqR2NWRWFLVnloSVRac01zUkRzUlBObUtGY1VZdER3SmZqaGJabzVEVzZybjhVODl5aW8xOUJzUXVXZGVIeWJaUVdkWE13?oc=5)
-- **2026-11-27** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-11-27** — Stocks Down Under — [Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5)
+- **2026-11-27** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5)
 - **2026-11-26** — Yahoo Finance — [Reinsurance Group of America, Incorporated (RGA) Hits Fresh High: Is There Still Room to Run?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlZpTU5MZFNDRmtrbFlzYW9ScEl1bi1zYWlkdzFXN3VoXzZpWnZtdlZ6RkZ4RTRfM1ROTmxIQjhCcGU0UHVHWDhGbWhUZ0FsT19pUmVSSF9uTHcyR2NOOFFzbVRiVl9COHNnMGI0dGVudWtjR1B5QXlxdElNeXNlT2xIei0wTzJiM2RMM21JSjBxd2RaV3AzVDFuV3ptM1ZVMC1HWlRIa3lkcFk?oc=5)
 - **2026-11-25** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FaSkhlUGEya3JnRG1VSDN1UXBaUmhCX3BYYXBqa0IzalFsZVBYY3JsMXpfa3hmVVUxLXRoT0VFTUtPNk1hYWQ3ZnFsQVZ4bTQwRkVzYWFxa2F6ZWs5LUx1dTZQMlNRcy1CT3lqZWhuR3c1OTd3aGtUa20yU2xVMHRHZkp0VXA1NkZyemxTWQ?oc=5)
 - **2026-11-25** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Hits New 52-Week High - Still a Buy?](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmJYWE9NaUZOVTh3b0FGVHdJU1dmNjh4Q2FpX1E2RXBPVXlXYTZyZjZ3MUgyeEZmTnFPSk95cUR4LVZEZFFhTVBjM1ZZcGR0a2tFNGRVcnJrM3REbG84MlNDOEt0Q0ctVl9IdHBQdHBNejZrWkNXTkFlNFdEbVdlSHNULWk2VmRhRFdoNC1QSGt5OHQ2SE9OM0kzVlBWX2dIY2JlYXdHUnBXRlpGaEdhNDRCT2VnT0Y5T1pFeWt2R2x4RllDTnA2aG5SOA?oc=5)

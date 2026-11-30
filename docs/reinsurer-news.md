@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 29 items
-Generated Sun 29 Nov 2026, 13:54 AST
+Generated Sun 29 Nov 2026, 20:19 AST
 
 ## Feed status
 
@@ -38,8 +38,8 @@ Generated Sun 29 Nov 2026, 13:54 AST
 ## RGA
 
 - **2026-11-28** — MarketBeat — [Reinsurance Group of America, Incorporated $RGA Stock: Toronto Dominion Bank Increases Position](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOek5oYXh0SnJYMmYyUzlfWkdqa1BaamduVHpSS1c0RWRyYVppZm0wWXBBaUFCdHNuR2t1VG9xNC1PX0k0QzJQMFF1LXNiaHlUUk93ZlJrb3kzMVhoeHJPc3RudVJJN3dwMnNCOFM2cUJJOTlwc1pqdVpaYzJUWTRnNUFEWkRndmp2YVJHYkdrSWRTdUMzaWU0ZUdtejh1RlhCNWdqR2NWRWFLVnloSVRac01zUkRzUlBObUtGY1VZdER3SmZqaGJabzVEVzZybjhVODl5aW8xOUJzUXVXZGVIeWJaUVdkWE13?oc=5)
+- **2026-11-27** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-11-27** — Stocks Down Under — [Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5)
-- **2026-11-27** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5)
 - **2026-11-26** — Yahoo Finance — [Reinsurance Group of America, Incorporated (RGA) Hits Fresh High: Is There Still Room to Run?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlZpTU5MZFNDRmtrbFlzYW9ScEl1bi1zYWlkdzFXN3VoXzZpWnZtdlZ6RkZ4RTRfM1ROTmxIQjhCcGU0UHVHWDhGbWhUZ0FsT19pUmVSSF9uTHcyR2NOOFFzbVRiVl9COHNnMGI0dGVudWtjR1B5QXlxdElNeXNlT2xIei0wTzJiM2RMM21JSjBxd2RaV3AzVDFuV3ptM1ZVMC1HWlRIa3lkcFk?oc=5)
 - **2026-11-25** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FaSkhlUGEya3JnRG1VSDN1UXBaUmhCX3BYYXBqa0IzalFsZVBYY3JsMXpfa3hmVVUxLXRoT0VFTUtPNk1hYWQ3ZnFsQVZ4bTQwRkVzYWFxa2F6ZWs5LUx1dTZQMlNRcy1CT3lqZWhuR3c1OTd3aGtUa20yU2xVMHRHZkp0VXA1NkZyemxTWQ?oc=5)
 - **2026-11-25** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Hits New 52-Week High - Still a Buy?](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmJYWE9NaUZOVTh3b0FGVHdJU1dmNjh4Q2FpX1E2RXBPVXlXYTZyZjZ3MUgyeEZmTnFPSk95cUR4LVZEZFFhTVBjM1ZZcGR0a2tFNGRVcnJrM3REbG84MlNDOEt0Q0ctVl9IdHBQdHBNejZrWkNXTkFlNFdEbVdlSHNULWk2VmRhRFdoNC1QSGt5OHQ2SE9OM0kzVlBWX2dIY2JlYXdHUnBXRlpGaEdhNDRCT2VnT0Y5T1pFeWt2R2x4RllDTnA2aG5SOA?oc=5)

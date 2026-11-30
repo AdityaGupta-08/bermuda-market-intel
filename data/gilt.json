@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "prior_date": "2026-11-28",
+  "date": "2026-11-30",
+  "prior_date": "2026-11-29",
   "source": "Investing.com / TradingEconomics / FRED / cache",
   "url": "https://www.investing.com/rates-bonds/uk-government-bonds",
   "tenors": [
@@ -26,13 +26,13 @@
     5.65
   ],
   "prior_yields": [
-    4.6,
+    4.61,
+    4.89,
     4.89,
     4.88,
-    4.87,
-    5.01,
-    5.19,
-    5.405,
+    5.02,
+    5.18,
+    5.4,
     5.62,
     5.65
   ],
@@ -54,12 +54,12 @@
     4.53,
     4.62,
     4.8,
-    5.16,
-    5.435,
+    5.14,
+    5.425,
     5.71,
-    5.8
+    5.78
   ],
-  "prior_3m_date": "2026-08-30",
+  "prior_3m_date": "2026-08-31",
   "year_ago_yields": [
     3.724,
     3.744,
@@ -84,5 +84,5 @@
   "cached": [],
   "held": {},
   "note": "Official BoE daily archive first; then market scrapes; then local history / cache.",
-  "_fetched": "2026-11-29T17:52:41.234343Z"
+  "_fetched": "2026-11-30T00:17:32.888795Z"
 }

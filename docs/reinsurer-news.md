@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 27 items
-Generated Mon 30 Nov 2026, 09:44 AST
+Bermuda life & annuity watchlist — last 14 days — 28 items
+Generated Tue 01 Dec 2026, 01:48 AST
 
 ## Feed status
 
@@ -12,8 +12,8 @@ Generated Mon 30 Nov 2026, 09:44 AST
 ## Global Atlantic
 
 - **2026-11-20** — Wisevoter — [AM Best Affirms Global Atlantic Group Ratings](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkVDcW8yclNsMGVyQnRjZVBsQnhpckpVenc5bnFGNFhwcWU2OEZLWGxIU3JGd0MtcW1ubkQzWHZpNkNpZEdWYzdYX05ZRVl3QVFnc0xobnNCZWdIU2dhREVRUFZDdWRibDZJTkNsV1JnUVB5S2Zva1NZVGs3VmhVNmFIVGlrQ3VscjdpMjVzTQ?oc=5)
-- **2026-11-20** — InvestmentNews — [Global Atlantic touts lifetime income, flexibility, with new fixed index annuity](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFgyRWYwV1lRZ2xfRzdaeVAwdFRnbG5wc0tsVVY1VFRSdW9udFBCcncxdEJ3ajBoQ0VqNHlweWsta1dqNDFQdUVfcFNRS0NabU5NdHVrYU10eTZtd1RTTGI1VVNjM0FnNk9ROFZzdE85NkdvVVFrNWFvNkJzRU5qeVJZQVhQcUxlOF9hVll5UHRWWDBwSXRIamczbk9ld2JWYVlUQUtlMU9oZ0pOaXBCaU1Fa1VNVFNVWkdGamVxUHgzR1AxcnFITkpXTzFZQ3A0bk1Gc2NxSDlHQXhwQ1E?oc=5)
 - **2026-11-20** — Insurance News Net — [AM Best Affirms Credit Ratings of Global Atlantic Financial Group Limited and Its Subsidiaries](https://news.google.com/rss/articles/CBMizwFBVV95cUxORlptdGJSNDhHZnNUbEp2VTNFSHhVNkNHTngtc0J0R0oySXFDRUlQX2k0UGxmdDdhLThyeGZ0OW5Gb01IM0JtMWJ0OU5iMlFuQVJINzFlZWViWnA0SVVqNXU5UnFxN215dnNLS3BudXlXcUZaM3lXb1EzX3lvRnZEd0FqSHJreW1tU2xxSk1pN1lfbjdIZ056azNSTFJJazdnOENxV3U0b0tuMzJyT2tNZ1UxZFdkOFYzemtuRTU5LS1qY1k1TVlGd2dRZ2hjcnc?oc=5)
+- **2026-11-20** — InvestmentNews — [Global Atlantic touts lifetime income, flexibility, with new fixed index annuity](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFgyRWYwV1lRZ2xfRzdaeVAwdFRnbG5wc0tsVVY1VFRSdW9udFBCcncxdEJ3ajBoQ0VqNHlweWsta1dqNDFQdUVfcFNRS0NabU5NdHVrYU10eTZtd1RTTGI1VVNjM0FnNk9ROFZzdE85NkdvVVFrNWFvNkJzRU5qeVJZQVhQcUxlOF9hVll5UHRWWDBwSXRIamczbk9ld2JWYVlUQUtlMU9oZ0pOaXBCaU1Fa1VNVFNVWkdGamVxUHgzR1AxcnFITkpXTzFZQ3A0bk1Gc2NxSDlHQXhwQ1E?oc=5)
 - **2026-11-20** — Traders Union — [Global Atlantic ratings affirmed by AM Best with stable outlook](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFVuQkt2ejkxWTRMSVdYeU9tMTQxd0hfLXRNZG1pRXgzbnk5ZkRKMkRUQjRJSUxFeEpXVnYyLVNqdk1GVGw5M28xbWNCWHBzSVl2d1JQSjNPRmJha3NnOHhqdl82eWxJUFVXR2w3VW5kSDc4Z1Jsdm8weTV3OUNlVXpsUWpEclZua09VMWhIX19pUFVNT0Vj?oc=5)
 
 ## Fortitude Re
@@ -25,7 +25,7 @@ Generated Mon 30 Nov 2026, 09:44 AST
 
 ## Talcott
 
-- **2026-11-28** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5)
+- **2026-11-30** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
 
 ## Venerable
 
@@ -50,6 +50,7 @@ Generated Mon 30 Nov 2026, 09:44 AST
 
 ## Sagicor
 
+- **2026-11-30** — Kalkine Media — [Why Did Sagicor Financial (TSX:SFC) Post Core Income but an IFRS Deficit?](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUN5aTBRLW13WXQyQzNoZjh1dm1seEY3WWVTTlV6dy14Y2hZLXRuQW5CaDdlbnNLYnduWjlCLVBoYXoxRFAyNHhsTHhFbmtwV2NlOFBjWXQwRkRMM1pSTzJTemZtRmJFUGxQcXVNeFgyTGs5XzV4cmNLSlRxSFF5VWUxenItMUt1UjdpSHZwVDhDZmNuU2xqdmFVd05sVVpCcDZVWW5GQVZ1VXlkY0hPdE5mLUU?oc=5)
 - **2026-11-17** — TipRanks — [Sagicor Earnings Call Shows Growth Amid Market Volatility](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczlZTm9YVVV2dlJ1VklPel9DOFNkQ2V0NF9wS3pOZFE2OGtkUlBCeTVJcEd3TkR0WVhRODJ3WWJzSVdHMWlCY29DM2d4TkhlaDhWMFJ5NUY3LTUwYnI4M3RiR2ptQml4MU9FX0lmYkd1dXF2RjhnUGRra25FSDlhSDh6cjRsS3p0U254c2k0VlpwRkxhbjBYRE1NcWY1d0JENkVCdTVkWGJIR3VCT1E?oc=5)
 - **2026-11-17** — Kalkine Media — [Is Sagicor Financial (TSX:SFC) Turning Stronger Operating Results Into Sustainable Performance?](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2J3Nnp3VmdHbjFRN19NcmREYTl3YUwySUdmcTJXM0JhNjZUbjYtU3htZlBJR1FaRTV6bGFIZGZBSHdTMkJhTExUWE90U2ZqS3ZxazRwMnlMS3RGNVFJYnlDeHV5MjJkd1dyYUJKb3Bqa0RrYlIzZzU2X2FkY21JWDkxOXNiT0tDLXpISGNjU1FtSkVqVGgxQ2hrM0xDdVB4cFc3el85ZjlxeW5ZRFVIUXBuT2FCZVF3eEVrc1BENGxpd0FhUFpGRjBoVl9XOGczR1E?oc=5)
 

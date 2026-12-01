@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:44:05Z",
+  "updated": "2026-12-01T05:48:49Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -77,13 +77,13 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Somerset Re",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -113,12 +113,24 @@
   ],
   "items": [
     {
+      "id": "1fb246da3f49",
+      "title": "Why Did Sagicor Financial (TSX:SFC) Post Core Income but an IFRS Deficit?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUN5aTBRLW13WXQyQzNoZjh1dm1seEY3WWVTTlV6dy14Y2hZLXRuQW5CaDdlbnNLYnduWjlCLVBoYXoxRFAyNHhsTHhFbmtwV2NlOFBjWXQwRkRMM1pSTzJTemZtRmJFUGxQcXVNeFgyTGs5XzV4cmNLSlRxSFF5VWUxenItMUt1UjdpSHZwVDhDZmNuU2xqdmFVd05sVVpCcDZVWW5GQVZ1VXlkY0hPdE5mLUU?oc=5",
+      "source": "Kalkine Media",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-01T00:04:00Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
+    {
       "id": "ec15c9601c9b",
       "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
       "source": "EY",
       "feed": "Google News: Talcott",
-      "date": "2026-11-28T16:42:17Z",
+      "date": "2026-11-30T22:27:49Z",
       "summary": "",
       "companies": [
         "Talcott"
@@ -245,36 +257,12 @@
       ]
     },
     {
-      "id": "1f9fbc897ced",
-      "title": "Global Atlantic touts lifetime income, flexibility, with new fixed index annuity",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFgyRWYwV1lRZ2xfRzdaeVAwdFRnbG5wc0tsVVY1VFRSdW9udFBCcncxdEJ3ajBoQ0VqNHlweWsta1dqNDFQdUVfcFNRS0NabU5NdHVrYU10eTZtd1RTTGI1VVNjM0FnNk9ROFZzdE85NkdvVVFrNWFvNkJzRU5qeVJZQVhQcUxlOF9hVll5UHRWWDBwSXRIamczbk9ld2JWYVlUQUtlMU9oZ0pOaXBCaU1Fa1VNVFNVWkdGamVxUHgzR1AxcnFITkpXTzFZQ3A0bk1Gc2NxSDlHQXhwQ1E?oc=5",
-      "source": "InvestmentNews",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-20T20:58:57Z",
-      "summary": "",
-      "companies": [
-        "Global Atlantic"
-      ]
-    },
-    {
       "id": "b4ac2b6dcf3b",
       "title": "AM Best Affirms Credit Ratings of Global Atlantic Financial Group Limited and Its Subsidiaries",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORlptdGJSNDhHZnNUbEp2VTNFSHhVNkNHTngtc0J0R0oySXFDRUlQX2k0UGxmdDdhLThyeGZ0OW5Gb01IM0JtMWJ0OU5iMlFuQVJINzFlZWViWnA0SVVqNXU5UnFxN215dnNLS3BudXlXcUZaM3lXb1EzX3lvRnZEd0FqSHJreW1tU2xxSk1pN1lfbjdIZ056azNSTFJJazdnOENxV3U0b0tuMzJyT2tNZ1UxZFdkOFYzemtuRTU5LS1qY1k1TVlGd2dRZ2hjcnc?oc=5",
       "source": "Insurance News Net",
       "feed": "Google News: Global Atlantic",
       "date": "2026-11-20T20:22:19Z",
-      "summary": "",
-      "companies": [
-        "Global Atlantic"
-      ]
-    },
-    {
-      "id": "fa7eb03d18d5",
-      "title": "Global Atlantic ratings affirmed by AM Best with stable outlook",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFVuQkt2ejkxWTRMSVdYeU9tMTQxd0hfLXRNZG1pRXgzbnk5ZkRKMkRUQjRJSUxFeEpXVnYyLVNqdk1GVGw5M28xbWNCWHBzSVl2d1JQSjNPRmJha3NnOHhqdl82eWxJUFVXR2w3VW5kSDc4Z1Jsdm8weTV3OUNlVXpsUWpEclZua09VMWhIX19pUFVNT0Vj?oc=5",
-      "source": "Traders Union",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-20T20:21:34Z",
       "summary": "",
       "companies": [
         "Global Atlantic"
@@ -290,6 +278,30 @@
       "summary": "",
       "companies": [
         "Venerable"
+      ]
+    },
+    {
+      "id": "1f9fbc897ced",
+      "title": "Global Atlantic touts lifetime income, flexibility, with new fixed index annuity",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFgyRWYwV1lRZ2xfRzdaeVAwdFRnbG5wc0tsVVY1VFRSdW9udFBCcncxdEJ3ajBoQ0VqNHlweWsta1dqNDFQdUVfcFNRS0NabU5NdHVrYU10eTZtd1RTTGI1VVNjM0FnNk9ROFZzdE85NkdvVVFrNWFvNkJzRU5qeVJZQVhQcUxlOF9hVll5UHRWWDBwSXRIamczbk9ld2JWYVlUQUtlMU9oZ0pOaXBCaU1Fa1VNVFNVWkdGamVxUHgzR1AxcnFITkpXTzFZQ3A0bk1Gc2NxSDlHQXhwQ1E?oc=5",
+      "source": "InvestmentNews",
+      "feed": "Google News: Global Atlantic",
+      "date": "2026-11-20T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Global Atlantic"
+      ]
+    },
+    {
+      "id": "fa7eb03d18d5",
+      "title": "Global Atlantic ratings affirmed by AM Best with stable outlook",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFVuQkt2ejkxWTRMSVdYeU9tMTQxd0hfLXRNZG1pRXgzbnk5ZkRKMkRUQjRJSUxFeEpXVnYyLVNqdk1GVGw5M28xbWNCWHBzSVl2d1JQSjNPRmJha3NnOHhqdl82eWxJUFVXR2w3VW5kSDc4Z1Jsdm8weTV3OUNlVXpsUWpEclZua09VMWhIX19pUFVNT0Vj?oc=5",
+      "source": "Traders Union",
+      "feed": "Google News: Global Atlantic",
+      "date": "2026-11-20T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Global Atlantic"
       ]
     },
     {

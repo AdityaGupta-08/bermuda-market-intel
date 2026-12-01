@@ -1,11 +1,31 @@
 {
-  "updated": "2026-11-30T13:44:03Z",
+  "updated": "2026-12-01T05:48:47Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
     "Rates & Macro"
   ],
   "items": [
+    {
+      "id": "1c9662c67915",
+      "title": "Private Credit and the Defense Industrial Base",
+      "source": "Texas National Security Review",
+      "date": "2026-11-30T17:37:53Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHQwSmZJTlV6QUcwZGVQWksxeWZyY0NXU0tLbnJEQ0hZb0lZa1NaWndlYjVyOGFjRUNIcGpSU0pWS1BqOGxSR1U0S2l2Vm9pdGJuazVvNHdQdVpvcUIwam13TUl4OU14clZfU0JxN2hDMVFmZ1dqVlRBNzRIMENhNzZiYzRpZk8xWFlmWHliQ1pwT1BLVHZn?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "99d021864d78",
+      "title": "Neuberger appoints Henry Hughes as Head of International Insurance Investments",
+      "source": "Reinsurance News",
+      "date": "2026-11-30T15:35:35Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVTNibm50SG8zNWtLU0lESkxNV2xKdWNUS05VaTJKcDJlc3R3ZWc1cUNNNTU4a3ZGWlFqblRTcEdlSlkyaXdQOXZEODEyU3NMMWxydUhQcFZOWVhpM2hEbmx4UlQ4VVQ0cTBHV3pieW9kaWYxSDhfN05lR3ZNZV90Sy1ZSkxYMTdzcXF5Qm54UzRyLXljM3FhLUpGdVcwMFJERmJqS0VzMVF3TW82?oc=5",
+      "isNew": false
+    },
     {
       "id": "c675a462d879",
       "title": "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
@@ -30,20 +50,10 @@
       "id": "e141011caf52",
       "title": "Asset managers risk losing insurer mandates over data shortfalls",
       "source": "Insurance Business",
-      "date": "2026-11-30T11:08:05Z",
+      "date": "2026-11-30T11:08:36Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzZXVHk1bGNXUzFmdXFpem1yeHlZSTJ5aGZBTmwzQ05qOWpYaUJseEkzdjhCYV9pVGZfeDZtRXU0djVnbHZlTHBXdUpKaVF5eFJJRHM4MlZtMC10YnhFQmVWUnljOFdPbTQ2Rnc3VDhxWjRPcUJUNzJMNERyVDd4amo0M3VlZmlaRHptRWo4cTVSWmdYeFRJOWJqenoySFRVOEFmQTJCa3dmNjl4NjI1eEpLeFllTlZ0SHBfSm5kQ3dxM3dYdTVwQ3U1d1kyMVJvbHdv?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "8cc2c49244db",
-      "title": "BOJ chief signals strong chance of December rate hike",
-      "source": "Yahoo Finance",
-      "date": "2026-11-30T06:02:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0psQktpX3VhUzVlTE8wYkViNG1hZEthdm9DNElsSlZlT3AzeVF2cjhCazBTRXhRWGxnazZiYjVRNzNLa2FOckdCbGJCdmE2MDNsMDJ1WnhKRjR3TnUtb0RCWUswYVZZMk5QS081b0RyVG5HZzctUXJnbFRjV0pwT29jdXcyMHkxazZfZVh4Y052RHk0N3BKano2ODN1Y0lscVFHbVhVOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUTRvenFlSWlsaUxQZHhzQ0s2dFdRN3Q0YWhhWl9MZWU0S21pQXpLS2hxVU9PZWNCeHlxU21OUUtBV1FoczA3V3dfOHFyWDR4aVk2SUktR0RlaVdkdTRqa3VOeVZJY00wSm1ZWldtbExPejFrWnlmTnZRclRtUFMya0NMUkFwWUJxeVpfWkR5ZFdNMUhzUm1ZVVEwR3lQNnliZTF3cW55My03VmJQUG51anJLMjRyZzd5cWZNMnlyLVFRemVrRmVXQ1lGbmp5UUJG?oc=5",
       "isNew": false
     },
     {
@@ -67,6 +77,16 @@
       "isNew": false
     },
     {
+      "id": "8cc2c49244db",
+      "title": "BOJ chief signals strong chance of December rate hike",
+      "source": "Reuters",
+      "date": "2026-11-30T01:26:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
+      "isNew": false
+    },
+    {
       "id": "171771bd3b35",
       "title": "Carillon Reams Unconstrained Bond Fund Q3 2026 Commentary",
       "source": "Seeking Alpha",
@@ -74,6 +94,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTVadWRlUnRLcGJ1VFJMYjJEUWdua3RFRm9HQjJudmNoZXcyaHQyU0JFSTc2NDFMOTE1cG1LbUtlSGFiR1NndmNwaGw1OHc1TkhMZnhtbGh1UThoV3FyWWhJUnlhUHR3OURZZTU3Y29fTlNJVUlIa3AxRGQ2NFlwbXlJSUZwYmE2aFpvSzQ2aDQxemtjbi1fMXZ1ZUdnYlE?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "d006c1a03527",
+      "title": "Information in (and not in) interest rate surveys",
+      "source": "Banque de France",
+      "date": "2026-11-28T00:13:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGhHeWRhMHFIWnQxMnFXYXo3UDRKM1NVTnZSUHdpWndLM211THNtTHZPUWM1dUVRTUJpN0JyOEpxLWR4eVFuOFFvWlMzbFd4RDJuS1UzTm00OUF1N2g2SnF2ZFJaVUJCZ2lfVEhtMi1lZWpVQVZBSVpaREdFbFVmSm5mcGNYaUY4UzJVWUt4ajR5ajlBOG9XVlVIOGZZVWs5QlR1TmdUcFczSTJwbUFSWmdEZkY?oc=5",
       "isNew": false
     },
     {
@@ -94,6 +124,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQjdOb2hXdC1ucXpCZ1pQZjZ1Z29SRzlsbE5sX3pvSTZTd1FaSjBtOEZ6NlRwYkFKQjhLamwzUXdlV3VlUW01NUFFcDA4X0tKZmlNN2plV2N3a29SZF80ZUQwUUJLY0QwNnVTVDJUc09MNnJrdm1PbUQ4SkpfaDFOYnBJVGV0b1lRSUNwcVlmN3FJUURwaEFjLTk0QkJHeXl6cC00eHU5TnRKQk9fWDhId2hfdG9rMUJBMXI4dDNmTS1YQk5ybkwzQk1kR2dGWlpjWWVwV0hReHNmaDlBRWcxYQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "def73fc6c341",
+      "title": "AssuredPartners buys Baronsmead Partners",
+      "source": "PEI Private Equity",
+      "date": "2026-11-27T14:47:14Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHl5WFM1dHg0TDBfNHRpVVBNY2VCZ3RZOGpRNERfSjNISjQ0X2RoNFFQUlNNU1Bqd0VpbTlzeDM3cm91WUhYSzI3enlURTE3VzM5ZGVYNU4wX3FBTm4wTlhIRmNVN2didlJpSjRwY0lJMzRndlotbS1GQm5KUlQ5NUF0djZ1bGwxY2NyNw?oc=5",
       "isNew": false
     },
     {
@@ -134,6 +174,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejNpZXpjUEZqelJnc3hsMTZ3aXBwd3c4eUFzRGZiQUdGMG9RejVqQzhkX3g1OXVYWHRaWldDY1JabVRDd3FkMTVROVZvNnlXVjdicVJtUEczcV9TVnJrV3AwTU5lSWQ1cjd6cFhBMnZZd1g3eFhWZDRPQ2JsV3BOdXllUjBkVmVrSjRVQ1lmVQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "697c7293359e",
+      "title": "Capital Market Outlook 2027",
+      "source": "Deutsche Bank AG",
+      "date": "2026-11-26T12:16:04Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaTJjSVUzbHRwMXpCOVhoY01vdVZwU3JDTk8wUUNkNUhwblRoOTFFQ3lyT1JlRzFHX2ViNDB6WHFZb0dkOVNad1ZyMVZIOHJ0dTFnQ1JTdzY1UXEwY254UTZHTnh2QVk1d1doaldVWWNvNEhxRTVuck9FckpOWDJSMVpVUXVmSFMt?oc=5",
       "isNew": false
     },
     {
@@ -254,56 +304,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8weHN4Vi0tdFFIYmhmcmdIWUJVRVdWRmE2dTZwdmZvczFQbFBPNEo3c1BLWnlTTkU5NXh2ME14Zk5aN3p4TndaUE43aGhybUtlRF9fTXJrVGZCU2pwSTJrajRpZTJCdVJQRVE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c5e8ab3d3dd9",
-      "title": "Real Interest Rates \u2013 Restrictive Amid Cross-Currents | Speeches",
-      "source": "Reserve Bank of Australia",
-      "date": "2026-11-24T23:50:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8weHN4Vi0tdFFIYmhmcmdIWUJVRVdWRmE2dTZwdmZvczFQbFBPNEo3c1BLWnlTTkU5NXh2ME14Zk5aN3p4TndaUE43aGhybUtlRF9fTXJrVGZCU2pwSTJrajRpZTJCdVJQRVE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "dfb370547dfc",
-      "title": "Canadian dollar hits 11-day high as investors raise BoC rate hike bets",
-      "source": "Reuters",
-      "date": "2026-11-24T19:32:02Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZnA4Z09LNE81VEdjeHA3QmgzbXQ2ZGRtOEMwQUpRYTA5UUN6WnNvN0dlS0p6LW9saDNRUzVodE9OdnREMThQOHhYTzNWdUhnb291VHZkRW1IZHE4akJpRDE5OGtMM2FiTUNUN0RwYmRJcVlDNTc5TW11NWF6VzB1RmF3bnNUVkpNbldqZ3VQSTc5TVlweFQzaXhDUWZsdkNXaDZ1T0tTODdyR0I4RFZBOVBZdzU?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e07bf853d547",
-      "title": "How Yield Curve Flattening Reflects Fed Rate Expectations",
-      "source": "StoneX",
-      "date": "2026-11-24T17:31:28Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSm5BYmtHam9RWXB5YmpKTTdOdG41cFdLcHN0OEJXa2ZaRzVkaUNjMUpRd0oyNXdodXpVdFV5SDEtOFExVzVNVlBlVzZQckF5VjBRdWpsd3FqZm9hcUptMFJBcHFsVWhtMnB3RFF2dVR0T2JzQnFidG50OUszTGxCUnZCTE0wMjhJaU95b1pLOVIzaDJtc09DVFFKSFE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "39670397679f",
-      "title": "Franklin vs. T. Rowe: Which Asset Manager Offers Better Upside Now?",
-      "source": "TradingView",
-      "date": "2026-11-24T16:38:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcm5mQWxRUktVd0t2QzZia3hmMk1rX016TjFaU18taFRBLTJIWURvanhhTEtFTVNkQ1I4Vl9ncmRHdzVmV2ctMzVqaGVoQXFzNVhBdHZwcVhkTFF0OU9wUmM3cDd2bE9jZDlnUTA1Mk11bDMxT3VJUlU2YW9tS29LYzdieW1zNlVBaGtkODZBZmIybU8xbGs2QlJoamtxN0Qxd18xUVpQdmJpamV5aldOWXVoZUlYUmZwTGcw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "281869afd18c",
-      "title": "Global Gold Prices Plunge 36% From Peak, Fed Interest Rates Blamed",
-      "source": "BigGo Finance",
-      "date": "2026-11-24T16:05:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbklkSWE4N3FCaEd5TGVNQUo2WEdxRDlhZFp0ejAya2g1YTJPMjY5VXVuQlN3MDYxNzRBcFpydVl3OGl2NUxEZ2VRQ3VaclRVTFQ3UmpTOEZCX1p3WWVRNngyd2NhSDFYbHhTeHF2UDE1eUFodHc?oc=5",
       "isNew": false
     }
   ]

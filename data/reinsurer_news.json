@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:48:49Z",
+  "updated": "2026-12-02T02:34:32Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 6,
+      "count": 10,
       "error": null
     },
     {
@@ -65,19 +65,19 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -89,13 +89,13 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -245,6 +245,18 @@
       ]
     },
     {
+      "id": "9fa928500f9c",
+      "title": "Reinsurance Group of America, Incorporated Stock 12\u2011Month Price Target Raised to $299.89, Implies 12% Upside",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWpxSkllV3lDNU1HSFNSSWxsYm9aZF9PTzl0TDRkejNacDRlQWlvdWp5V0FQUC1wM2tkY1NVZUJnRERIN1hDOVVQOTFDcG9NNTRtWUpXbWRCZFVYM3M1eWxvaklnOEJiU2ZJSDRLNzVHOFY1ZU04UXBOdk5BVHNDdWJ2Sko4UWxhV2xKa0FQOHRBQVEyaXBUcVRBQ0RBZTdIQnR6VW5VNk13V2RXaHlBMnBxRzFkOVI4TGxVTUM3TXpFa0xhRW1uWUhrdXVhNnVab3pPV0M4VGUwc283VTJPNC1qeUZvY3RVVGdTeDRkQ0hTRTVyWC1vWFlB?oc=5",
+      "source": "TradingView",
+      "feed": "Google News: RGA",
+      "date": "2026-11-23T10:20:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "8dc68b61e3e1",
       "title": "AM Best Affirms Global Atlantic Group Ratings",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkVDcW8yclNsMGVyQnRjZVBsQnhpckpVenc5bnFGNFhwcWU2OEZLWGxIU3JGd0MtcW1ubkQzWHZpNkNpZEdWYzdYX05ZRVl3QVFnc0xobnNCZWdIU2dhREVRUFZDdWRibDZJTkNsV1JnUVB5S2Zva1NZVGs3VmhVNmFIVGlrQ3VscjdpMjVzTQ?oc=5",
@@ -341,6 +353,30 @@
       ]
     },
     {
+      "id": "586266105b47",
+      "title": "Miles Kaschalk and Charles Schwartz Named Co-Presidents By Venerable",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVG9DNG5FeVVOUkhsY2FwRzM2OU5SV29WdFBjMFp5QTZNeEMtbmhPODhoZUM5TUlvLXJBM2ppcWk4dDNnWWhBN0pLQ0dUWWN1X184TE81VGdUT1VfOURKNUZpX1pNOFNKY01RV1dDS3Z2UVF2V2ktWUNhYzRZM21oX1d4RlE5aHhuRWxPcDNsZ1JCbXZFdmtjZnNHSmNoS1NBMEdHbUxR?oc=5",
+      "source": "www.lifehealth.com",
+      "feed": "Google News: Venerable",
+      "date": "2026-11-18T08:52:52Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
+      ]
+    },
+    {
+      "id": "074e3e2c5895",
+      "title": "Sagicor Earnings Call Shows Growth Amid Market Volatility",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnJLMFBNVlBJSFRJVEpGQjZmSXBSaFY4eHBfOTRIaGZySjZHWXpueGhra0EzbTVqOXpvb19oS19lTVpXZFB1RmVPSWZmNVpxM2hTRmZLZFJPdVI0akRSVjZWTm9ramNnOEtoanZsTVhXMzRZazhPVVQtZEFGYWlOZWVuOXlmRG1hbmQwVU5qOVdtWDQ1aHVGWlU4bWNuNGRmUThhUEZxc25YdlQzeW5VYWdRVUxxa0g3Q0Q3cTFHWExPMHVSbUJUZkpCVWxRZjFQd09ZVDBJckEzYjg?oc=5",
+      "source": "The Globe and Mail",
+      "feed": "Google News: Sagicor",
+      "date": "2026-11-18T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
+    {
       "id": "a14da8aebe5d",
       "title": "Fitch affirms Fortitude Re\u2019s A- ratings with stable outlook",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFFyMUJQQ2VycmNaamRGQ2Jmck4xXzhfQzROSWtzZ0RxbWVsc3ZaUmFKSlpFVmNoeEd2YUR6TWpJb1dSbXQ2Nll0Umpzb0ZBeUdTTDlzcG9LVXlYZ01zQ2lBU1NnWmtPOVRYd0JPM1ppc3o5eHBaZlVzbGR1T3ZMXzJnVWJraVpDNWhfaw?oc=5",
@@ -374,18 +410,6 @@
       "summary": "",
       "companies": [
         "Fortitude Re"
-      ]
-    },
-    {
-      "id": "074e3e2c5895",
-      "title": "Sagicor Earnings Call Shows Growth Amid Market Volatility",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczlZTm9YVVV2dlJ1VklPel9DOFNkQ2V0NF9wS3pOZFE2OGtkUlBCeTVJcEd3TkR0WVhRODJ3WWJzSVdHMWlCY29DM2d4TkhlaDhWMFJ5NUY3LTUwYnI4M3RiR2ptQml4MU9FX0lmYkd1dXF2RjhnUGRra25FSDlhSDh6cjRsS3p0U254c2k0VlpwRkxhbjBYRE1NcWY1d0JENkVCdTVkWGJIR3VCT1E?oc=5",
-      "source": "TipRanks",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-18T00:24:38Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     },
     {
@@ -1919,18 +1943,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-10-18T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "64bdca379950",
-      "title": "Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5",
-      "source": "Yahoo Finance Australia",
-      "feed": "Google News: RGA",
-      "date": "2026-10-17T21:45:12Z",
       "summary": "",
       "companies": [
         "RGA"

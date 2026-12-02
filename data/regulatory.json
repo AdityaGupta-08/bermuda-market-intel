@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:48:47Z",
+  "updated": "2026-12-02T02:34:30Z",
   "naic": [
     {
       "id": "63deab33188f",
@@ -29,7 +29,7 @@
       "summary": "",
       "source": "Mayer Brown",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQM0daUjhIcEpucnl5M21LUDRnamd2aXVvOHZWU2FLYk52NUdMc2diTGhBaTVkR2JrTnVkbzMyUVdKWU9lZDNPeVc2WXJrOVloMkt3NnpVRG51N3BIQUZlSHlvS1k1MHZXNmUtVkJZYWRRMmttcDBkSV9UalRTQlRxN0Jna24xRUd6RU85MXJpWlljTm5rNEFMUmpmWl9NRkpMcVpNN1Z0TkliVHlqcGF0Tk5jeDAybFlZWHc1dXhIaWlIam15YUJNTU5DOXFOTmFVVk1DVko1OUJqSkVuNlFPU256dGNialk3Vm5vMHdGY3kwTEdmTU1tQldYSmVaczc2T3Q5UUxVVW9YZjV6b1VVejZKblkzUTNqUDhWUg?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "92052d807dc3",
@@ -271,7 +271,7 @@
       "summary": "",
       "source": "Captive International",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjJzdzB2NHN0aHp4R01wcnF3ZnNEckhZS3JtM3BZbzV0Tmt2MS1Penc2dHU1RWlqQThwRUlQZUlvbWkzX2Z1MWNKSl9YWjJKaENxMDZGQU1tcmVUV00wU3VOLWxYQVY3a01TYTY3TW1JSDZIOVF1ellxQkc0QU9mRkM2bUdEcnFfdFFIdXF2UzBmN18zRU9remNSbnJONlRUUnVjYzh1V3A?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6e839d293fc0",
@@ -523,7 +523,7 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThuRUhhYWM2SXRTcFRGM3Y4VzRwMTR5VVVBd1VuN2xkNWhTYnFhdGVFNVZBY0lWWHBub1ZUQnJPbW9VRURKeHBxU1VfU3BuYm5BeVdkOXpvZ3ZkSFRZNll3WlNtWF9SdExPMTVpdjg1SUh1Ny15MUd6WnI5V0gwYUk5LWotXzc0TTBQLUljaEZ6cTNNYVJMbQ?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59fecfd4ed21",
@@ -613,6 +613,16 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWkZQbjAzcXNaUllQYlBybGZvTzBKSmxuRnAxTUNkT0lnUkNIQUk2anIxZmlOSUFyYi1HS1g2Q2xYd0t1RHFrc1d5bjY5aE9JdGVQZWdXdlloU0lITlhoYVZac0JEZ0lwazVUTVBJZ29vbV9wOEJDekdERXNwdzlCc2FSdmRMNjFCbGs2MEhqSWNPUzVEcmQ1b2UwdUZNcW9JX1BaT0p3RXpkdEhtMUZkcUdqOTk3ZlRxbXFkRHNfQml0RzdqRE5XVmk3eEpITzVWMmsxaWgtVTZIOXFINURFakZnN09EWFNDMVJyMVVwVHgzT29FTXFj?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "03b18c574283",
+      "title": "Cayman Islands new AML Rule and new Sanctions Rule \u2014 practical guide for the insurance sector",
+      "date": "2026-10-21",
+      "cat": "General",
+      "summary": "",
+      "source": "Walkers Global",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWlRaQWIzVE9JMjFmd3pRdnN6WDJVNHZad0FfTlhCWmxPNFhoWXotQkJMaE8zdHRrRVlVRVpwN2pNYl9GMmtOOGVabXdXcHYyNXVfcUtpSl8ydlhwMkNadGhrVFA5MG5LTjJ5dm1FNFhWdk5EdXg4NkRzSW5tRHgyeHNmeWthOUkzZEFHNmhMWnk4Nnh5R1d1UHhaQ0VqbW40WHQ1Y3A5b2djbVhUcm8yS3JDTHlhMXNaSG5NS1AyTUUtV3lEczJsTWJaaVdKTjVYc2UtVW92Wlo?oc=5",
       "isNew": false
     },
     {
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOExJOUR1WmRJYnNJZnlxbl9UdkN0NmNCWlMzMlRjNHdpS29vNVZwWVJUQmQyM1lNV2FiNXpDSzNjRWN5UGZpNEdOcEJVU2NEckkzSzNTSGxienZiUlc4aDhZUlBfQ2NLTkRiRndWYzVPZlU3dW54YzZhTWpuc0w2czFFS0lydzZ0MUI0elpkVURlUlN0WlJBTU5WSGVWZldEczU0MzBtcGZuMVlTalZsa29qaTVOdGV5YlFSMEZQN2ZyakczQi1Ebi1kNHB0VjVBajBrWjdVc0FZWDdzMXVORjBVT012enhCZU5F?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f2098eaf6703",
-      "title": "CIMA backs UK\u2019s corporate reporting consultation",
-      "date": "2026-09-09",
-      "cat": "Reporting",
-      "summary": "",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeF9SQlBiWDh0TjQtUlhxMTZyV2dqei1RSzNVVS1qczJ4cWktWmtmTGNCTG9XcS1CamotVlNRV285MmJWRWNpOUhDZjBLR0JFQ1RCLWllQVJCOFB3cGFOUnVjVTNST21RMXVndUlySEc5SXF6dmd1ZUFFbmxVUzlnZ2c1cWdNaGJiN2hORmZSWlNFMzc1dEU5a3J0bUhtOGM?oc=5",
       "isNew": false
     }
   ]

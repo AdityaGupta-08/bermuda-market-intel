@@ -1,6 +1,6 @@
 {
   "results": {
-    "ust": "ok",
+    "ust": "error: HTTPError: HTTP Error 404: Not Found",
     "jgb": "ok",
     "gilt": "ok",
     "eur": "ok",
@@ -13,6 +13,6 @@
     "inflation": "ok",
     "myga": "ok"
   },
-  "run": "2026-12-01T05:48:31.972408Z",
-  "_fetched": "2026-12-01T05:48:39.193685Z"
+  "run": "2026-12-02T02:34:13.533099Z",
+  "_fetched": "2026-12-02T02:34:21.186997Z"
 }

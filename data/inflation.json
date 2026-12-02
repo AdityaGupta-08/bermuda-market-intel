@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:48:31.523562Z",
+  "updated": "2026-12-02T02:34:02.168170Z",
   "countries": {
     "us": {
       "series": "CPIAUCSL",
@@ -21,10 +21,10 @@
     "uk": {
       "series": "GBRCPIALLMINMEI",
       "label": "UK CPI all items (OECD)",
-      "yoy": 3.6,
+      "yoy": 3.7,
       "mom": null,
       "trend": null,
-      "date": "2026-09-01",
+      "date": "2026-10-01",
       "source": "OECD SDMX (FRED series discontinued)"
     },
     "eur": {
@@ -38,12 +38,12 @@
     "in": {
       "series": "INDCPIALLMINMEI",
       "label": "India CPI all items (OECD)",
-      "yoy": 5.57,
+      "yoy": 6.09,
       "mom": null,
       "trend": null,
-      "date": "2026-09-01",
+      "date": "2026-10-01",
       "source": "OECD SDMX (FRED series discontinued)"
     }
   },
-  "_fetched": "2026-12-01T05:48:31.523566Z"
+  "_fetched": "2026-12-02T02:34:02.168175Z"
 }

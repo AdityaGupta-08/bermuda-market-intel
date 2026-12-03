@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:34:32Z",
+  "updated": "2026-12-03T02:20:49Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 10,
+      "count": 8,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -89,13 +89,13 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -113,6 +113,66 @@
   ],
   "items": [
     {
+      "id": "586ffa3160e8",
+      "title": "A one-time award gives Michael Galloway 10,877 stock units at Reinsurance Group of America (RGA).",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0otTUFCVlk0dVdrUXlNQlItallTWlNZT2xPMmR1MWxQYkZnRVVEVHZVTzBNazNUUnotdDUzVG1saHVvRkpPVlNLRFRDWC1xRXBNb3NxMjdyelJSSnJmWU9ZRkZnRXM0dnA3T0ZFelI0WFlfcDBIV3hLWm9BdUl1bzluelQ4Y2tIcWg3VFB0d292SUx2b091UU1QcVFVZ3g0WU9XcWRoeHBTRjhpQTJsYllSTzNKMzQ3ZVkteTFQcEJ1Zzg?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-02T21:25:50Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "0c71af137c8b",
+      "title": "REINSURANCE GROUP OF AMERICA INC Initial Statement of Beneficial Ownership",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU01wMEhWSVVTUldSTDhvN2YwUXlKdzRWSWNla2kxZVZMN3lnQ2JSc3VNVGdJVmdHZHBHS0cwZWZjT1AxYm1meGROdlJsb25hN1JXUUtlQjFJYzZ0a29vQklJQlRUc1phaG5JOXhGRFBfRlhWMTM4dlhuWXN2T2JFUkFVTUZNbTY2OTYweDc2MXFwVXRCUzFYS29UaVBTUjZhNEw1OUhoN280NkJMSThmY20tdzVsWmgtR0YyRFp1ZmZKblU0N2MybEhR?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-02T21:23:16Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-02T16:49:43Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
+      "id": "f1de125d0e6b",
+      "title": "Are Investors Undervaluing Reinsurance Group of America (RGA) Right Now?",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGZTTkNkbTh0bUxSNVVFVFZBWDM0by1JZEhuM1hxVDJxdFQyOGVzbjk1TGxRMzRabHBpRFhyUmRzdDdqR0NFcVBuaW5WTHZJclMwYlRLSlQzRGxtZWszTHFBc3poS05RZUpiOGtpUTRBbFVfdld5TWZpVlhNTW1DNWRhQV9NWHN5a0dmMmZnUzNYRFJlOXRKV0lPNjJIS1NnOFE2Rk1vMDdFbGVTREQwRDd4NA?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-02T13:40:03Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "fa4d6891793d",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Options Chain - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2NIR0s4RDFEVGdUZzBvSm1nOGR6S1FEMVN6V1VFcXhfUXotTTRxRG93R0NnOUFmOEczZ1dFUHBsUnZGUE1sTEtqWnpZZGNtU0t0Rl9ZZWU4RGVOcjZ6Nl9zOENUTTNrVjhYODJMeWN3ck1QeTZ0MURrd01nd0VhWk1tdi1aV2hJUkJ2ajBoVEQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-01T14:43:50Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "1fb246da3f49",
       "title": "Why Did Sagicor Financial (TSX:SFC) Post Core Income but an IFRS Deficit?",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUN5aTBRLW13WXQyQzNoZjh1dm1seEY3WWVTTlV6dy14Y2hZLXRuQW5CaDdlbnNLYnduWjlCLVBoYXoxRFAyNHhsTHhFbmtwV2NlOFBjWXQwRkRMM1pSTzJTemZtRmJFUGxQcXVNeFgyTGs5XzV4cmNLSlRxSFF5VWUxenItMUt1UjdpSHZwVDhDZmNuU2xqdmFVd05sVVpCcDZVWW5GQVZ1VXlkY0hPdE5mLUU?oc=5",
@@ -122,18 +182,6 @@
       "summary": "",
       "companies": [
         "Sagicor"
-      ]
-    },
-    {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-11-30T22:27:49Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     },
     {
@@ -1922,30 +1970,6 @@
       "summary": "",
       "companies": [
         "Catalina"
-      ]
-    },
-    {
-      "id": "f6065ee34602",
-      "title": "Sagicor\u2019s Caribbean deal heads to shareholder vote",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckRJeFFyMXNUUHBTUmRmUERlWkl6bXZNdXAxTG00VWw1MVpoSFNteUZvaEhJNG5kTGtXUE1XSi0teURIYUV0UTl3ajB3cmJPTjFMcWJqcmhHOE55Tmc2WExNVTc2OVlTNjRwTnBER043X0hMUVh0X1lDanpJV3hfS2NheTk1WUVEeHZSYTdKLVkwY3BU?oc=5",
-      "source": "Jamaica Observer",
-      "feed": "Google News: Sagicor",
-      "date": "2026-10-18T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "48052574ff22",
-      "title": "Reinsurance Group of America, Incorporated $RGA Shares Newly Acquired by Assenagon Asset Management S.A.",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0twQzhQTVp0U0hBQXlJTnZXSEMyY1RnT1l0eTBqS0dWMU9qN09sTE1FTW9fLTNvc0x3VVE1YmR0Wll6V1EyNXROV2pvOGd0WW5GUnUxNUNIN2U5dkhmeURDX0ZmYzVScDlEZHBtdm5GemxJX0Y4d28zQWhMeEVJT1pOdGprMk5DNDdNTVRBcVppVlUyQk1BbmQxTnVtYXdhV1RzaUNoUkFDMURCai0wOXphUVJLUThOSDExbzdEU3ItdFpSaWtST3FXc1pmelc3WjJpNHZzY0Fick5Rb3doV21EcFNFemxHdU9GNTdDejdZdm8?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-10-18T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

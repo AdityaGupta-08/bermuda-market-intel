@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-02T02:34:30Z",
+  "updated": "2026-12-03T02:20:45Z",
   "naic": [
+    {
+      "id": "43012fb70774",
+      "title": "The NAIC issues proposals on risk, structured credit",
+      "date": "2026-12-01",
+      "cat": "Investment",
+      "summary": "",
+      "source": "Private Funds CFO",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFY5LVRoTFVmZlEwQkVyLUhNMFpwSWl6S2RWenRtWmw3M09jemMzWkJ4MGd5dkYxU2d1b1dGb0I2OFhRRTdMd2k5S2lXUE9VSXlzXzloUzNGV1M2RXh0NTVLZExwUmJ5amJJcHFOWlJXN0VySjE3cVFiajI5UmJLMVVoR1NpU3RFSFVEeQ?oc=5",
+      "isNew": true
+    },
     {
       "id": "63deab33188f",
       "title": "Hawaii celebrates NAIC reaccreditation",
@@ -19,7 +29,7 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYUVYYWl6dlpPN3BuNTZDS1pvaUU3WVFaSUVOMFRMNC1yR0pqRkVhemkyTnJXdEFHaXAtTUNiekpzYmY4bG5JVmJPNzVPNlF6YS14Y3dEajlHeWJpY290NHI4eVdiY1UxNHhXOWVaRjVueEVtelhJQUJmQ0dYdU1yLWN3WXdiOEJ1QjEyak9UcWVya2lOQTNiYl9mMzR6MDY0MmdtMGNodWtQdmJWV0FNXzNiN0plcnZtWGN1eUd5ejhwTElKNmFya0JMZGFZZ2JaNFIzOXhkbHdYSTJ2MUtjMUIzN1JnNTNjem82ZHBCTFhPaE1yVDltSjZn?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b8bf7650f4a8",
@@ -240,19 +250,19 @@
       "source": "Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeHhybHZRNlRfaWZCcXZ4Zm9pVjgwNHppTTM4UjdyMjFEcXJwWGlxU3ZEa0NFeWdoZFhCakd3eTVTcFR2eVd5ZGp5RjZHZnAwRU05S1AxOGFrTXlFa2RHMlJPN3lnTTl2SzVuWEw5ckpwSElSbXJNMGZFVkphZVlmTDBXSDc?oc=5",
       "isNew": false
-    },
-    {
-      "id": "98eb23f8129c",
-      "title": "NAIC proposes $204 mn budget for 2027 as AI, cybersecurity and regulatory costs rise",
-      "date": "2026-10-27",
-      "cat": "General",
-      "summary": "",
-      "source": "Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdERnT1V3ajJuSzZ4VllmNHFqVnNPYmw2akpBRzNiUElBZEozR2xlOFZIOXJWTWlGejlDenp4MWVpS1dMZnUwTFYxRkF2c3lKVm9wangzTWJYX3lMSHl4RGhlaw?oc=5",
-      "isNew": false
     }
   ],
   "bma": [
+    {
+      "id": "730fe69a30d6",
+      "title": "Bermuda sees opportunity to connect risk, capital, ILS capabilities for sustainable finance: BMA",
+      "date": "2026-12-02",
+      "cat": "Capital/Solvency",
+      "summary": "",
+      "source": "Artemis.bm",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0pWRjRzVlVYaVBtMXlEdEFKSVBKQzNGU3owVElIdUFsYjdQb3BSX3AyVHVHLWZFWWd3OS1NdEdTd2N5Z0FhSm9aR1JVemVScl9aSnpMOHNjcW5wMHNxRVl4NVJHcjFFV3N1Y2dheVNiSDZ4dE9aOWhramtXTGVUZW1jcnN6cTZUZGFmQXE0dEM4Wkg4MnUyVXJmMS1hSG5ENTBSMDhabTNLMVNhVS1HRjNDTktjU3VGZzBWUDhRSQ?oc=5",
+      "isNew": true
+    },
     {
       "id": "3451680b641f",
       "title": "BMA sees potential for digital green bonds",
@@ -261,7 +271,7 @@
       "summary": "",
       "source": "Royal Gazette | Bermuda",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU1fWm1pU0tpMzVTcXFYR3dQZ3B1MGR3V1lVWHl6RVZBZ3FmN0pPWVd3Mk5ubmJCU2x5QTdiVXhqY190RlZJQWY0QS1UbGNDZE40dG9MTVRmVjNFMUdaNWxCdVFGOVVYYWpGcTRuc0R5TlphRGFEZXJfQUxhLWN2WGkzTXdIRWU5aEhaTmVJQWE3enk5bUtEank1a3RseUpuNDg2YnZUeTZwUmJIZ3lKeFEySHE5bjY3UUdpNUh3?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "917161c48f91",
@@ -341,6 +351,16 @@
       "summary": "",
       "source": "ICLG",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV21ZczJnRm1sQmlBTnpHeWszQUJDRTc0bVhPa3k1RXhnOWlXUG15R1N6NnZxZnR2eE5JQ1dSb2ludFlmWm0waUdWeVdNSHl5WHBheTBXaDBUREF3UUl2bDlMR0VCZUNyczIzMnVLRV8zbkJSVUZpWkJWTG1BZVZNMjFFUVdtZXZERTdkclZ1TmM?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "4d14a38b73be",
+      "title": "Bermuda Monetary Authority 2026 Business Plan: Overview & Expertise \u2013 Banking",
+      "date": "2026-11-01",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQlFBbkpXTV9Rc3RmaTJJbVV5TlVFRW03czdOSS1ldWg5ZGdPSHNTNV95dkhJVkJBMFdPdU51WEE1RUs0aWJUZ00tTVA5d2lzUGF2c0hEWk1obkN4Zi1ZTGh2V1VCQ3pBZTczWS1Ia2hwNFFWbzhDdC01RTVwM0RrV0VKNFV4Z3hDYmxnTXdwdEVxRTBWMzdtam9fQnlZTjRYU1dwWmdNQ2NGQUJIdTdFSHI3U0djT1pRMDRSYk1KOUtBdkpXRGRoaWg4V0MyV1o5YVBQSENEYlROcjNEdmxtQlFlTmJ0RkE?oc=5",
       "isNew": false
     },
     {
@@ -482,29 +502,19 @@
       "source": "Royal Gazette | Bermuda",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODFlYmgyMFI3WERhbFZra0JYS1hGWkRLSUZnU1JnUlZBcVpMVTRZV2xGNkItdG9SN3cya0pidjNXSHplekJWNmN0S01PVkg1c3hlcElNUHBsbGxPRGl3NE5jaTR4VVhxV3ZSQ2o2ZGJCbzNvTUQycnpmdUZwcGVsNTVMTGZ2UmZJdHpKUnBxRjY0UjFIUXo3bEpJQ0FOWmdDb0xWd2NFR2s3Yjk2bG1zZWdCaElQZw?oc=5",
       "isNew": false
-    },
-    {
-      "id": "7d8bf2092d2e",
-      "title": "BMA proposes framework for failing insurers",
-      "date": "2026-09-23",
-      "cat": "General",
-      "summary": "",
-      "source": "Royal Gazette | Bermuda",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHBlemJSQk94d1BtRENremhtVnlsb0tGRlVhSjVmVEo1YW5QSHBzVzRZSkVVWVNLQnhNXy02aHpLQ2Y0dFZ6aGNJZWZOdFk1ek9zdzI2OEhEZGVZdU1vdjE0ZjlGUk1sd29oVGpEWDhsZGJjaVRmN3RGX3pMdnJFNHlMZlpqSGFEQkZMektMaDdDY3JNLTZ5UGdZQjBCOUdGSEY3RXVPSWhpN1JTdWVlOA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e97907d2e3d7",
-      "title": "BMA Sets Out Phased Path To A Bermuda Insurance Resolution Regime",
-      "date": "2026-09-23",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMklJSHdYSzVwMndCOWI2RUFOSjhOYXYwMXFnRU9UdGJMSkZSN2kzTHFmUkgzQ2lhQl9yT0FtOVY4WlN2ODVoaVZiVFc5RkxScTAzZE8tdzRYRmR0ZEp4Y2VwN3JfbTVaV3kzQUNHNFpjNkNyTVQ3ZGlMQkl4NDU3aWNKR3FTZmsxTWVrQWJJVjJnemFIel9CV1NubHg0alg2a3BsTVVILVVUV3QyVU1NVXc2RXZMUnhHNUNjbHpB?oc=5",
-      "isNew": false
     }
   ],
   "cayman": [
+    {
+      "id": "c10dcb23965a",
+      "title": "Cayman Regulator Proposes Revoking Francis Drake Licence",
+      "date": "2026-12-01",
+      "cat": "General",
+      "summary": "",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUZ4VHB6UWlaT1dfVVJCeHg5TF9MSzN3MVVxVlhJbGZGRmdsTG5tYXg5cG42b25uUHR5bFByWlpsS0czazc2LUtReUhsXzY2aGh1eHc5Z1REZEJTN2FIdnNzSUNPS2RJLVE5Wm9aWHNtOS0zSzhBQ1Z3bkpjalNZa0Ytem1TdlRwdFk5M2ZsMHdEZmxzRjJIdWRLUQ?oc=5",
+      "isNew": true
+    },
     {
       "id": "b7672e9c4a37",
       "title": "VASP Registration in the Cayman Islands: A Founder's Budget and Operations Plan",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOXzJlNWg3NGoxUFhya05Ld0FLVGJfTHhuMmw0UUlzbTlMdmJWY2VCaUdZZ1VJNmhJMzRUMC1oMjJBeWdQUGRCcEU5LVJBSll3ZzhFaWJFYWRaMm1oQU01d1k0X05MUUx5Tm1Sblllc2cwbnF5ZHhQZkktSnVoQUVNaGpvSXQwaDlhemRiM2gtTG4zbmFqWDF3WWR1WjB5V2VIUXM3UWY5c3hMaC1GdXAtZjRaeC1PMVVkbjNMRDB5Y3hkbVVseGY2TjVQUEktY0pkYWI2cFd6emFaNDRjVXdZTTF5ZHVkemRLS205dWVERXgwNldrWWhqOHZRWjBsMUI4?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "41b6b315b366",
-      "title": "New CIMA AML Rule And Sanctions Rule: What Regulated Entities Need To Consider",
-      "date": "2026-09-16",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOExJOUR1WmRJYnNJZnlxbl9UdkN0NmNCWlMzMlRjNHdpS29vNVZwWVJUQmQyM1lNV2FiNXpDSzNjRWN5UGZpNEdOcEJVU2NEckkzSzNTSGxienZiUlc4aDhZUlBfQ2NLTkRiRndWYzVPZlU3dW54YzZhTWpuc0w2czFFS0lydzZ0MUI0elpkVURlUlN0WlJBTU5WSGVWZldEczU0MzBtcGZuMVlTalZsa29qaTVOdGV5YlFSMEZQN2ZyakczQi1Ebi1kNHB0VjVBajBrWjdVc0FZWDdzMXVORjBVT012enhCZU5F?oc=5",
       "isNew": false
     }
   ]

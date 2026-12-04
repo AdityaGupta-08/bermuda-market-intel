@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-03T02:20:45Z",
+  "updated": "2026-12-04T04:20:29Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
     "Rates & Macro"
   ],
   "items": [
+    {
+      "id": "2603a75bc05c",
+      "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
+      "source": "Bloomberg.com",
+      "date": "2026-12-04T01:39:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHc3NUstb3FIaGFHb2xBcVJYNVlJTFhpSDdMZi1fUnJGSHdReUljLWZfal81VUF0NnpwZEo2d1ltQVJucGxjSDhveE56YjFfdHNPME5QcjB5SlMyei0xUG9GbzZMSTgySHlDaHBfUG1fSFlMTVpDaF9KWEh1NEZzY0RuU29mamxhc3hhR0dPM00wRWpIMU9aNXpvazZ6MGNiWlpDNHBWZ1JIS0kyenM0?oc=5",
+      "isNew": false
+    },
     {
       "id": "9f40d665ea38",
       "title": "Market Access and Insurance Investment in Japan",
@@ -27,6 +37,56 @@
       "isNew": false
     },
     {
+      "id": "ac1d8382a97a",
+      "title": "ECB's Lane sees no sign of unmoored inflation expectations",
+      "source": "Yahoo Finance",
+      "date": "2026-12-02T16:10:33Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjBUaDRXMjdNMEVXUWQ1OG9hNnp4d3NFZFY4NnhsNkJ5MnFJNHRfSzVZMWNoUnlyME8tWTBrc2plTU5jNWhsY0JTZFNadGVTN19ja0gtamw4YXZKTGtBTHB5aGMwLXRXQTBtTUxUNXU4c2FmRG5Lc01VZDlCdVVJRFBwbFphblpCZWp2b3lLeGg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c5f5db79f732",
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "source": "WSJ",
+      "date": "2026-12-02T15:51:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "78890ad1d459",
+      "title": "FX Weekly - All eyes on central banks into year-end",
+      "source": "ABN AMRO",
+      "date": "2026-12-02T15:22:35Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDBidktrVm9GaGxqS1JXa1I0aERTQzAzN0M1bFhhZVNORW5ocHFVRi1pYU5abmZDallkb3JiWGFvcEtUU3ZOVkZFb0w5a3o5UlI3dUlmbGtwZ0xxWVVob1VjZll2aGQ0bjBJSVhpNTJzd3R3VG5uUXZXSTNiVXZLekx1MUg2OGE3eTlqMy05RmItOU9TbmJDSl9rbjMzOE0?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c68553241135",
+      "title": "Golding secures \u20ac188m for second senior direct lending fund at first close",
+      "source": "Alternative Credit Investor",
+      "date": "2026-12-02T11:33:10Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFc1QnV4TWRUOHVNSGRVRXR3V3ZRVk1aaENnLXpMRjVseWtFWjY5X01DZ0RRRlhRZl81d3hFMGtWM1QtM1gybWpEeFN3Sk1OY3hFOC1aX1AtREw5ZklCZXRRYVZzSTA1N201dWVKWGFNanlrSXp6UkRZR2lfSmlxX2t2cWd1akQ5OUtXS05sWE55TjhERjNzYV83eUxMVGsxSFBGaC0zUU80R1dYQVlWa0hZYnV2MEMzYlV5S0RWcEJrUQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "174a9bc2980e",
+      "title": "Empower Rolls Out Investment, Insurance Unit",
+      "source": "planadviser",
+      "date": "2026-12-02T10:52:30Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdklPN1dPSl9vWlp0NW9MUnE2UmlEeDk3cXlVcE9XSkhKNTBBaGtHcEdnUlJkenAweHJiZjV3RWZkemFqX0ljSE5SSXRtUVhMd2pTNkxrbUFNeERzaFd1Q2I4ZmJHN1BJal9sMGhZTUhWZzZDQ2gtUi1vYU8?oc=5",
+      "isNew": false
+    },
+    {
       "id": "204fe71a17ab",
       "title": "European Bond Market Outlook: 3 Key Drivers to Watch in 2027",
       "source": "Morningstar",
@@ -44,16 +104,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQd2FfU2dtZmlGMkx2dXQ2Rk9GM1hzUzR0azdJZ1kyUmZJTXFINTRSZHFNaktGRHJjV2RtNElNS05vY0tUSEY1QnIzMzVqQ21zMHc5VmxhTDZNV3ZwQnNHX2NvQXNUVTJzanJwUm9xdTBsdzA0dUhLaDVJLUhiM2RHZWZOd0JIQUlvcldpNTZQQmdDUzZobWgxNU50aW9LS19nVjh0YWtkNXdiaEdrQW9LR0hnSXE2dlVEdnhzLUpLY0NjTEJVcV92eTFHY3c2VmV6dXlHRlZ6N3B6WlFQTU9WRWNnNU1qZUV1ZmpiU1RDWWdmak9VYkR2OWZLUkRBR25mOEJnUFJDMFVVNWJGUUZHTkF5Z2RfRmpEd0g5WWR6bE1WcTlyNXNWSzZXR0toQUtEbGJVRw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "174a9bc2980e",
-      "title": "Empower Rolls Out Investment, Insurance Unit",
-      "source": "planadviser",
-      "date": "2026-12-01T22:56:34Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdklPN1dPSl9vWlp0NW9MUnE2UmlEeDk3cXlVcE9XSkhKNTBBaGtHcEdnUlJkenAweHJiZjV3RWZkemFqX0ljSE5SSXRtUVhMd2pTNkxrbUFNeERzaFd1Q2I4ZmJHN1BJal9sMGhZTUhWZzZDQ2gtUi1vYU8?oc=5",
       "isNew": false
     },
     {
@@ -117,6 +167,16 @@
       "isNew": false
     },
     {
+      "id": "b56f71aba5ac",
+      "title": "Sky-high borrowing costs push Russia towards debt trap",
+      "source": "Reuters",
+      "date": "2026-12-01T13:04:10Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
+      "isNew": false
+    },
+    {
       "id": "ead836173604",
       "title": "Why markets price in interest rate changes before central banks signal them",
       "source": "investingLive",
@@ -124,6 +184,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnB5NFJ1bEZBaXhiM1lsTW82a3dOX0pnSHYwY3pxVHZ0ejhnd0Zvb3ZLWUJjbzgzNHpPc20wNk5na1ZCTEI3U3dkSWNpcEpSaXVjU1FpU0pfX0Z5ckFWeUcwZzVIeFVTWFdEcl9iS1ZoN0Qwb1ZVQWRBeTF1dy1RekFwcEx3dGNVcGhObzdGVXk3czV1MTl0WXFUYzBTMEhyU2xNTW5CcUQzS2xwZVJYc0Jn?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "682d4c287f3c",
+      "title": "Empower Establishes New Investment and Insurance Unit, Launches Search for President",
+      "source": "Yahoo Finance",
+      "date": "2026-12-01T13:00:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGlvUnc0QWpuUkVhdFEtMFNFUFpuenJhWi1tand5VG40NXN1bUNlemx3b3ZOa3BhUGZtUFc3Y0pmRDNnWEZMb3NNY29RMkY4TUxmR19kWE9fVTVwOGNWYVIxRzNQS2NhOGtWNlVOdFUyeVkyOHl2QzRKakxzRTBjbFVwR3RVVU1vYVV5Q2x0YkFINUI2QWdlQTFfNWdib05NMEZQT2xRUEtFdEVpcFRN?oc=5",
       "isNew": false
     },
     {
@@ -200,10 +270,10 @@
       "id": "e141011caf52",
       "title": "Asset managers risk losing insurer mandates over data shortfalls",
       "source": "Insurance Business",
-      "date": "2026-11-30T11:08:36Z",
+      "date": "2026-11-30T11:08:44Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUTRvenFlSWlsaUxQZHhzQ0s2dFdRN3Q0YWhhWl9MZWU0S21pQXpLS2hxVU9PZWNCeHlxU21OUUtBV1FoczA3V3dfOHFyWDR4aVk2SUktR0RlaVdkdTRqa3VOeVZJY00wSm1ZWldtbExPejFrWnlmTnZRclRtUFMya0NMUkFwWUJxeVpfWkR5ZFdNMUhzUm1ZVVEwR3lQNnliZTF3cW55My03VmJQUG51anJLMjRyZzd5cWZNMnlyLVFRemVrRmVXQ1lGbmp5UUJG?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONVozUXFXaWlFRlRhQU5FNUtIaDZaSndobnRoeXdkdnFsd1JHR2NLZ29KcEc3aWFFMDM4TmlmOVJtMGwzQko1WmhDLUlEakt2YjBTRnZyMUZ4d2VuQ0xsVVN5QTFoZEp4MlZxNmNlVmYwV0JlODNRcGJzaFBXYjludm8tSEVqODVMbTlZMTdsamZpNmxVMHF5WTlzWnpkczV4bFhrT3VKNmdrQnhPQ0U2dF9scWdBci1QRVJRSmUzcmtvclk5RkdFSEFweWFLRWtX?oc=5",
       "isNew": false
     },
     {
@@ -234,76 +304,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "171771bd3b35",
-      "title": "Carillon Reams Unconstrained Bond Fund Q3 2026 Commentary",
-      "source": "Seeking Alpha",
-      "date": "2026-11-29T15:56:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTVadWRlUnRLcGJ1VFJMYjJEUWdua3RFRm9HQjJudmNoZXcyaHQyU0JFSTc2NDFMOTE1cG1LbUtlSGFiR1NndmNwaGw1OHc1TkhMZnhtbGh1UThoV3FyWWhJUnlhUHR3OURZZTU3Y29fTlNJVUlIa3AxRGQ2NFlwbXlJSUZwYmE2aFpvSzQ2aDQxemtjbi1fMXZ1ZUdnYlE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "d006c1a03527",
-      "title": "Information in (and not in) interest rate surveys",
-      "source": "Banque de France",
-      "date": "2026-11-28T00:13:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGhHeWRhMHFIWnQxMnFXYXo3UDRKM1NVTnZSUHdpWndLM211THNtTHZPUWM1dUVRTUJpN0JyOEpxLWR4eVFuOFFvWlMzbFd4RDJuS1UzTm00OUF1N2g2SnF2ZFJaVUJCZ2lfVEhtMi1lZWpVQVZBSVpaREdFbFVmSm5mcGNYaUY4UzJVWUt4ajR5ajlBOG9XVlVIOGZZVWs5QlR1TmdUcFczSTJwbUFSWmdEZkY?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "dd674c152e97",
-      "title": "Is Brookfield Asset Management (TSX:BAM) A Bargain Following The Catalyst Brands Write Down?",
-      "source": "Yahoo Finance",
-      "date": "2026-11-27T16:11:50Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1ItaE0yUG1IQTZENU9tOWdadzFRdkJvTVk2c2VGMWVQalQ5U19DYUZLeV9HemFnSnk3bnZtRklTS2F4WXcyR19TYnFrdUtUUGdlcnBsZVpFaEpLNjc2QnlXcVEzRVp3eXk2bW54cVhoZ3pYYW1hcFJvb3JSRzZoUmZLWjQ0eWVRb1BvZU9zOTlQOGFiVzRuX3JYYXBqSmJRUnc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "6ea47116be29",
-      "title": "Cedar Trace receives Lloyd\u2019s permission for US$300m Syndicate 1503",
-      "source": "Captive Insurance Times",
-      "date": "2026-11-27T16:05:18Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQjdOb2hXdC1ucXpCZ1pQZjZ1Z29SRzlsbE5sX3pvSTZTd1FaSjBtOEZ6NlRwYkFKQjhLamwzUXdlV3VlUW01NUFFcDA4X0tKZmlNN2plV2N3a29SZF80ZUQwUUJLY0QwNnVTVDJUc09MNnJrdm1PbUQ4SkpfaDFOYnBJVGV0b1lRSUNwcVlmN3FJUURwaEFjLTk0QkJHeXl6cC00eHU5TnRKQk9fWDhId2hfdG9rMUJBMXI4dDNmTS1YQk5ybkwzQk1kR2dGWlpjWWVwV0hReHNmaDlBRWcxYQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "def73fc6c341",
-      "title": "AssuredPartners buys Baronsmead Partners",
-      "source": "PEI Private Equity",
-      "date": "2026-11-27T14:47:14Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHl5WFM1dHg0TDBfNHRpVVBNY2VCZ3RZOGpRNERfSjNISjQ0X2RoNFFQUlNNU1Bqd0VpbTlzeDM3cm91WUhYSzI3enlURTE3VzM5ZGVYNU4wX3FBTm4wTlhIRmNVN2didlJpSjRwY0lJMzRndlotbS1GQm5KUlQ5NUF0djZ1bGwxY2NyNw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "df912c0e2cae",
-      "title": "The Rate Bets That Backfired on Hedge Funds In Europe This Year",
-      "source": "Bloomberg.com",
-      "date": "2026-11-27T06:15:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnJrVFRQNVNFbkc3WE5xRVVKbTJMdHFJTGdjbDlSbXBPc3lSRzh5YlZHazYzYVlYVE5IWDg4c2x6VDNNbVZDZF9Ub2s5SVVxNDlMV2ZvX2pzT3RXN1c2cW1nZXlrdjBONHFkNEJwTTFjVkxiLVE2Wm1QNTZfV1hwS3R3WFc0UHBaYVFDRHJBWlZ0WWlpTnFvMklqZlhKbzJrSlNvX044MnhGN2ZtSFpJSlRSenc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "37a1660a0904",
-      "title": "Private Credit Pulse \u2013 Q3 2026",
-      "source": "Legal 500",
-      "date": "2026-11-26T15:22:15Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHlQU2hsdGxrTGZ5X2JSd0ZESzZpdUJDdlIzNFNZRUFEWEF6UU5IOGlLa3NkVS1ReG50cW50ejZPLWNoTjhEUkJYZGdKZkpkblZxVVQ3aGJKQWhIVEgwYnZ6UDVxc2tILWNOcFJPMFRORGVIcHRTOEh1T2xHbzl1UDlTQUNJanBJQjBXenpLOXVtLU10OG5LLUJhb2RwcnBhZ3c?oc=5",
       "isNew": false
     }
   ]

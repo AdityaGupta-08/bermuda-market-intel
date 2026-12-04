@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:20:49Z",
+  "updated": "2026-12-04T04:20:33Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 11,
       "error": null
     },
     {
@@ -58,20 +58,20 @@
     },
     {
       "name": "Google News: Prismic Re",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 17,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 7,
+      "count": 4,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -112,6 +112,78 @@
     }
   ],
   "items": [
+    {
+      "id": "94a4a2055b99",
+      "title": "Dividend reinvestment gives Rand 6 units, bringing her balance to 1,655 at Reinsurance Group of America (RGA).",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTJiSVVSYXduZHNYUEo0dnJISHN5Y0hRd2RIaXQ4WHhtd3BDb3FBZllmRnhLUVEzcUNtc1pyRlU5Y0NCbHpWdG1QYVVrQ3UxcGxrR3NMdVZpQmlZN2VMUWJFUURjQjhCMEtrX0I2VnA4WnlDNE1fY096T0c5dFFsdy1IM2dXdjg3bS1icFBSR2ZjSmw3QU53cVhCZHhyY2owX1J5enR6RFhoTWdMbVN5VXR4MTJGa193cms0ZFh1OUlpVEU?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T21:33:58Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "da704b6f904a",
+      "title": "Reinsurance Group of America: Thomas gets 9 dividend units",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0I3RzkxNHNpM2hCU1RSazJXdjg1X0ZBTTItWU9PZndlSW9mTUZfU0pEZlJyLURScG9HeFV2cDhLbE9UMEtjR1U3RXVrQUk3dmptWHZyU3J0YmhUQ2w5TWtLU1lzZGNud19tUUQ0alJkQUFybVFUWnh4T0l1YlRyQ3RyZllrNTFDVTRXajA5Q283cTQtMkZ5YzUzTkQtWlNGNnlfQzUxYVFmTEdqV0pScm0tM0taNnFwRXNoUEV3TVBNdmc?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T21:32:23Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "d89dab81ed57",
+      "title": "A dividend credit of 6 units brings Gauthier\u2019s total to 1,655 at Reinsurance Group of America (RGA).",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN091U2VPZEpNRTFUMi1XX1hSZkJXaW5UUWFsUlJVWkNIR2hRdVZySEtSXzNqNWFNYW82bjBRbXdZUG12ZUs1eC1fRkp4dDJpNmJ6dnRwSlVjNzFyaEd3RlNSWTdPS1BGd3Q4bWNnQmt0Y2JNcUh3ZmNPaktzcEVkYk9XQ3BFckkxUXJrS0dFS04wSEFhdTN5ZzE2WmZ4U3VLd3NCZHlyRlNUWUhUTHJHbTNPNEw5MFctZDlqTVE2d1UzVDA?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T21:31:29Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "de3fb8ff36d2",
+      "title": "Reinsurance Group of America credits Tran 11 dividend units",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmdRdjNMNlNKREhETWs4dGlqVndSWUdfZ0RpZFFfanFOYXdiZlYyalZlclloclR4VnhqZm81WFBiZ3VrdzhpOFZncDhVZWtGUEw1am9YYXBkMjRpdFVwQXJfclJQNDhfMkhfekpqS055SEh0a0NKZWlJSksxekl2LVJOdlYxbWhXOV9HNnRuSFh0VnZVcGdQZ1MtLWcyYkRYVTZHMkJyeFkwMkNOaHZ4RE1JZFJUS0FKUzJHa2pTQ20tTTA?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T21:27:52Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T03:21:58Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "54808c72d29e",
+      "title": "Reinsurance Group of America (NYSE:RGA) Undervalued Growth Stock: Total Revenues, Net Premiums and Capital Returns",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVN0LUZRdWppTDJHNmxTWWowT2lnM3p0VEZlVk5ucnlwMzMyVkczVmR1c3pOV3A5MVRhR3VGNGowbGk1MzlUOUNLODctSkJicUdmcDdIQTRCQUpZa3hvVEFyVUx6YUl1OEJGUDc4U2FycXh6R3FmUnppcWNFcWpSdkl5cjZOMUlJQl9TR0lXS2FXU1Zua2x3NHJEeDdwS200NTUxR096alFKS2dVRVN6NFBFOS1maWZOdnp6SWZjYlRVTVZjZTJtbDFTUTBwUnFKTmZFZjdYZlhFc0Jl?oc=5",
+      "source": "kalkine.com",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T00:38:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
     {
       "id": "586ffa3160e8",
       "title": "A one-time award gives Michael Galloway 10,877 stock units at Reinsurance Group of America (RGA).",
@@ -146,6 +218,18 @@
       "summary": "",
       "companies": [
         "Talcott"
+      ]
+    },
+    {
+      "id": "64bdca379950",
+      "title": "Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5",
+      "source": "Yahoo Finance Australia",
+      "feed": "Google News: RGA",
+      "date": "2026-12-02T15:01:17Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -218,18 +302,6 @@
       "summary": "",
       "companies": [
         "Catalina"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed": "Google News: RGA",
-      "date": "2026-11-27T04:33:56Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -307,10 +379,10 @@
     {
       "id": "8dc68b61e3e1",
       "title": "AM Best Affirms Global Atlantic Group Ratings",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkVDcW8yclNsMGVyQnRjZVBsQnhpckpVenc5bnFGNFhwcWU2OEZLWGxIU3JGd0MtcW1ubkQzWHZpNkNpZEdWYzdYX05ZRVl3QVFnc0xobnNCZWdIU2dhREVRUFZDdWRibDZJTkNsV1JnUVB5S2Zva1NZVGs3VmhVNmFIVGlrQ3VscjdpMjVzTQ?oc=5",
-      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUlg2QW4yODJGVDJtWmFjWmFBekhUMHpWaWVJNkdZRElxTEFZTXFRU295Qm9QRldOWm1hY3FEdlpXdTJscnNGMkNRbnp3Y2szMzExMUZCTk9qRnljclZuX2x6UFFoRUlXYzRJUVpicVJGZV9ySFNteEdrS19OYVU?oc=5",
+      "source": "Bernews",
       "feed": "Google News: Global Atlantic",
-      "date": "2026-11-20T23:51:40Z",
+      "date": "2026-11-21T08:00:00Z",
       "summary": "",
       "companies": [
         "Global Atlantic"
@@ -1898,78 +1970,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "c521dbbf7c45",
-      "title": "Athene Announces Third Quarter 2026 Fixed Income Investor Call",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzROWDdIa0hQemZlWVVuSHBfSG1sWUFLZXlPMmxoeU41ZndzUWlROHdocDJLbjR0aHBRUDNIZ0Y2UTNQSU10ZU1RYWFTTEVqVWY2QzUzcE8wb2ctZ0ozeUdtYWFRcEV2N0UxZUx4RDhOTkczOV9VLWt1eTlqT2ZhUzRKeGx3VHJRd1kyNWNHZkRueS1wajBhdWo4NGR2SjZ6b0E?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: Athene",
-      "date": "2026-10-19T11:45:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "2f586d0db221",
-      "title": "A Venerable Beauty Brand Returns To Spot TV",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9id1ZXYjFnblhMNk03NTZiOFgyTkZYMGgxUjMtVVdiNURwajVsUVdyODVHWDJwbkpXUEc0QzVxOFZIODZsZ3J4QnhoRkNKSllWWVd5dERkQXZ0eGJLX2haZjRFZndVclNqQ21XZHpodVpyNnBVLU84?oc=5",
-      "source": "Radio & Television Business Report",
-      "feed": "Google News: Venerable",
-      "date": "2026-10-19T07:48:38Z",
-      "summary": "",
-      "companies": [
-        "Venerable"
-      ]
-    },
-    {
-      "id": "16c4f6cc2718",
-      "title": "Reinsurance Group of America (RGA) Nears Argus Target As Its Undervalued Narrative Holds",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVVpjZVJxdVZpeVA2enQtN2tBTHNMSkt4S1R5VENrQTkybTJFMll2ajNILS1QaWJ5aGV2ckV5TjNTdXBtOS03UEFDd3FVc2dFeHZFdTdOYVlKQUUwVnkxTGY0UndqYVVlcEVZV0dZVVQ2YjJaX1lucW93enBlMHdfZHF2THJqT2xqYWRwdkR3dF85ekF4a1liazNQVVFMaWZvY09zT1R4UjBXcWRibW1JNGxvZnhDWjNNTDJSZW1mRFQ2Q2ZKd2o4REdCeExWOXhJYVd2UGJzODJoYWVlMWfSAeMBQVVfeXFMUEhQbTA4QmZFNVJKeEh3ZHV3ZnhTcFp4MkFvSVE2a21yeEhhc1FOZ2tUTTF5R0dLYkpqNk5yMUNJbWF4SndBSk9Kb3NjeVhFRTJvbUJacDhoMWVGdW1FVGlCQTF4TWlBcGV0cmJMNGxLcm5vWGlmQnJoQzNaQlRETkFwcHJXVGV0cFUtZE1kRjhtbkxSdnV4NzR0TnJnZmlDeF85WW9OOFdYQlRES3RTbVNBczdlWWk4QkRSRm1YSU1NNWIwbktpYzVKQk8xLTlZdG9FbTlqOGgtTkJrSnV4aWxWZk0?oc=5",
-      "source": "Simply Wall Street",
-      "feed": "Google News: RGA",
-      "date": "2026-10-19T07:35:23Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "9e7590227165",
-      "title": "Sagicor ratings affirmed by Fitch with stable outlook",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDFUa0F5dFRmRlNVNWR4bGV1Q3A0QlNWbURLR0JmZEU4VkhKVWNRc0x3cU0teEFQUURlOVVMa25wdVpCaEpiUmlyYi0tcGhjMUFPOFdhYm5vRkViYlpqa1FJZHk3V3NJdEY5UVJZVjMzRzdBdi1kRVpTMmNnSHBhZG43TEpqTmJYR3BmRy1mN0NTbkFN?oc=5",
-      "source": "Traders Union",
-      "feed": "Google News: Sagicor",
-      "date": "2026-10-19T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "3adda5ba4d9d",
-      "title": "RGA Q2 2026 Earnings: EPS Tops Estimates by 35% Despite Modest Stock Slip - Earnings Power Value",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWZXU3d0ckh1dG8za3lZS3huUHh1NzBDVzhLS2M1S0JmSkRnSlhqNmIyNy1POV9fcU9yd0lkRXJHT2tSTVZnbkMzLTczY3AwSkJtRzA1SXpCU25TNTFYVWNRejQwcXllWUl6cU80dFh0UE5IUl9uWmVfODVuSEg0M01tc05ac18xR1Y4NUE2MkJUeUFseExIWmFOUEZmS2laYldfOXhRYm1MdzNXY0VQMW5Fcw?oc=5",
-      "source": "https://www.dars.gov.et/",
-      "feed": "Google News: RGA",
-      "date": "2026-10-19T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "b09d51d99fb8",
-      "title": "Exclusive: Apollo explores sale of Catalina Holdings' UK arm",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGVGTXo3cEFmUXNDdkRWcW9pM2Z2Ym5lQ0lNdEhwTXUwNlowM3lGbDBtdUJXTFRuc19wTEh4QmhrR3NFekctZXRNUHotaXRYYVE1Y050SldRMnNYbmhFVE1DZGI5LUM2OTdzMXUwOEVZVGN4bDNmSE5qYk8wX1ZRTDkyb0pDa0RHbFZFM3FucUQ0U3llYlV6bTNNZ3ZjSWFTUUN0bjNCWUg?oc=5",
-      "source": "theinsurer.com",
-      "feed": "Google News: Catalina",
-      "date": "2026-10-19T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Catalina"
       ]
     }
   ]

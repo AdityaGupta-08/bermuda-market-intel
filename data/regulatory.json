@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:20:45Z",
+  "updated": "2026-12-04T04:20:29Z",
   "naic": [
     {
       "id": "43012fb70774",
@@ -222,6 +222,16 @@
       "isNew": false
     },
     {
+      "id": "c171f74837ce",
+      "title": "October 2026 NAIC-Related Activity",
+      "date": "2026-11-05",
+      "cat": "General",
+      "summary": "",
+      "source": "Forvis Mazars US",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbE56QWtmS0JoS1ZTdllTdDBTb0h4TmJoVWtNMzlHMGdJTHJka2VpNUdJYVhZVUdVSzE2UjF5c0Z1WTBTUl85cWpENER4cUY4WVZIM1V5aFRzZUdxZjYtYV8wS1J3QzNvZmUwSjFoVE41OFVBZ1BHQXpINXhMTVFhMU4zbnZScG8?oc=5",
+      "isNew": false
+    },
+    {
       "id": "8b8cae71b2ec",
       "title": "NAIC Credit Rating Provider (E) Working Group Moves Toward Adoption Of Due Diligence Framework",
       "date": "2026-11-04",
@@ -239,16 +249,6 @@
       "summary": "",
       "source": "InsuranceNewsNet",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXhoZDVpNUNNcVJ0U0Z0WVJEWWM4a01iLXRoa1JVckpHNU9DTV9scXZFdkg5eFRNX211cHg1UFl5VnJQYlBiR2pBNDRLUFUzQm9OS3hWX1E3OTBjQ1d3WUVURkFCT3I4eUF6SUtNbVB6UW96QW9vY0paNlBmZnFON09OWUl2WkRKTHVjNENkWnNCWlZXWWctWUlkci1ybUNOcEE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "1a538a85768e",
-      "title": "US insurance regulators back down on credit ratings scrutiny",
-      "date": "2026-10-27",
-      "cat": "Capital/Solvency",
-      "summary": "",
-      "source": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeHhybHZRNlRfaWZCcXZ4Zm9pVjgwNHppTTM4UjdyMjFEcXJwWGlxU3ZEa0NFeWdoZFhCakd3eTVTcFR2eVd5ZGp5RjZHZnAwRU05S1AxOGFrTXlFa2RHMlJPN3lnTTl2SzVuWEw5ckpwSElSbXJNMGZFVkphZVlmTDBXSDc?oc=5",
       "isNew": false
     }
   ],
@@ -506,6 +506,16 @@
   ],
   "cayman": [
     {
+      "id": "b0b602a88b71",
+      "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
+      "date": "2026-12-03",
+      "cat": "Governance",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVk2V0ZlTTRBXzRGM0FJOHJpekp1OV9XSnptWmdpSkVGcGFVM0RUNlBLZThWNm1WMmtNTkIyZUVvQjZTVFpKNi1BaUZZbGFoQTZROGxwRkJhQlZWVEdfUnAtNDRmc3VOSFB3bmF5cHc1eXlsZG1rLU1ZSkdEOFRJZi13?oc=5",
+      "isNew": true
+    },
+    {
       "id": "c10dcb23965a",
       "title": "Cayman Regulator Proposes Revoking Francis Drake Licence",
       "date": "2026-12-01",
@@ -516,6 +526,16 @@
       "isNew": true
     },
     {
+      "id": "2e13f21d09e4",
+      "title": "CIMA urges simpler UK corporate reporting rules to spur growth",
+      "date": "2026-12-01",
+      "cat": "Reporting",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkhZenJvbXdqMmFLcjFERm40anptMWNiUC1uQkxoOG5aUk1nbThKZThtV3pldHNmWGRwa1pOZ3NjVjBFUE0zU0JzdFR3RVJocktMTGtNU1B5SjNyN19lWVV0eERRb3NpSUpEeDBrMFNidUh4eWE3c1JBM1hhcko4MUo0WQ?oc=5",
+      "isNew": true
+    },
+    {
       "id": "b7672e9c4a37",
       "title": "VASP Registration in the Cayman Islands: A Founder's Budget and Operations Plan",
       "date": "2026-11-27",
@@ -523,7 +543,7 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU05bkVqUWo1QWlDaWZPcjROYnBuX25qdG81NmUyYXVHUF9JZzc0NER1NXdwcEJYRGRxZ041MFRpckFWc0w3TlRJWFpCdTFzaEVXWVlLc0RubEZaYmtyOTM0VFllRTdlOGhnbklVcGM5VmlvTmVhTnNMSDdjdjNwVFpRS1d4R1ZVdGh0RXpHWFUyX1FjT2cwMkdPaWJCaUZ4WmxvZA?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "84557da6e528",
@@ -726,33 +746,13 @@
       "isNew": false
     },
     {
-      "id": "b790e161ad2f",
-      "title": "New CIMA AML Rule And Sanctions Rule: What Regulated Funds Need To Consider",
+      "id": "c85dad209680",
+      "title": "New CIMA Rules On AML/CFT/CPF Compliance And Financial Sanctions Issued In The Cayman Islands",
       "date": "2026-09-18",
       "cat": "General",
       "summary": "",
       "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTlJ0MDNFRllQOVRlZ1NnZ1pDUV83YVA1czZyY2VXVnpwMlVwX0NDb3l3bFcwdy1Fa0xHTU9LaGVpQXFhTENHVXR5Y0pHNUEtdmdYUF9qTmgtekdBZnpwU29JNjJyRFNOaW5ydHdBb0dMQk5ZQTFHY2RFQWxyZTJVV09HMjFBemhWY2t5dVZFMzVoSU9hZF9FM3VRTGxMRmI5QVRTVnFCVnI4aXNVUG5aX21ZQjNGaTYtT1prMkg5YlhIOEI1VTNVZ1RGODBLQ01BQVpWVVc4VElTaFFzb21pUA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "401ad9c7db4f",
-      "title": "CIMA\u2019S New AML Audit Rules Effective 18 September 2026 And What Investment Funds Need To Know",
-      "date": "2026-09-18",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa2dzdkhheExtMDFEVU9TTXVEVGFGVlMxd2NFMlFreVNESHJoSEpwM1pLLTlzMjNRblh6SHA2d3otc0I1ODk4Vi1JNVcxY3ZzR0lLcU1uS240SWJWN183Z3Q5ZXJOSVd0b3phTXZPaUk1ZnVsSGRtR2w3c0ZBanRlUFVXS2Y2NndYMGVNMmlRVldfeXVUQmRxc1QwR2QtVVVGNmQ0aXhVZk9tNjQ3cGI3clZSQkJ4T0VzWEJIOW1fN3JWWEk0dzJubFNfSE94SFNoLWt1a1ZDWU43SFo5ZklFVnFQOXYwNGtNZzkwdzJLeFBpRmVEMHc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "eb9e95b461ac",
-      "title": "Corporate Governance In The Spotlight: Key Takeaways From CIMA\u2019s 2026 Thematic Review Of Reinsurance Companies",
-      "date": "2026-09-17",
-      "cat": "Governance",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOXzJlNWg3NGoxUFhya05Ld0FLVGJfTHhuMmw0UUlzbTlMdmJWY2VCaUdZZ1VJNmhJMzRUMC1oMjJBeWdQUGRCcEU5LVJBSll3ZzhFaWJFYWRaMm1oQU01d1k0X05MUUx5Tm1Sblllc2cwbnF5ZHhQZkktSnVoQUVNaGpvSXQwaDlhemRiM2gtTG4zbmFqWDF3WWR1WjB5V2VIUXM3UWY5c3hMaC1GdXAtZjRaeC1PMVVkbjNMRDB5Y3hkbVVseGY2TjVQUEktY0pkYWI2cFd6emFaNDRjVXdZTTF5ZHVkemRLS205dWVERXgwNldrWWhqOHZRWjBsMUI4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMllyMXZTYmNwS3ZmU2hENjZmTlZPZkdVM0hOUno4V0tsT1ptb0tPeFRvWXhQOVZaSmxraW83N2JRTlJHUS1jeHNPaXprZWdYVEhEU2l0S0N4THJBa3RiQXp0ZmlRUDY0c0hzOEZjb1BtYUM0VnBSejZmZUVCWmRQeDRiWW01WVE3UnhhbmR4X1Q3enVfMVJQODJTZEIwQnBrcFlGZW9qLVo2RThSMlgzNUJHUEpnNGZXYm9wOFhGaFJ1TDNRdnQwU1Nkb29keW5WR0VoREVWZWJoUk9MTVFMSE9Nako0ZWFNMFp2UDd1dFphLXFHWWcwSnJzZWFUZw?oc=5",
       "isNew": false
     }
   ]

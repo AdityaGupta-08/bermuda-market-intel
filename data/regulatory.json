@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-04T14:53:42Z",
+  "updated": "2026-12-04T22:32:37Z",
   "naic": [
-    {
-      "id": "43012fb70774",
-      "title": "The NAIC issues proposals on risk, structured credit",
-      "date": "2026-12-01",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Private Funds CFO",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFY5LVRoTFVmZlEwQkVyLUhNMFpwSWl6S2RWenRtWmw3M09jemMzWkJ4MGd5dkYxU2d1b1dGb0I2OFhRRTdMd2k5S2lXUE9VSXlzXzloUzNGV1M2RXh0NTVLZExwUmJ5amJJcHFOWlJXN0VySjE3cVFiajI5UmJLMVVoR1NpU3RFSFVEeQ?oc=5",
-      "isNew": true
-    },
     {
       "id": "63deab33188f",
       "title": "Hawaii celebrates NAIC reaccreditation",
@@ -29,6 +19,16 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYUVYYWl6dlpPN3BuNTZDS1pvaUU3WVFaSUVOMFRMNC1yR0pqRkVhemkyTnJXdEFHaXAtTUNiekpzYmY4bG5JVmJPNzVPNlF6YS14Y3dEajlHeWJpY290NHI4eVdiY1UxNHhXOWVaRjVueEVtelhJQUJmQ0dYdU1yLWN3WXdiOEJ1QjEyak9UcWVya2lOQTNiYl9mMzR6MDY0MmdtMGNodWtQdmJWV0FNXzNiN0plcnZtWGN1eUd5ejhwTElKNmFya0JMZGFZZ2JaNFIzOXhkbHdYSTJ2MUtjMUIzN1JnNTNjem82ZHBCTFhPaE1yVDltSjZn?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "43012fb70774",
+      "title": "The NAIC issues proposals on risk, structured credit",
+      "date": "2026-11-25",
+      "cat": "Investment",
+      "summary": "",
+      "source": "www.pei-privatecredit.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTJYa0d2RzF3LUtzWWpEOTVoOFNFdVV0Q3VrbWp3aTV3QzFmdUx4eHpObzRkWTdoMUtibGVUOUxURDAxNWNvNkFXZUlFdTJfeGxhc21yU29JZnVwRzkwSS1pWE1iV0dMdzg2bkVfWTB5eEJXNmhlTXFhek5hQThhaWp5QUh6LTl6TUlMRlNPSQ?oc=5",
       "isNew": false
     },
     {
@@ -364,16 +364,6 @@
       "isNew": false
     },
     {
-      "id": "4d14a38b73be",
-      "title": "Bermuda Monetary Authority 2026 Business Plan: Overview & Expertise \u2013 Banking",
-      "date": "2026-11-01",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQlFBbkpXTV9Rc3RmaTJJbVV5TlVFRW03czdOSS1ldWg5ZGdPSHNTNV95dkhJVkJBMFdPdU51WEE1RUs0aWJUZ00tTVA5d2lzUGF2c0hEWk1obkN4Zi1ZTGh2V1VCQ3pBZTczWS1Ia2hwNFFWbzhDdC01RTVwM0RrV0VKNFV4Z3hDYmxnTXdwdEVxRTBWMzdtam9fQnlZTjRYU1dwWmdNQ2NGQUJIdTdFSHI3U0djT1pRMDRSYk1KOUtBdkpXRGRoaWg4V0MyV1o5YVBQSENEYlROcjNEdmxtQlFlTmJ0RkE?oc=5",
-      "isNew": false
-    },
-    {
       "id": "d77f778db7d0",
       "title": "Bermuda Investment Funds - Spring 2026 Update",
       "date": "2026-10-31",
@@ -501,6 +491,16 @@
       "summary": "",
       "source": "Intelligent Insurer",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOREh5ODNfQmptRkNXSDF5dmJJaE54VUhLUkNIc1R1eXMxOWx5QVZBTWV1UFNvSlUzZTRaV1ZKV2MzamFwWEY4bmtpX0VDRlhBbEx4aHFlUzNfdWRXQWM5UXlRSkxQVmFmWGw5Mk1pbHAzLXFyMlkyZVpFNlI2Z1BwZ0R4TUVPTmE4MUlYVWJhWnlHNEFMQTZfZkE1Mi1CMlFW?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "7d8bf2092d2e",
+      "title": "BMA proposes framework for failing insurers",
+      "date": "2026-09-23",
+      "cat": "General",
+      "summary": "",
+      "source": "Royal Gazette | Bermuda",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHBlemJSQk94d1BtRENremhtVnlsb0tGRlVhSjVmVEo1YW5QSHBzVzRZSkVVWVNLQnhNXy02aHpLQ2Y0dFZ6aGNJZWZOdFk1ek9zdzI2OEhEZGVZdU1vdjE0ZjlGUk1sd29oVGpEWDhsZGJjaVRmN3RGX3pMdnJFNHlMZlpqSGFEQkZMektMaDdDY3JNLTZ5UGdZQjBCOUdGSEY3RXVPSWhpN1JTdWVlOA?oc=5",
       "isNew": false
     }
   ],

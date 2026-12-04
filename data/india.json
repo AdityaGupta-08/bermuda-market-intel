@@ -84,8 +84,8 @@
   ],
   "cached": [],
   "held": {
-    "1Y": 2
+    "1Y": 3
   },
   "note": "FBIL latest first, then Investing/TE/FRED, then local history / cache. India 3M curve is exact once local history accumulates.",
-  "_fetched": "2026-12-04T14:52:29.384996Z"
+  "_fetched": "2026-12-04T22:31:06.348831Z"
 }

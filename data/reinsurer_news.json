@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:20:33Z",
+  "updated": "2026-12-04T14:53:44Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 11,
+      "count": 8,
       "error": null
     },
     {
@@ -58,14 +58,14 @@
     },
     {
       "name": "Google News: Prismic Re",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 17,
+      "count": 15,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -89,13 +89,13 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -209,6 +209,18 @@
       ]
     },
     {
+      "id": "1afa5ded1043",
+      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2tud3JuTUFITEMzMWdXd19ENEl6V1VBS3NVWFM0SWZ0NV9oSmlIa0dfX1pqQkJpbmFCMmcwazF1OVlIcE4xRWIwZnplSVlfa3RHMV9IRzU3Ti02bld5VVNoZHBUcHhHNjR4aDJ2cmZaRDlVUjBRLUtXTkFzcDRjMnhQX19oalB2TFkwUDdOZw?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-02T18:54:47Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "ec15c9601c9b",
       "title": "Case study: Talcott retail annuity transformation",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
@@ -311,18 +323,6 @@
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-11-26T13:15:01Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "1afa5ded1043",
-      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FaSkhlUGEya3JnRG1VSDN1UXBaUmhCX3BYYXBqa0IzalFsZVBYY3JsMXpfa3hmVVUxLXRoT0VFTUtPNk1hYWQ3ZnFsQVZ4bTQwRkVzYWFxa2F6ZWs5LUx1dTZQMlNRcy1CT3lqZWhuR3c1OTd3aGtUa20yU2xVMHRHZkp0VXA1NkZyemxTWQ?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-26T01:22:46Z",
       "summary": "",
       "companies": [
         "RGA"

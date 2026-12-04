@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:20:29Z",
+  "updated": "2026-12-04T14:53:42Z",
   "naic": [
     {
       "id": "43012fb70774",
@@ -254,6 +254,16 @@
   ],
   "bma": [
     {
+      "id": "e73e3db0fd51",
+      "title": "Bermuda's Proposed Parametric Special Purpose Insurer Regime: What The BMA's Latest Update Means",
+      "date": "2026-12-04",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOalJobjhDNXZkRVR6UUFtYUtQb1E5QU9ITk8xbTlld094TzZzd2pMUG91YzNYR21VdkNRMEdUN0prMWlqNnVqbTdUNUZCY2FXS1hzOFdGLUE5amowaF9JMmxyQk5yZEtteVgtVmszUFZfOVJ6emtSLWFiMWRSSEJwNk5aM3dYS0xnbnFuTUpLdk5rOWlPQzFsMkhaczdEa2JkOEtWVE1pNFZ6R29tM05xR21mTFRIRGFVazlUYmNnY0RyUjhiSTM1aGVxM21qOHhVNGgwczRSZVVUU3M4SVA1a3hXTQ?oc=5",
+      "isNew": true
+    },
+    {
       "id": "730fe69a30d6",
       "title": "Bermuda sees opportunity to connect risk, capital, ILS capabilities for sustainable finance: BMA",
       "date": "2026-12-02",
@@ -491,16 +501,6 @@
       "summary": "",
       "source": "Intelligent Insurer",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOREh5ODNfQmptRkNXSDF5dmJJaE54VUhLUkNIc1R1eXMxOWx5QVZBTWV1UFNvSlUzZTRaV1ZKV2MzamFwWEY4bmtpX0VDRlhBbEx4aHFlUzNfdWRXQWM5UXlRSkxQVmFmWGw5Mk1pbHAzLXFyMlkyZVpFNlI2Z1BwZ0R4TUVPTmE4MUlYVWJhWnlHNEFMQTZfZkE1Mi1CMlFW?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "80b517001069",
-      "title": "BMA pushes parametric insurer class to year-end",
-      "date": "2026-09-24",
-      "cat": "General",
-      "summary": "",
-      "source": "Royal Gazette | Bermuda",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODFlYmgyMFI3WERhbFZra0JYS1hGWkRLSUZnU1JnUlZBcVpMVTRZV2xGNkItdG9SN3cya0pidjNXSHplekJWNmN0S01PVkg1c3hlcElNUHBsbGxPRGl3NE5jaTR4VVhxV3ZSQ2o2ZGJCbzNvTUQycnpmdUZwcGVsNTVMTGZ2UmZJdHpKUnBxRjY0UjFIUXo3bEpJQ0FOWmdDb0xWd2NFR2s3Yjk2bG1zZWdCaElQZw?oc=5",
       "isNew": false
     }
   ],

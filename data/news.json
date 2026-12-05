@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-04T22:32:37Z",
+  "updated": "2026-12-05T07:49:32Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
     "Rates & Macro"
   ],
   "items": [
+    {
+      "id": "011103b5e591",
+      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+      "source": "WSJ",
+      "date": "2026-12-04T18:17:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElVQ0x1VzNaQUp1TEMxOXQxX2hWQzJ0TE9zMWxRdWswSkxrREJKaFZoUXpCemU2bEFLazdSX2Uxb19VQ2VhdTZmUjV6UXpXNjNBc1FObkhNZlJkZWlaRUROUmZnZUsxaGY3R2RUdlhsVWVKRVkyZTVBU2JMUDlwSzNTMXBsSTYtcHBtZzFIMDBBQnRjWGdfMWI5ZERTbTZka05lU0pQc3MxM0hC?oc=5",
+      "isNew": false
+    },
     {
       "id": "7e770f21603c",
       "title": "KKR targets $1 tn in assets with insurance and alternatives expansion",
@@ -167,6 +177,16 @@
       "isNew": false
     },
     {
+      "id": "1b208c08c447",
+      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
+      "source": "WSJ",
+      "date": "2026-12-02T15:51:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
+      "isNew": false
+    },
+    {
       "id": "78890ad1d459",
       "title": "FX Weekly - All eyes on central banks into year-end",
       "source": "ABN AMRO",
@@ -187,16 +207,6 @@
       "isNew": false
     },
     {
-      "id": "174a9bc2980e",
-      "title": "Empower Rolls Out Investment, Insurance Unit",
-      "source": "planadviser",
-      "date": "2026-12-02T10:52:30Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdklPN1dPSl9vWlp0NW9MUnE2UmlEeDk3cXlVcE9XSkhKNTBBaGtHcEdnUlJkenAweHJiZjV3RWZkemFqX0ljSE5SSXRtUVhMd2pTNkxrbUFNeERzaFd1Q2I4ZmJHN1BJal9sMGhZTUhWZzZDQ2gtUi1vYU8?oc=5",
-      "isNew": false
-    },
-    {
       "id": "204fe71a17ab",
       "title": "European Bond Market Outlook: 3 Key Drivers to Watch in 2027",
       "source": "Morningstar",
@@ -209,11 +219,21 @@
     {
       "id": "c985fe1f5a6c",
       "title": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
-      "source": "The Journal Gazette",
-      "date": "2026-12-02T03:14:00Z",
+      "source": "Yahoo Finance",
+      "date": "2026-12-02T03:00:00Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQd2FfU2dtZmlGMkx2dXQ2Rk9GM1hzUzR0azdJZ1kyUmZJTXFINTRSZHFNaktGRHJjV2RtNElNS05vY0tUSEY1QnIzMzVqQ21zMHc5VmxhTDZNV3ZwQnNHX2NvQXNUVTJzanJwUm9xdTBsdzA0dUhLaDVJLUhiM2RHZWZOd0JIQUlvcldpNTZQQmdDUzZobWgxNU50aW9LS19nVjh0YWtkNXdiaEdrQW9LR0hnSXE2dlVEdnhzLUpLY0NjTEJVcV92eTFHY3c2VmV6dXlHRlZ6N3B6WlFQTU9WRWNnNU1qZUV1ZmpiU1RDWWdmak9VYkR2OWZLUkRBR25mOEJnUFJDMFVVNWJGUUZHTkF5Z2RfRmpEd0g5WWR6bE1WcTlyNXNWSzZXR0toQUtEbGJVRw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG04LU9EV2dLSnFVYm1HZ1M0WW15Mjg0MFNPYjF0WFZqOXZOSEdkUEpnODJ6ZFNJd1dCQ3h6OWY2enBTYU5ObEV6b2lPdzJNcXo2TDE5cjgwaXoySnFORkUxTGNkN0ljY1RPbWNsZ0ZoZTFRdUx0bUlfR0tSa3FXYjdNa0kzcEl4UUlFWmgyRVhDWnpPMGRjR21DRlpoZ250OFFzUA?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "174a9bc2980e",
+      "title": "Empower Rolls Out Investment, Insurance Unit",
+      "source": "planadviser",
+      "date": "2026-12-01T22:56:38Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdklPN1dPSl9vWlp0NW9MUnE2UmlEeDk3cXlVcE9XSkhKNTBBaGtHcEdnUlJkenAweHJiZjV3RWZkemFqX0ljSE5SSXRtUVhMd2pTNkxrbUFNeERzaFd1Q2I4ZmJHN1BJal9sMGhZTUhWZzZDQ2gtUi1vYU8?oc=5",
       "isNew": false
     },
     {
@@ -284,26 +304,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBWVG8yR0VMMTc5dnc4UGdlOE5oeTh3Z2dtYWVWUW44TnZqbnJrNm1IREdiVWNkbGRDZ1Z4V1V1N0lSQ1dUd2pwaUtsbHk4V2w5MWhsT2ROZnVUOEY5NjZzOWxLb3dITHhxVk1DNWdWX0hnWEh1dFpKeFpLTWQzU2tNcmxPYWdMRm5XcmdxaklIcFFoMXc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b56f71aba5ac",
-      "title": "Sky-high borrowing costs push Russia towards debt trap",
-      "source": "Reuters",
-      "date": "2026-12-01T13:04:10Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ead836173604",
-      "title": "Why markets price in interest rate changes before central banks signal them",
-      "source": "investingLive",
-      "date": "2026-12-01T13:01:25Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnB5NFJ1bEZBaXhiM1lsTW82a3dOX0pnSHYwY3pxVHZ0ejhnd0Zvb3ZLWUJjbzgzNHpPc20wNk5na1ZCTEI3U3dkSWNpcEpSaXVjU1FpU0pfX0Z5ckFWeUcwZzVIeFVTWFdEcl9iS1ZoN0Qwb1ZVQWRBeTF1dy1RekFwcEx3dGNVcGhObzdGVXk3czV1MTl0WXFUYzBTMEhyU2xNTW5CcUQzS2xwZVJYc0Jn?oc=5",
       "isNew": false
     }
   ]

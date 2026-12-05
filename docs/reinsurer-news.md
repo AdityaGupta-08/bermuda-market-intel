@@ -1,13 +1,12 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 16 items
-Generated Fri 04 Dec 2026, 18:32 AST
+Generated Sat 05 Dec 2026, 03:49 AST
 
 ## Feed status
 
-- ✅ **Google News (15 of 16 companies)** — 45 items
+- ✅ **Google News (16 of 16 companies)** — 47 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Talcott** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Global Atlantic
@@ -16,7 +15,7 @@ Generated Fri 04 Dec 2026, 18:32 AST
 
 ## Talcott
 
-- **2026-12-02** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
+- **2026-12-03** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWE5RDJFb1pwZkRSYzYzRTh1aW5qYjlsVlVhTm52aWgzSGp2T25ibk9HbTVWRExZRnRFSG5qZDJyQ05Eb0JiMmRQUmZORm9aRk5Pek1uUWc0aWVRRllvVVdRaHdzVlFtX0VtMnJvbGxaMkY0R3VheUlpR3ZXWDhyR1ZoeXIwLW1LTXhCWE5iZElDU0g3OUJuM3h6bXZ0eWdqOFR2eWN5MmVlUEN4a0E?oc=5)
 
 ## RGA
 

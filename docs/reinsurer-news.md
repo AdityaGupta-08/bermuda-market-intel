@@ -1,16 +1,12 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 15 items
-Generated Sat 05 Dec 2026, 14:02 AST
+Generated Sat 05 Dec 2026, 20:08 AST
 
 ## Feed status
 
-- ✅ **Google News (12 of 16 companies)** — 36 items
+- ✅ **Google News (16 of 16 companies)** — 46 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Athene** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: Fortitude Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: Prismic Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Talcott

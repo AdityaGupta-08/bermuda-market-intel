@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:37:30Z",
+  "updated": "2026-12-06T17:55:16Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 12,
+      "count": 10,
       "error": null
     },
     {
@@ -112,6 +112,30 @@
     }
   ],
   "items": [
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVVZXVmxhZ254QmlxZldRZzBKVUdwejdOUDl4cGNJM0ZhV3RmZm96cDVkbzVGRmRSaFhSUVJlNkFKMS01R1cxdXhFd3kzOHdL?oc=5",
+      "source": "Yahoo Finance Australia",
+      "feed": "Google News: RGA",
+      "date": "2026-12-06T08:38:46Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "1b0caee1947b",
+      "title": "RGA (NYSE: RGA) EVP receives new stock appreciation rights and RSUs",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTG1sdm5FeHBwVndFclVZVGFBZzdDZDl4cjVOdXRDQmdPRDY5WGxrVHc4RHZJMnNaZFh2V2gyZnJVU3JaVjdROWNIdF9ZZVVJclk3RHoxQWt0TnBOU2VrcDMxSlR1UFUyeWVGWFU0Z0pkaTBYNC1naDFrTUQxcjhpMnRqOElDaGlLUGF3RkptclBBenk4N1lCWF81Q0IyZlBOOVV4aHExZTNLeGlMcFU1ckF5U0xVbkJEM0ZHSGdqR0dLQ28?oc=5",
+      "source": "Stock Titan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-06T00:56:26Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
     {
       "id": "94a4a2055b99",
       "title": "Dividend reinvestment gives Rand 6 units, bringing her balance to 1,655 at Reinsurance Group of America (RGA).",
@@ -194,18 +218,6 @@
       "summary": "",
       "companies": [
         "Talcott"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed": "Google News: RGA",
-      "date": "2026-12-03T17:55:28Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -346,7 +358,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlZpTU5MZFNDRmtrbFlzYW9ScEl1bi1zYWlkdzFXN3VoXzZpWnZtdlZ6RkZ4RTRfM1ROTmxIQjhCcGU0UHVHWDhGbWhUZ0FsT19pUmVSSF9uTHcyR2NOOFFzbVRiVl9COHNnMGI0dGVudWtjR1B5QXlxdElNeXNlT2xIei0wTzJiM2RMM21JSjBxd2RaV3AzVDFuV3ptM1ZVMC1HWlRIa3lkcFk?oc=5",
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
-      "date": "2026-11-26T13:15:01Z",
+      "date": "2026-11-26T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

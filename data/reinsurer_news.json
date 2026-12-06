@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:08:08Z",
+  "updated": "2026-12-06T07:37:30Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 17,
+      "count": 12,
       "error": null
     },
     {
@@ -198,11 +198,11 @@
     },
     {
       "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
+      "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
-      "date": "2026-12-03T12:35:32Z",
+      "date": "2026-12-03T17:55:28Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1931,30 +1931,6 @@
       "source": "Stock Titan",
       "feed": "Google News: RGA",
       "date": "2026-10-22T20:08:25Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "92733be06372",
-      "title": "Sagicor Financial (TSX:SFC) Wins an AM Best Upgrade as Its Low Payout Leaves Room for More Shareholder Returns",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbGVsN2xidkdlZThtNjR4RGZHZ2NGdUlzOVJRUmxWR0dsMTB1Y0dzMGJxbnpUU2pzcFZSWHdjY2lmdUFfc1BoNVZ6d2FPX2tzMVcyWkwzZnRwUXM4TVd4Q2xISXBPam80SVZxT3BJbmd4QmtBbHhCdFZfbnF0bi1BUGE5aWFvQ1ppbkFrV3Y1eHAtY2ZxMGlrT0xRZUlJY3dCWUJVcXhQaUJhMkFiN3JGRGxTZ0d6cklQVXdwbzA4TjZ1TmtVNjE4MHZzRVpiUnhNSFFRVWhBOG9MNDFmaFhmbw?oc=5",
-      "source": "kalkine.ca",
-      "feed": "Google News: Sagicor",
-      "date": "2026-10-22T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "6d932a44981a",
-      "title": "Reinsurance Group (RGA) Is Up 4.21% in One Week: What You Should Know",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHdmNWc0THNvajNEXzAyTnVDN0hHVFlqaGUxSER4STY5aWdjZ05RZFFTVHByYzZwZml2SXZuTnQxS2FzVGR1UWlHUFhEbm16emU5MkJEcUIxMGpjR3hZWkxIUDBfY1V1dklRMTFEVlp1cXYtWGU5VFVBNElibkJnOEtCQV9Pakx5YVBDNzJneVJuOGRkZUE?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-10-22T07:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 15 items
-Generated Sun 06 Dec 2026, 20:15 AST
+Generated Mon 07 Dec 2026, 04:30 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 38 items
+- ✅ **Google News (16 of 16 companies)** — 36 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -15,6 +15,7 @@ Generated Sun 06 Dec 2026, 20:15 AST
 
 ## RGA
 
+- **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5)
 - **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVVZXVmxhZ254QmlxZldRZzBKVUdwejdOUDl4cGNJM0ZhV3RmZm96cDVkbzVGRmRSaFhSUVJlNkFKMS01R1cxdXhFd3kzOHdL?oc=5)
 - **2026-12-06** — Yahoo Finance — [Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5)
 - **2026-12-05** — Stock Titan — [RGA (NYSE: RGA) EVP receives new stock appreciation rights and RSUs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTG1sdm5FeHBwVndFclVZVGFBZzdDZDl4cjVOdXRDQmdPRDY5WGxrVHc4RHZJMnNaZFh2V2gyZnJVU3JaVjdROWNIdF9ZZVVJclk3RHoxQWt0TnBOU2VrcDMxSlR1UFUyeWVGWFU0Z0pkaTBYNC1naDFrTUQxcjhpMnRqOElDaGlLUGF3RkptclBBenk4N1lCWF81Q0IyZlBOOVV4aHExZTNLeGlMcFU1ckF5U0xVbkJEM0ZHSGdqR0dLQ28?oc=5)
@@ -26,7 +27,6 @@ Generated Sun 06 Dec 2026, 20:15 AST
 - **2026-12-03** — Stock Titan — [Reinvested dividend equivalents add 11 units to director Bang’s plan at Reinsurance Group of America (RGA).](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnhHanU4eEY2OW5Zb0c5WGZ5SDN2SDdVUnpkRjdWWGwtcFN2RVFkcERyZ1FTRE9MbmJiRVpzekRRU1p3QWV6eUcwMVk0T0hDSlFzZ2hTcWtnVm1pLWNRb25rRi1BZ0FIVXNiX1VYUGJYem1lb0NrWlJWT0p6NEFXRzVKWHJCU0tYOThjdmEtQnRGX08zYWRkYk9STDYyNEpWNExUVk9lMmc4b2NQR2NOdmhGdjdHZ0E5MzRwM3BfcTE4Slk?oc=5)
 - **2026-12-02** — kalkine.com — [Reinsurance Group of America (NYSE:RGA) Undervalued Growth Stock: Total Revenues, Net Premiums and Capital Returns](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVN0LUZRdWppTDJHNmxTWWowT2lnM3p0VEZlVk5ucnlwMzMyVkczVmR1c3pOV3A5MVRhR3VGNGowbGk1MzlUOUNLODctSkJicUdmcDdIQTRCQUpZa3hvVEFyVUx6YUl1OEJGUDc4U2FycXh6R3FmUnppcWNFcWpSdkl5cjZOMUlJQl9TR0lXS2FXU1Zua2x3NHJEeDdwS200NTUxR096alFKS2dVRVN6NFBFOS1maWZOdnp6SWZjYlRVTVZjZTJtbDFTUTBwUnFKTmZFZjdYZlhFc0Jl?oc=5)
 - **2026-12-02** — Stock Titan — [A one-time award gives Michael Galloway 10,877 stock units at Reinsurance Group of America (RGA).](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0otTUFCVlk0dVdrUXlNQlItallTWlNZT2xPMmR1MWxQYkZnRVVEVHZVTzBNazNUUnotdDUzVG1saHVvRkpPVlNLRFRDWC1xRXBNb3NxMjdyelJSSnJmWU9ZRkZnRXM0dnA3T0ZFelI0WFlfcDBIV3hLWm9BdUl1bzluelQ4Y2tIcWg3VFB0d292SUx2b091UU1QcVFVZ3g0WU9XcWRoeHBTRjhpQTJsYllSTzNKMzQ3ZVkteTFQcEJ1Zzg?oc=5)
-- **2026-12-02** — Stock Titan — [REINSURANCE GROUP OF AMERICA INC Initial Statement of Beneficial Ownership](https://news.google.com/rss/articles/CBMiygFBVV95cUxOU01wMEhWSVVTUldSTDhvN2YwUXlKdzRWSWNla2kxZVZMN3lnQ2JSc3VNVGdJVmdHZHBHS0cwZWZjT1AxYm1meGROdlJsb25hN1JXUUtlQjFJYzZ0a29vQklJQlRUc1phaG5JOXhGRFBfRlhWMTM4dlhuWXN2T2JFUkFVTUZNbTY2OTYweDc2MXFwVXRCUzFYS29UaVBTUjZhNEw1OUhoN280NkJMSThmY20tdzVsWmgtR0YyRFp1ZmZKblU0N2MybEhR?oc=5)
 
 ## Sagicor
 

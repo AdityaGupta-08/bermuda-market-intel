@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:15:41Z",
+  "updated": "2026-12-07T08:30:49Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,13 +7,13 @@
   ],
   "items": [
     {
-      "id": "1b208c08c447",
-      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
-      "source": "WSJ",
-      "date": "2026-12-06T17:17:20Z",
-      "topic": "Rates & Macro",
+      "id": "f828bfc32b94",
+      "title": "Advisors Asset Management Inc. Makes New Investment in NiSource, Inc $NI",
+      "source": "InsuranceNewsNet",
+      "date": "2026-12-07T08:27:24Z",
+      "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclVvRTBNdTdPWmpiNzg5LW13czdoTWhxUXB1dDNiS2FrbFVMcmc3Y0wtUm1iVWVZNEtGdlRHZWRpcFhHU0l5WHhYSXVOTHljRmNrZHgtYkdXZy00QXpCNktzNjdNUHp2UkI2MFYxUm5yY2RpVHNxYVhSNWl5eEpBR2hJXzJJUko3MVJmaEM1NE5JRjJEOXlCQmVUWlF6aTlfQ0p5X0JkUFNjNm8?oc=5",
       "isNew": false
     },
     {
@@ -74,6 +74,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "837053c0e08e",
+      "title": "India\u2019s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
+      "source": "Bloomberg",
+      "date": "2026-12-04T10:09:08Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS05N0Z1VUxhSXVqMFRVczZLRHpVRUFEM0U2eGJfYVI0bnZpeHpvdGFsZmV4NkRCQ010WG1YY2pJdnFCSjlxV3hOcEVWNnVNQjVyNnZ5dzdqR3VNeURlcV9JVHhoZ3E5S3NpQ29mNnJMekFCeUxOenh0OWVadTBrSXc3eFlOY0VZQnFhMVAweENFWXctTXJ1aFFfdnpDXzdZZ2ZLMHNWOWpTRTVl?oc=5",
       "isNew": false
     },
     {
@@ -139,7 +149,7 @@
     {
       "id": "5c51f9f1d1f4",
       "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-03T15:00:00Z",
       "topic": "Private Credit",
       "summary": "",
@@ -227,6 +237,16 @@
       "isNew": false
     },
     {
+      "id": "1b208c08c447",
+      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
+      "source": "WSJ",
+      "date": "2026-12-02T15:51:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
+      "isNew": false
+    },
+    {
       "id": "78890ad1d459",
       "title": "FX Weekly - All eyes on central banks into year-end",
       "source": "ABN AMRO",
@@ -284,26 +304,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "74ab2e1bbda2",
-      "title": "Empower Creates Investment and Insurance Division",
-      "source": "401k Specialist",
-      "date": "2026-12-01T19:34:06Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDZqRHprZWtVb0xmWlZxWHVfNjhoQlpFdHFfc2NaS0prcHU3WHVYTnpmcGktOXRiODV3UEVGZXBsSzhwNkpadVJrRHV4Yk1kaHdkUjB4UmZ4TzBHWC1BNUxxVU9tV1Q1VXFCdlpJdDRHaFBWN18xWjBBc2FkbXZRZGstTXdKcTQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "681125d72281",
-      "title": "IFC secures $7 bn in credit insurance capacity from 22 global insurers",
-      "source": "Beinsure",
-      "date": "2026-12-01T19:01:11Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQl80NXg2ZDJyWkJOdXhjN3g2YVloT2llVW5tUkwtdkh2T0R1S0V5Sm1MbkhvMV8wVHBacFo3WXhFaWJaVWVIcUtjdjduZTN6UFpHVDMyU2Vwd2phZlR3b2xaSG85U21UQU1jYmNORHMtaW52THNnUnR5dWJ1YTJZUVF0dWVXLTZWbHZra3FtZlh3QXZVYnFtekxnNmw?oc=5",
       "isNew": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "state": "FL",
   "premium": 100000,
   "source": "My Annuity Store rate marketplace (AnnuityRateWatch data)",
@@ -55,7 +55,7 @@
       "terms": {
         "3": {
           "median_bp": 68.5,
-          "top_quartile_bp": 77.7,
+          "top_quartile_bp": 76.0,
           "best_bp": 116.0,
           "n": 16,
           "ust_pct": 4.89
@@ -88,7 +88,7 @@
       "terms": {
         "3": {
           "median_bp": 36.0,
-          "top_quartile_bp": 61.0,
+          "top_quartile_bp": 59.8,
           "best_bp": 66.0,
           "n": 10,
           "ust_pct": 4.89
@@ -136,7 +136,7 @@
         "7": {
           "median_bp": 81.0,
           "top_quartile_bp": 97.2,
-          "best_bp": 136.0,
+          "best_bp": 151.0,
           "n": 12,
           "ust_pct": 4.99
         },
@@ -168,7 +168,7 @@
     "7": {
       "median_bp": 78.8,
       "top_quartile_bp": 93.5,
-      "best_bp": 136.0,
+      "best_bp": 151.0,
       "n": 54,
       "ust_pct": 4.99
     },
@@ -180,5 +180,5 @@
       "ust_pct": 5.08
     }
   },
-  "_fetched": "2026-12-06T07:37:11.125396Z"
+  "_fetched": "2026-12-07T08:30:29.741694Z"
 }

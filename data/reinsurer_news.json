@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:30:51Z",
+  "updated": "2026-12-07T22:54:45Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -65,13 +65,13 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 11,
+      "count": 14,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -83,25 +83,25 @@
     {
       "name": "Google News: Somerset Re",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -113,24 +113,84 @@
   ],
   "items": [
     {
-      "id": "64bdca379950",
-      "title": "Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5",
-      "source": "Yahoo Finance Australia",
+      "id": "91599f818aa4",
+      "title": "What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5",
+      "source": "kalkine.ca",
       "feed": "Google News: RGA",
-      "date": "2026-12-06T12:32:25Z",
+      "date": "2026-12-07T17:54:00Z",
       "summary": "",
       "companies": [
         "RGA"
       ]
     },
     {
+      "id": "85c017498ecb",
+      "title": "Bank of Utah Sues Talcott Over Unpaid Life Insurance Benefits",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpoMkxiSFRmSDZtbW9KQzhCRzQtSVB1dk14bFM4dFJVODhJdmtVMTUzQXQtb3FpcWVkdGhTc2RqTnFib19meXB3QTZyWkhkQ29HblBQckVObzlGTkw3WE1lWUhsRC1JRTFFbFFPMzBzNFpvbW0tT2JreEEwbHA2V3k0anBzb0F4amdSOWZB?oc=5",
+      "source": "Wisevoter",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-07T17:39:00Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
+      "id": "dbd26c9c877d",
+      "title": "Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5",
+      "source": "InsuranceNewsNet",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-07T17:23:35Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
+      "id": "1a4a89a13cd7",
+      "title": "Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5",
+      "source": "citybiz",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-07T14:27:56Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
+      ]
+    },
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUJ6WUQtLXVPc3E3cGtXZmppMGxOM1pVaFZjN2V3cjMwV1RROTRtODFidEp5cVRGRmpDbFQ0QjA4RVlvY3BEdW1qUmNNTUhISThmZEQzMWMyNS16LWNNdDVUZkRnQVp1Z0VSdHFZZDhjeTNiWW5fbXZEV3MzV1g2WW5uSzFWZ1RTZnN3YlVEZzJHaFdGYWp5UGkzeWxxY2p2ZGhNZDdXdDJoTFFTWkE?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-07T11:34:48Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
       "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVVZXVmxhZ254QmlxZldRZzBKVUdwejdOUDl4cGNJM0ZhV3RmZm96cDVkbzVGRmRSaFhSUVJlNkFKMS01R1cxdXhFd3kzOHdL?oc=5",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-07T04:02:50Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "64bdca379950",
+      "title": "Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5",
       "source": "Yahoo Finance Australia",
       "feed": "Google News: RGA",
-      "date": "2026-12-06T08:38:46Z",
+      "date": "2026-12-06T22:31:42Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -230,18 +290,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWE5RDJFb1pwZkRSYzYzRTh1aW5qYjlsVlVhTm52aWgzSGp2T25ibk9HbTVWRExZRnRFSG5qZDJyQ05Eb0JiMmRQUmZORm9aRk5Pek1uUWc0aWVRRllvVVdRaHdzVlFtX0VtMnJvbGxaMkY0R3VheUlpR3ZXWDhyR1ZoeXIwLW1LTXhCWE5iZElDU0g3OUJuM3h6bXZ0eWdqOFR2eWN5MmVlUEN4a0E?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-03T20:58:28Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     },
     {
@@ -1883,42 +1931,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-10-24T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "877eb3193c05",
-      "title": "RGA Q2 2026 Earnings: EPS Beats Estimate by 35% Despite Stock Pullback - Earnings Surprise Score",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd285cVRLN3VtN2tuc0tZcWZRQUhGd1luRzNoaE9sbmZxZ2t4OUpnUGg4NEpjTHlkV1NFdVhxVzdneHhqdmlZWTJpazU0YXN2NDhHTTRsdUVWbW40US1aVUxGUkRUQnRqdnBaQmIydUZqRDcyMHJEbUI3NktaSmtQUzZaM3F1d3pZSDMxbnhncjdNYVJ5b1NrVXVPdGxlZTdoT1psVUxOWExZeGRuY2tz?oc=5",
-      "source": "https://www.dars.gov.et/",
-      "feed": "Google News: RGA",
-      "date": "2026-10-23T20:32:40Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "e507ef3876e7",
-      "title": "Reinsurance Group of America, Incorporated Estimates \u2013 NYSE:RGA",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxMGJ1RHkzQlFTNmppUHhqRDNaVjBiUU5pWkNaZjFLSGdPbW5qRDNBbk1UMXlZcVlxQ0ZMZDNzMGhDeTdRVlFUNlZTUThsM3Q4QnQ0c3p5MGw2ZnY0NUJmRU4tUXZsT2twNGxWWnlWVFl0S2hL?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: RGA",
-      "date": "2026-10-23T14:24:26Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a04c69d03360",
-      "title": "How Earnings Estimate Upgrades Will Impact Reinsurance Group Of America Stock",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmtRQ3RocENNV1E5U1pvTjVVd0hxdFJYSGkzTW1hMVNMa2l3RjVjRWxMNnZtMjRiUExzc3RLMDZoZkdEVGZ1dGVldlVHRDFYNmIwOGFUN0l5TGJrQ2dtN3lnUm9JVjdBSVp0Zlhuak9vQkFic3g4ZlFRVER4UEVyVnppeUt5Xy1DWV9aX1IyOEZTZkhtX25JSHd3SmpxYU83VTVmbFBWNkJSLW1OeXFnaHlkejdIeExLY3pVLXgxTXdZS1dUa0ZhTkl4bXhJanZhOUhQMVkwcVdJQ0lFU2fSAeMBQVVfeXFMTjQtZERCdlZnSU95M1d6RXRUMER0YUtWNU9yMWR5bGczdF9TWU5XTjFDc0RuYnRCX0tRc0czOVB1WklNYzVKVTctRjQ0SXZybkJYNGVoTUFnYmY3V0FOS2pTTXNPVFJ2WktfSDhoWnV2Sk9OUkk4M1l1bDFhT1N5ck8wSlZJTUJPcjhYX2oyeEpnVlhsR2MzTTYtMlh5eE9tcDNBcmJXckFMTDRta3oyY05aLWs3bnd1M0RvODRtMERsWjA2Vi1kQXhGbjY4QkU0YUk2VU01cUZ1QUlpX3ZYNVRrOG8?oc=5",
-      "source": "Simply Wall Street",
-      "feed": "Google News: RGA",
-      "date": "2026-10-23T12:49:50Z",
       "summary": "",
       "companies": [
         "RGA"

@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-07T08:30:49Z",
+  "updated": "2026-12-07T22:54:43Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
     "Rates & Macro"
   ],
   "items": [
+    {
+      "id": "af0f301476f1",
+      "title": "Brazil's public debt challenges are not what you think",
+      "source": "Peterson Institute for International Economics",
+      "date": "2026-12-07T14:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0FuQTRRck1CUFZzdDVzbmNvWG5paWtoNVpVUVlXbFpyUWJjZXM4Szd4OE5XQ0pPZUd3Z3JHZFdnczl6ZVdsLW5wNTFfTU5tYkVtdnY2N0VEZkl5VU9kMFhlTktrV2RubzZCMzF5R0Nka3YwSi15NTZwd3VsOWVtSl9WenpYRE1OMVJqWjJ6XzltdlVxX1dLTHNnSmswUVd4UmNsN0VQcw?oc=5",
+      "isNew": false
+    },
     {
       "id": "f828bfc32b94",
       "title": "Advisors Asset Management Inc. Makes New Investment in NiSource, Inc $NI",
@@ -17,13 +27,13 @@
       "isNew": false
     },
     {
-      "id": "c5f5db79f732",
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-      "source": "WSJ",
-      "date": "2026-12-06T09:48:22Z",
+      "id": "7fb8fb581c61",
+      "title": "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+      "source": "NBC News",
+      "date": "2026-12-06T18:09:29Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
       "isNew": false
     },
     {
@@ -79,7 +89,7 @@
     {
       "id": "837053c0e08e",
       "title": "India\u2019s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-04T10:09:08Z",
       "topic": "Rates & Macro",
       "summary": "",
@@ -237,6 +247,16 @@
       "isNew": false
     },
     {
+      "id": "c5f5db79f732",
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "source": "WSJ",
+      "date": "2026-12-02T15:51:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+      "isNew": false
+    },
+    {
       "id": "1b208c08c447",
       "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
       "source": "WSJ",
@@ -284,26 +304,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG04LU9EV2dLSnFVYm1HZ1M0WW15Mjg0MFNPYjF0WFZqOXZOSEdkUEpnODJ6ZFNJd1dCQ3h6OWY2enBTYU5ObEV6b2lPdzJNcXo2TDE5cjgwaXoySnFORkUxTGNkN0ljY1RPbWNsZ0ZoZTFRdUx0bUlfR0tSa3FXYjdNa0kzcEl4UUlFWmgyRVhDWnpPMGRjR21DRlpoZ250OFFzUA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "174a9bc2980e",
-      "title": "Empower Rolls Out Investment, Insurance Unit",
-      "source": "planadviser",
-      "date": "2026-12-01T22:56:38Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YdklPN1dPSl9vWlp0NW9MUnE2UmlEeDk3cXlVcE9XSkhKNTBBaGtHcEdnUlJkenAweHJiZjV3RWZkemFqX0ljSE5SSXRtUVhMd2pTNkxrbUFNeERzaFd1Q2I4ZmJHN1BJal9sMGhZTUhWZzZDQ2gtUi1vYU8?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "90ba8c34548b",
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-      "source": "WSJ",
-      "date": "2026-12-01T20:03:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
       "isNew": false
     }
   ]

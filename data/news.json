@@ -1,11 +1,21 @@
 {
-  "updated": "2026-12-06T17:55:14Z",
+  "updated": "2026-12-07T00:15:41Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
     "Rates & Macro"
   ],
   "items": [
+    {
+      "id": "1b208c08c447",
+      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
+      "source": "WSJ",
+      "date": "2026-12-06T17:17:20Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
+      "isNew": false
+    },
     {
       "id": "c5f5db79f732",
       "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
@@ -60,7 +70,7 @@
       "id": "518790e9a6ec",
       "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
       "source": "Reuters",
-      "date": "2026-12-04T10:43:47Z",
+      "date": "2026-12-04T10:19:58Z",
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
@@ -89,7 +99,7 @@
     {
       "id": "2603a75bc05c",
       "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-04T01:39:00Z",
       "topic": "Rates & Macro",
       "summary": "",
@@ -129,7 +139,7 @@
     {
       "id": "5c51f9f1d1f4",
       "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-03T15:00:00Z",
       "topic": "Private Credit",
       "summary": "",
@@ -214,16 +224,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjBUaDRXMjdNMEVXUWQ1OG9hNnp4d3NFZFY4NnhsNkJ5MnFJNHRfSzVZMWNoUnlyME8tWTBrc2plTU5jNWhsY0JTZFNadGVTN19ja0gtamw4YXZKTGtBTHB5aGMwLXRXQTBtTUxUNXU4c2FmRG5Lc01VZDlCdVVJRFBwbFphblpCZWp2b3lLeGg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "1b208c08c447",
-      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
-      "source": "WSJ",
-      "date": "2026-12-02T15:51:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
       "isNew": false
     },
     {

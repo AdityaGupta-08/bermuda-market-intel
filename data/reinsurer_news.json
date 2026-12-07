@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:55:16Z",
+  "updated": "2026-12-07T00:15:43Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -119,6 +119,18 @@
       "source": "Yahoo Finance Australia",
       "feed": "Google News: RGA",
       "date": "2026-12-06T08:38:46Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "a38af1a82bcf",
+      "title": "Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-06T08:07:10Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1934,18 +1946,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "bc4a2674805b",
-      "title": "An error led a director to return 27 stock-linked units to Reinsurance Group of America (RGA).",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcU9MVGRLWkpFME1wQ2t6c2tiN29odEgzNjU5S200a3R0X1NiSEZFenp4ZmNnd3BZbGJuSVY1dm5fZkg3MGFOaFhwN3J0WlhhOWQ4N3hIY3IwWDRNS0k4MmJxWTBqTFM3WmlOUmw2Wlo0bU5rdUFBdVExWXpZWkI3VGJYcmwwYkQxeE9kRDJOWEhZSFZhVTBzZEg2MTBka3JDbERQTkF5cGdJUHZtMHZVRnM2SVRfTEEwdjlBeUtFbE9zY1E?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: RGA",
-      "date": "2026-10-22T20:08:25Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

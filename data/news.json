@@ -1,11 +1,42 @@
 {
-  "updated": "2026-12-07T22:54:43Z",
+  "updated": "2026-12-08T10:57:51Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
-    "Rates & Macro"
+    "Rates & Macro",
+    "Structured Credit"
   ],
   "items": [
+    {
+      "id": "c5f5db79f732",
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "source": "WSJ",
+      "date": "2026-12-08T08:47:51Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ba78ad184856",
+      "title": "BSP\u2019s Bevan on Solvency II shake-up and CLO ETFs",
+      "source": "Alternative Credit Investor",
+      "date": "2026-12-08T08:13:14Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUMzcHJ0aGpPMkNTaktfTGV4RmdiSVJyRjhrdU5vdVZqZlNFampzamhUWm9JazY5S1ZDakNWNWpILWFuc1RKYnlQUnFRYTdpdXp2bS1ibUhHWndzZ1VhYVJOZTZGbzNZQ1pZOUlhVDM5R0IzQVRXUWhKZ3RVVkc1VkRfajU4VVA1YjZkTmRaSno3MjBhTXFFR2NwSkl3dw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "87fadbfcf1f0",
+      "title": "Will the ECB Raise Interest Rates Again in 2027?",
+      "source": "Morningstar",
+      "date": "2026-12-08T07:00:40Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJhSGtraE9QTFdQRnlVbjFhX0tMUTlxNXB2czhDUnB5VGUxRl9UbjRPb0o1LWZoc19NR0dxUzJ3WTZoUnZIdUR2OW4zVlhIMXVRYzV2akZUTWxyRGtuN2Zqank3aE5wb19GaEZ3a2ZPaHNMdmFOckcxLXRLOUF0VUJaTzZNbEZaMVZvOHl3?oc=5",
+      "isNew": false
+    },
     {
       "id": "af0f301476f1",
       "title": "Brazil's public debt challenges are not what you think",
@@ -114,6 +145,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNl94U3VJVkxMajZ5WmZOQ2FMVnFadnp2ME1CUDgzTmdSTXNrdUtQVG1MdGlOWFVKUlhBN0RaM2RvZWlvcW80b0Q0cmdXcm5BYlhvdy1yLTBaZUhUQkxaT0hLSFpmeTZvOEJxNkhhTXpXTzRKRU1sYVpCVWNyTTNEeW1MUUxXVFNfVEVCckJjR2taRVAydzZGOVZHc3ZHRFFCajFQd0FUc293amJTMy1ZVWJfV21LZw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "4e5a2428682f",
+      "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+      "source": "Reuters",
+      "date": "2026-12-04T04:34:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
       "isNew": false
     },
     {
@@ -227,6 +268,16 @@
       "isNew": false
     },
     {
+      "id": "ded31c4fae92",
+      "title": "Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed",
+      "source": "Chase Bank",
+      "date": "2026-12-02T17:40:10Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+      "isNew": false
+    },
+    {
       "id": "4893890c55cf",
       "title": "MS Reinsurance appoints Marsh to help develop investment platform",
       "source": "Captive Insurance Times",
@@ -247,16 +298,6 @@
       "isNew": false
     },
     {
-      "id": "c5f5db79f732",
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-      "source": "WSJ",
-      "date": "2026-12-02T15:51:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-      "isNew": false
-    },
-    {
       "id": "1b208c08c447",
       "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
       "source": "WSJ",
@@ -264,46 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "78890ad1d459",
-      "title": "FX Weekly - All eyes on central banks into year-end",
-      "source": "ABN AMRO",
-      "date": "2026-12-02T15:22:35Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDBidktrVm9GaGxqS1JXa1I0aERTQzAzN0M1bFhhZVNORW5ocHFVRi1pYU5abmZDallkb3JiWGFvcEtUU3ZOVkZFb0w5a3o5UlI3dUlmbGtwZ0xxWVVob1VjZll2aGQ0bjBJSVhpNTJzd3R3VG5uUXZXSTNiVXZLekx1MUg2OGE3eTlqMy05RmItOU9TbmJDSl9rbjMzOE0?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c68553241135",
-      "title": "Golding secures \u20ac188m for second senior direct lending fund at first close",
-      "source": "Alternative Credit Investor",
-      "date": "2026-12-02T11:33:10Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFc1QnV4TWRUOHVNSGRVRXR3V3ZRVk1aaENnLXpMRjVseWtFWjY5X01DZ0RRRlhRZl81d3hFMGtWM1QtM1gybWpEeFN3Sk1OY3hFOC1aX1AtREw5ZklCZXRRYVZzSTA1N201dWVKWGFNanlrSXp6UkRZR2lfSmlxX2t2cWd1akQ5OUtXS05sWE55TjhERjNzYV83eUxMVGsxSFBGaC0zUU80R1dYQVlWa0hZYnV2MEMzYlV5S0RWcEJrUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "204fe71a17ab",
-      "title": "European Bond Market Outlook: 3 Key Drivers to Watch in 2027",
-      "source": "Morningstar",
-      "date": "2026-12-02T06:08:23Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFVYakpwUXZyYlBuWUxJZHJZOUhUWXRZc1hRWHMzTXVIQ0pHZ19jcHVVaXFBY1pYRHd1ZG50S2NEbTVXWDQ4QUU0M01TaG83ZjR5dWxKWndZaGh1VkVwblA1NkdFQkw1YWFfUnlDVnc0WTlUbGZhZy1KRkpuTXRpMnljdTJPOEFJUDFibXZYcE5wTjdvMWMxYzVBX3Q?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c985fe1f5a6c",
-      "title": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
-      "source": "Yahoo Finance",
-      "date": "2026-12-02T03:00:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTG04LU9EV2dLSnFVYm1HZ1M0WW15Mjg0MFNPYjF0WFZqOXZOSEdkUEpnODJ6ZFNJd1dCQ3h6OWY2enBTYU5ObEV6b2lPdzJNcXo2TDE5cjgwaXoySnFORkUxTGNkN0ljY1RPbWNsZ0ZoZTFRdUx0bUlfR0tSa3FXYjdNa0kzcEl4UUlFWmgyRVhDWnpPMGRjR21DRlpoZ250OFFzUA?oc=5",
       "isNew": false
     }
   ]

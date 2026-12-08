@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:57:51Z",
+  "updated": "2026-12-08T23:36:27Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "6adf31edac24",
+      "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
+      "source": "Yahoo Finance",
+      "date": "2026-12-08T21:57:15Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamotOUdOSHpPSWpnZWV4RmRRRXk0d0EtcGlMajIzdHBHVGZBRnVzR0dIQzZic0JLcU5Ja2FGN2VDeTg5eVBkMlREZFRKdmptUldmRWRWM09XYktWb3A1N01ZeXNiS0tWX3B1T0ZnTlZwZUJaTUVGTU1FV09rSUZocTZHM0tNQUtoWUl0bVRvVHdXWW9Ka1VhMkgyYWM4VDQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "49df72321a84",
+      "title": "UK Government Bonds in 2027: Are Gilts a Good Investment?",
+      "source": "Morningstar",
+      "date": "2026-12-08T16:49:26Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBGMkJVc1RTaHI4STJsS3hldzR6d3FueTluY2NvQndDVkZNQ3NlNGtKTWtEYUhqQVNaUjg3LUJILVJ5UjhvZm4zTUpZSjkyMEJWdWRsa2NQUmRWUER0UFYxNnM1MXpGTWMxUVBYeGs5SkRZd1BSX2NWOFlma2ZGbDZlNGUwOU9zYXFhQzhySS1WZVhyZUlpTQ?oc=5",
+      "isNew": false
+    },
     {
       "id": "c5f5db79f732",
       "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
@@ -35,6 +55,26 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJhSGtraE9QTFdQRnlVbjFhX0tMUTlxNXB2czhDUnB5VGUxRl9UbjRPb0o1LWZoc19NR0dxUzJ3WTZoUnZIdUR2OW4zVlhIMXVRYzV2akZUTWxyRGtuN2Zqank3aE5wb19GaEZ3a2ZPaHNMdmFOckcxLXRLOUF0VUJaTzZNbEZaMVZvOHl3?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "b154f03d7c0e",
+      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
+      "source": "Bloomberg.com",
+      "date": "2026-12-08T06:05:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWFGU2hGNTNWOXpnNmgwRFF2TnpBeXE1TDFIRHFBT3d5Ti1seE0taDFUVmRWQURONjlycU45Z0lVVUlFRnFXYklaZlNyR0RWWHVWcFFhbGhNY1FmN0ZzMS1XSlZmRXR1ZER0T0NTRGRaUGk1dGExamh6OTBtTnlCNTFzRDNKQUQtRkdLcmdKX3FBWnZweEo1SGFucjEwUnVuR090X3EwZkhrV241NHJFUg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "d23f690c1e27",
+      "title": "Atrium: Rising MDB Lending Expands Role for Credit Insurance",
+      "source": "Insurance Innovation Reporter",
+      "date": "2026-12-08T05:37:35Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazI4NTJsTmx4QjFLNFdOblJFdEJZank1YTR1aUc1a2tkVFAxRmlUby1DdHB4LUR0Z25qc2l3UnRHa2tiaUdQQTNTLVduYmpCLXgyeHctYjdTOTlHUmpvUkFrTEd0N3BZbGM2cDFIQ1RoRFVYN0R1ZmZNbjdhdTFDNVdCc0hOQ1F1Z2lz?oc=5",
       "isNew": false
     },
     {
@@ -265,46 +305,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHRJaWc5OWZBQ01ITlNvQWp4cHVWYjE2RWh1cGZzZUxwbHFHY0g1TDJkNVgwcGdHTXJqYXdXcnd0MjRGQ0xHZHZsMW9WSi1obS1COVBPR2hpS0k0Ql9taVJYcUdJSDdtWTUxQzVyWE5wVWhwRTVyaWlaaW1oX3pnOHkyZ2FYTUNT?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ded31c4fae92",
-      "title": "Will the Fed \u2018shock people\u2019 at its December 2026 meeting? Fed\u2019s Waller thinks a half-point hike may be needed",
-      "source": "Chase Bank",
-      "date": "2026-12-02T17:40:10Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "4893890c55cf",
-      "title": "MS Reinsurance appoints Marsh to help develop investment platform",
-      "source": "Captive Insurance Times",
-      "date": "2026-12-02T17:27:14Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjJOazUyb0pOazVwWFZWc3I2Vk9QUVVnbnhEeFlhUkNJVzlFLXgzbDVrVFF2NEo5Q0dLa1p4ejUxY3hRM2JxdHRrQW9ET0tsQWpmTDk3RzhJT0czYWhEcDJRUGlCSVNES1JnTm9kLTNtbkhKYXRRZzlaMVBqR1lFWERSZFlzYmNRZmJ5Ym5XTXo1dFljelBGNEUwcVc5SUZscnBCa1ctUmpyNVgwRXRfQVVQdDNvVWdJNWVHaGZja0ZuMDd1OHpFNWRKX0NUaDVUVHNmUkptLWtCM2UxUlhV?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ac1d8382a97a",
-      "title": "ECB's Lane sees no sign of unmoored inflation expectations",
-      "source": "Yahoo Finance",
-      "date": "2026-12-02T16:10:33Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjBUaDRXMjdNMEVXUWQ1OG9hNnp4d3NFZFY4NnhsNkJ5MnFJNHRfSzVZMWNoUnlyME8tWTBrc2plTU5jNWhsY0JTZFNadGVTN19ja0gtamw4YXZKTGtBTHB5aGMwLXRXQTBtTUxUNXU4c2FmRG5Lc01VZDlCdVVJRFBwbFphblpCZWp2b3lLeGg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "1b208c08c447",
-      "title": "ECB\u2019s Lane Says Financial Tightening May Ease Need For Rate Rises",
-      "source": "WSJ",
-      "date": "2026-12-02T15:51:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFVndG1qUHo5QzdMMklVVlJwQ0VQZnA5NWtQb3dxSGNiM3FvNGJlcTdQdTlUNTRMMWN4cW1mTHJhaHBIdHJCSmg1eUhIcmxGUk8yQ0Q1UkFscW5NczEzWXBCZEc0OUVmSnlCYmY5TF9tNTJHQzI0QlFxemhrZ0FWcjcwM1RUeEFPeWpCRlJhMmJqcnRaeFlyeXF1TFhOYTdEZnFXTjA2bWluU1hR?oc=5",
       "isNew": false
     }
   ]

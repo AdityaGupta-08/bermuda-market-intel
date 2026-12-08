@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-08T10:57:51Z",
+  "updated": "2026-12-08T23:36:27Z",
   "naic": [
+    {
+      "id": "ad570521c0e7",
+      "title": "November 2026 NAIC-Related Activity",
+      "date": "2026-12-07",
+      "cat": "General",
+      "summary": "",
+      "source": "Forvis Mazars US",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdF8yN0U0Y2IxV212U19oRVE0YmxBTXhSZDE1dHN4MWc0MXRzSDc3ZWdWclcybnRBZkMtckVjUlpaV2QyZ01vVGVsY1FWWkhxS0Q0NjF3YjRIM19rV0t0cG14UlVmcGlfaWpSOFlzUkxmN3NaVnVJOVc2R29XQlhyMzYwcXFvQUlV?oc=5",
+      "isNew": true
+    },
     {
       "id": "43012fb70774",
       "title": "The NAIC issues proposals on risk, structured credit",
@@ -240,19 +250,19 @@
       "source": "Forvis Mazars US",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbE56QWtmS0JoS1ZTdllTdDBTb0h4TmJoVWtNMzlHMGdJTHJka2VpNUdJYVhZVUdVSzE2UjF5c0Z1WTBTUl85cWpENER4cUY4WVZIM1V5aFRzZUdxZjYtYV8wS1J3QzNvZmUwSjFoVE41OFVBZ1BHQXpINXhMTVFhMU4zbnZScG8?oc=5",
       "isNew": false
-    },
-    {
-      "id": "8b8cae71b2ec",
-      "title": "NAIC Credit Rating Provider (E) Working Group Moves Toward Adoption Of Due Diligence Framework",
-      "date": "2026-11-04",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX0hydTZLTVN6aFFFYmU2dVZLQ1pKNndZT0xLdlRSdk5EaGRwOGJPMUl2VVl0bmFQQng2V3lvUk9LWlltNnZlNWVtXzlVMXAwVWc2UERtc3ZoM1A4TWZxUmEwQ0xReGdtM3NUZkVGaDE2MTFDUGlEM2M2NVV5Q2NEbFhPNmIwSmdHVFY3UVBTME9FajloNmlWbGxEU2llMi1FeFcyM0JYZVduRllnYXkyVGNrRDlJUmVBUnlMbU5aTzFIcmVWajJhclpoMUc1Z2pLOElFbEJqZkZqWmVDaHFITjZVYmNhSm9STlE?oc=5",
-      "isNew": false
     }
   ],
   "bma": [
+    {
+      "id": "139304175cc9",
+      "title": "How Sidecar Investment Structures Work In Bermuda",
+      "date": "2026-12-04",
+      "cat": "Investment",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkNVYk5la19SVFpwTFhYRVl5Nl9TMS04ek16cl9od29PU2ptV3Z3Z0RWdXBNNXA4a0EtUU1uelhnNWs3cUtsZENFUmxTRXpoYmdZdHNkcUpCTXNLMGh3SklGS2szV2lvcjBzUVlHc19mSU9zOTVGSTI4SXhqVnJVc3RDVTh6Y0NYaHM5VkZzMVpfd0pPdnFlcnBzSnMzR1JyVDBFX3M1M2s?oc=5",
+      "isNew": true
+    },
     {
       "id": "e73e3db0fd51",
       "title": "Bermuda's Proposed Parametric Special Purpose Insurer Regime: What The BMA's Latest Update Means",
@@ -491,16 +501,6 @@
       "summary": "",
       "source": "Intelligent Insurer",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOREh5ODNfQmptRkNXSDF5dmJJaE54VUhLUkNIc1R1eXMxOWx5QVZBTWV1UFNvSlUzZTRaV1ZKV2MzamFwWEY4bmtpX0VDRlhBbEx4aHFlUzNfdWRXQWM5UXlRSkxQVmFmWGw5Mk1pbHAzLXFyMlkyZVpFNlI2Z1BwZ0R4TUVPTmE4MUlYVWJhWnlHNEFMQTZfZkE1Mi1CMlFW?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "7d8bf2092d2e",
-      "title": "BMA proposes framework for failing insurers",
-      "date": "2026-09-23",
-      "cat": "General",
-      "summary": "",
-      "source": "Royal Gazette | Bermuda",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHBlemJSQk94d1BtRENremhtVnlsb0tGRlVhSjVmVEo1YW5QSHBzVzRZSkVVWVNLQnhNXy02aHpLQ2Y0dFZ6aGNJZWZOdFk1ek9zdzI2OEhEZGVZdU1vdjE0ZjlGUk1sd29oVGpEWDhsZGJjaVRmN3RGX3pMdnJFNHlMZlpqSGFEQkZMektMaDdDY3JNLTZ5UGdZQjBCOUdGSEY3RXVPSWhpN1JTdWVlOA?oc=5",
       "isNew": false
     }
   ],

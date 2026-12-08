@@ -3,7 +3,7 @@
     "ust": "ok",
     "jgb": "ok",
     "gilt": "ok",
-    "eur": "error: RuntimeError: ECB: no tenor returned data",
+    "eur": "ok",
     "india": "ok",
     "credit": "ok",
     "cds": "partial: sovereign cache (2026-11-26)",
@@ -13,6 +13,6 @@
     "inflation": "ok",
     "myga": "ok"
   },
-  "run": "2026-12-08T10:57:33.796635Z",
-  "_fetched": "2026-12-08T10:57:40.372982Z"
+  "run": "2026-12-08T23:36:08.855269Z",
+  "_fetched": "2026-12-08T23:36:18.562647Z"
 }

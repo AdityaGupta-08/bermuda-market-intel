@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 18 items
-Generated Tue 08 Dec 2026, 06:57 AST
+Generated Tue 08 Dec 2026, 19:36 AST
 
 ## Feed status
 
@@ -22,7 +22,7 @@ Generated Tue 08 Dec 2026, 06:57 AST
 ## RGA
 
 - **2026-12-07** — kalkine.ca — [What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5)
-- **2026-12-07** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
+- **2026-12-06** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5)
 - **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5)
 - **2026-12-06** — Yahoo Finance — [Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5)
 - **2026-12-05** — Stock Titan — [RGA (NYSE: RGA) EVP receives new stock appreciation rights and RSUs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTG1sdm5FeHBwVndFclVZVGFBZzdDZDl4cjVOdXRDQmdPRDY5WGxrVHc4RHZJMnNaZFh2V2gyZnJVU3JaVjdROWNIdF9ZZVVJclk3RHoxQWt0TnBOU2VrcDMxSlR1UFUyeWVGWFU0Z0pkaTBYNC1naDFrTUQxcjhpMnRqOElDaGlLUGF3RkptclBBenk4N1lCWF81Q0IyZlBOOVV4aHExZTNLeGlMcFU1ckF5U0xVbkJEM0ZHSGdqR0dLQ28?oc=5)

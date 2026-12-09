@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:36:27Z",
+  "updated": "2026-12-09T11:25:43Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -10,11 +10,21 @@
     {
       "id": "6adf31edac24",
       "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
-      "source": "Yahoo Finance",
-      "date": "2026-12-08T21:57:15Z",
+      "source": "Reuters",
+      "date": "2026-12-08T21:58:09Z",
       "topic": "Private Credit",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamotOUdOSHpPSWpnZWV4RmRRRXk0d0EtcGlMajIzdHBHVGZBRnVzR0dIQzZic0JLcU5Ja2FGN2VDeTg5eVBkMlREZFRKdmptUldmRWRWM09XYktWb3A1N01ZeXNiS0tWX3B1T0ZnTlZwZUJaTUVGTU1FV09rSUZocTZHM0tNQUtoWUl0bVRvVHdXWW9Ka1VhMkgyYWM4VDQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXlNNjNETjBFOGJvTTUzSTVUaG9jY19hYmpzRnlnUTRaamROVjc0dl92NndnVG03a0tRY3lHeFM1dXVJRUNVYktrTUxRal82UGdjR3kzWnVqQkJuTERGTkc3bWFUUzF0cF9ydll2aDFQeDNjNl80OWhBOXV6OEI5Slk5N1pPVklONTBrSkNaYlVidUZXRnhOQnFrSUJPSEhGcDB0SVdjdVhrTGxaVUllVmlRbHdUYzRXWHhnNWhOcEo4RmhjX0FIWVdNMGVkRG4y?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ad7e92f9ddcc",
+      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
+      "source": "WSJ",
+      "date": "2026-12-08T21:53:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
       "isNew": false
     },
     {
@@ -58,10 +68,20 @@
       "isNew": false
     },
     {
+      "id": "fc65a320a0e7",
+      "title": "RBA Holds Key Rate to Gauge Impact of Earlier Tightening",
+      "source": "Bloomberg.com",
+      "date": "2026-12-08T06:24:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOal8teXhzal9WWldmcDlnelVpQ01xMVNsOGtwN0lFWG9fNjlnTDQyTVVYWVRPY21CLUw4QVlXUHJoYXhySmJOQjZsdDlKQjFDZ2tFdGRndlFlanZsSWlTM0NRd29MVGZnWlJkQWJOZW42SGxnaUxDeUxiQzFJbi1WY1NmZjUtMmFjOFdIaGxmbWFtd3NYWXlGc1NCUkJNaElxS1p3MGNsSXdYbXVQU0Y4OWRKUQ?oc=5",
+      "isNew": false
+    },
+    {
       "id": "b154f03d7c0e",
       "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
       "source": "Bloomberg.com",
-      "date": "2026-12-08T06:05:00Z",
+      "date": "2026-12-08T06:05:02Z",
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWFGU2hGNTNWOXpnNmgwRFF2TnpBeXE1TDFIRHFBT3d5Ti1seE0taDFUVmRWQURONjlycU45Z0lVVUlFRnFXYklaZlNyR0RWWHVWcFFhbGhNY1FmN0ZzMS1XSlZmRXR1ZER0T0NTRGRaUGk1dGExamh6OTBtTnlCNTFzRDNKQUQtRkdLcmdKX3FBWnZweEo1SGFucjEwUnVuR090X3EwZkhrV241NHJFUg?oc=5",
@@ -75,6 +95,16 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazI4NTJsTmx4QjFLNFdOblJFdEJZank1YTR1aUc1a2tkVFAxRmlUby1DdHB4LUR0Z25qc2l3UnRHa2tiaUdQQTNTLVduYmpCLXgyeHctYjdTOTlHUmpvUkFrTEd0N3BZbGM2cDFIQ1RoRFVYN0R1ZmZNbjdhdTFDNVdCc0hOQ1F1Z2lz?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "845f97872e21",
+      "title": "Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform",
+      "source": "citybiz",
+      "date": "2026-12-07T14:27:56Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5",
       "isNew": false
     },
     {
@@ -240,7 +270,7 @@
     {
       "id": "5c51f9f1d1f4",
       "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-03T15:00:00Z",
       "topic": "Private Credit",
       "summary": "",
@@ -275,36 +305,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzBqRTFkUkZoYjRScXdPS040QVNudFdfVEc5bV9nRFRWSDUyVXZ3Q1B3bVNlSl9YRzFIYU0wTGp5bWlDbVE0aUxkbG1VZjhGd3U3eUFJRjFNZlA0MWdfeUdXdjVzYUVRX3pySWVkOU0zMUpEdnJxNExfVm03THNtODBlLXBLUFJzeDhIWXdMM1NvQVo0amRDdnN1dVdPVXlsc1duQVNvS013WjdtcUE0?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "741c4591b1d7",
-      "title": "Private credit: The Red Thread \u2013 Alternatives",
-      "source": "UBS",
-      "date": "2026-12-03T08:22:15Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVkpObDZHeXozTEZsQ2t3QXdQTEpfZjl0OUhMdHlxTGZoUnh1bDVtdjFyMGFxa0VTcmRTQWRJX2o2QzhmRzNob1RyMjlMajdZU3FRUG16YnAzS0hwRmVxNmZVSlJJdEhHa1hTQ0g1d3RON1FOMjU3dlh0Q1dZdm9JYjAxS2Y0cTNoQkU2a1hmc0Q1aUx2ekFnZ250UUYwcDZzSHQ3Z2pnRWFxWF9Qb0VhblpDMWg4RXhNbzB3VVdoQ3lJQzY0aXAzUkk3UHRjWU5GVmlQSGY2OFNER09jU3hoYkZtV1NfeU5OYWk4ZkVuN1FicU5CZ0JsaDNB?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "0a90591aef18",
-      "title": "European Insurers Will Be Tested on Multiple Fronts in 2027",
-      "source": "Insurance Journal",
-      "date": "2026-12-03T06:13:48Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DcUFnd0NsSkN4STdQYlhTV29RNjdqNnlyYkZYZkpBVldULVFYYU9SaFl6NXdDWGpfakQ1aFBsSUJKOTV2V3Zvc2lydmVQYkQzbEJlQy1XaUtuTkxjUVRWMWhmdkNNQzF4MmZxcGdBT2drNkpNSms4cG5SNGRyQQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "9f40d665ea38",
-      "title": "Market Access and Insurance Investment in Japan",
-      "source": "JD Supra",
-      "date": "2026-12-02T19:04:58Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHRJaWc5OWZBQ01ITlNvQWp4cHVWYjE2RWh1cGZzZUxwbHFHY0g1TDJkNVgwcGdHTXJqYXdXcnd0MjRGQ0xHZHZsMW9WSi1obS1COVBPR2hpS0k0Ql9taVJYcUdJSDdtWTUxQzVyWE5wVWhwRTVyaWlaaW1oX3pnOHkyZ2FYTUNT?oc=5",
       "isNew": false
     }
   ]

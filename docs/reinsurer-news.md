@@ -1,19 +1,19 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 18 items
-Generated Tue 08 Dec 2026, 19:36 AST
+Generated Wed 09 Dec 2026, 07:25 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 35 items
+- ✅ **Google News (16 of 16 companies)** — 30 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Talcott
 
+- **2026-12-08** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmtUUWxQeVVaSGJjV1Q2NExHM181N09MaTNweFNjcGlDem5ySUk1WGlZYnJCekpENlBXSzFKV0Z5Nk1xeURiNnoxbzFQWWE0N2tQZTE4Ujg4YUhXYkRMZzFFQVVITU5YQzZUNFlNZlYtUGp4OWdMMUZOaFpkTFdzeDRNSVlTTWdyWEVlWk5EQkM4Zlp2enJkQy1fNUtsVzFkcVN4SDVqTDdCZVE4UWc?oc=5)
 - **2026-12-07** — Wisevoter — [Bank of Utah Sues Talcott Over Unpaid Life Insurance Benefits](https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpoMkxiSFRmSDZtbW9KQzhCRzQtSVB1dk14bFM4dFJVODhJdmtVMTUzQXQtb3FpcWVkdGhTc2RqTnFib19meXB3QTZyWkhkQ29HblBQckVObzlGTkw3WE1lWUhsRC1JRTFFbFFPMzBzNFpvbW0tT2JreEEwbHA2V3k0anBzb0F4amdSOWZB?oc=5)
 - **2026-12-07** — InsuranceNewsNet — [Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5)
-- **2026-12-07** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUJ6WUQtLXVPc3E3cGtXZmppMGxOM1pVaFZjN2V3cjMwV1RROTRtODFidEp5cVRGRmpDbFQ0QjA4RVlvY3BEdW1qUmNNTUhISThmZEQzMWMyNS16LWNNdDVUZkRnQVp1Z0VSdHFZZDhjeTNiWW5fbXZEV3MzV1g2WW5uSzFWZ1RTZnN3YlVEZzJHaFdGYWp5UGkzeWxxY2p2ZGhNZDdXdDJoTFFTWkE?oc=5)
 
 ## Venerable
 

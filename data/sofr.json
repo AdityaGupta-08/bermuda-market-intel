@@ -1637,8 +1637,8 @@
     }
   ],
   "year_ago": {
-    "rate": 3.95,
-    "date": "2025-12-08"
+    "rate": 3.93,
+    "date": "2025-12-09"
   },
   "term_rates": {
     "1M": {
@@ -1661,5 +1661,5 @@
     }
   },
   "note": "Published daily by NY Fed at ~8:00 AM ET. Averages are backward-looking compounded (30/90/180-day) via FRED.",
-  "_fetched": "2026-12-08T23:35:17.703093Z"
+  "_fetched": "2026-12-09T11:24:43.412840Z"
 }

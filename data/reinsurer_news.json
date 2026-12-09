@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:36:29Z",
+  "updated": "2026-12-09T11:25:46Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "error": null
     },
     {
@@ -77,13 +77,13 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Google News: Somerset Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmtUUWxQeVVaSGJjV1Q2NExHM181N09MaTNweFNjcGlDem5ySUk1WGlZYnJCekpENlBXSzFKV0Z5Nk1xeURiNnoxbzFQWWE0N2tQZTE4Ujg4YUhXYkRMZzFFQVVITU5YQzZUNFlNZlYtUGp4OWdMMUZOaFpkTFdzeDRNSVlTTWdyWEVlWk5EQkM4Zlp2enJkQy1fNUtsVzFkcVN4SDVqTDdCZVE4UWc?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-08T23:31:14Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
     {
       "id": "91599f818aa4",
       "title": "What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?",
@@ -161,24 +173,12 @@
       ]
     },
     {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUJ6WUQtLXVPc3E3cGtXZmppMGxOM1pVaFZjN2V3cjMwV1RROTRtODFidEp5cVRGRmpDbFQ0QjA4RVlvY3BEdW1qUmNNTUhISThmZEQzMWMyNS16LWNNdDVUZkRnQVp1Z0VSdHFZZDhjeTNiWW5fbXZEV3MzV1g2WW5uSzFWZ1RTZnN3YlVEZzJHaFdGYWp5UGkzeWxxY2p2ZGhNZDdXdDJoTFFTWkE?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-07T11:34:48Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
-      ]
-    },
-    {
       "id": "9e0a35ca35eb",
       "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
       "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
-      "date": "2026-12-07T02:21:25Z",
+      "date": "2026-12-07T00:13:30Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1898,18 +1898,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "2b63a6b2b108",
-      "title": "Seeking Value: How Talcott compressed an insurance launch into one year",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU21SQXRtUmdXWGtSYzIyNmQ5ZzhVUlgzQWlWSXJWN0thZzhIV0lFby1ncGNsX0FHZ3dlWjNzMFVFaHpWanBYR1F6MDFXaG1qdVBDa0ZVeUNzek1jNmpvQzdkQmRKREdla09ZcFdDVkJlVjFMWGgwTTlHT2ZmZHZjXw?oc=5",
-      "source": "Newsweek",
-      "feed": "Google News: Talcott",
-      "date": "2026-10-25T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     }
   ]

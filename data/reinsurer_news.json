@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:25:46Z",
+  "updated": "2026-12-10T03:05:02Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 5,
+      "count": 9,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -95,13 +95,13 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -122,6 +122,18 @@
       "summary": "",
       "companies": [
         "Talcott"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-07T18:03:50Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -173,15 +185,15 @@
       ]
     },
     {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed": "Google News: RGA",
-      "date": "2026-12-07T00:13:30Z",
+      "id": "aa240926a904",
+      "title": "Venerable and Guardian Complete Transition of Assets to Venerable\u2019s Investment Advisory Platform",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFNcktCd3ZzNW5DNzh1b3g0Q1lTOTBaVjAtZ1h5NDVWQnBGOVJJYXVTNENna1lDSFVMdVlaSkE3M1E3eUowU1dicVZURVp4WXo2OUU5RlhrWVItekVreldlQ1BzQ1c2T09OOFVoelQzMmdkZ1p2Rm1Zdm5wcVhfM3pmdGx5WmhpR2pPbGlRZEtEVUIydEtlUzA5Mm1VZklFcmlPazRMeXluTVJXVkVv?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-07T14:00:00Z",
       "summary": "",
       "companies": [
-        "RGA"
+        "Venerable"
       ]
     },
     {

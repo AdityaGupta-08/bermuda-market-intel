@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:05:00Z",
+  "updated": "2026-12-10T18:14:55Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,36 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "28233630b8b5",
+      "title": "Highlight Advisors launches investment solutions for captives",
+      "source": "Captive Insurance Times",
+      "date": "2026-12-10T15:29:29Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeVhuYTNSZndSdzBQRFJSd1d5Sl8xTWxHVGxJR2dUZmcwZjZhVzU0OTBLWnVxcDFiS01mUmhMTVBGRXRoTG1MYjNyREMyOThJMDlEM1pVREwxRmtYN3BJUkc4d2dGNERJSVItMWt5ZUF4UDR2Tmx4eGxwaVJ0Wll4MHJ0cXZpTkpjUzZLOWxQSzhBT3Y3S0EyMFdoQWdlM3lpWTVubzl4dWZacVZvTHRlNUVtMTBFT3huR2Y1ZTJjVGpGQjZsSmVONXIzTU9oV2dFdEo4Nm82aXowenV0OS1pUQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "eb03e4454748",
+      "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
+      "source": "CNBC",
+      "date": "2026-12-10T11:48:45Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkU1bWZhWG5DWGlwcE9ZTmtESDBwaXFJWjloNVVnSUVFejRvNGFYaWhXeEZHUWNGejFxNHJhMWdKTEJoOGVFYVlxWXdxQ25zblE0emlRM0xubzBXOHZhakVrLXNQTGlxNkhqLWVjei1pTnJXNTlVMEtRcHNjU3l4WkJSX25fN2pmR2c?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "62794b7b98d7",
+      "title": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
+      "source": "Insurance Journal",
+      "date": "2026-12-10T06:06:15Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rQkV1a1NtWVJmd2NMbmhUV3pDelRkOWtPWV8wVW1SWV91cTVNRk92LUVCVzBFeE9QY2JWc2I3MXFhNFRqMzdZNC1UeVRkVENURTJlX0xncmczV05UWUtIdERqOHAxTTNzcmtnZmJhb1B0ZV9PdGoyUm5IVzFWdw?oc=5",
+      "isNew": false
+    },
     {
       "id": "c18ed8ab2f9c",
       "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
@@ -18,6 +48,16 @@
       "isNew": false
     },
     {
+      "id": "329fde8007c4",
+      "title": "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
+      "source": "The New York Times",
+      "date": "2026-12-09T21:33:28Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+      "isNew": false
+    },
+    {
       "id": "4c6c45a5f26b",
       "title": "Goldman Sachs Executive Calls Private Credit Redemption Caps \u2018Education by Fire\u2019 for Investors",
       "source": "Yahoo Finance",
@@ -25,6 +65,16 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXJNeTV0M01EMUZsd3JxTGNyQ0pOa21XX1RuX0VZQVNFZWIxbnQ3aURJemlabGdoWUtRRGZxaGgwcnFpU0Q1SFYxVEJCLTFYaFVoRzNwTzl3amM1dU9EbXB3bVFSNHI4UkRCb1h2MlpDU0RBcWJla2lzakpSdmJDQ01MWTZqaUdYc1hjRl91Y2JyQ29SVDhpejF3RkxSaUI4OVFtMg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "83ae4a64d84f",
+      "title": "Fed unanimously raises rates; Treasury yields pull back",
+      "source": "Yahoo Finance",
+      "date": "2026-12-09T21:07:41Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
       "isNew": false
     },
     {
@@ -58,16 +108,6 @@
       "isNew": false
     },
     {
-      "id": "62794b7b98d7",
-      "title": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
-      "source": "Bloomberg.com",
-      "date": "2026-12-09T16:00:00Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUw4OGJzeTVSdEQwN0dWWDhoNGpqeWVKVWw3NS1YUFNLSzY4ak40OXlZa0h5WTZOclpDYXZycGk3MnhWMkY2eWN5Nzg0dGVJeXExNGlGbGw3SnE2cWpEVFgtM2ZTLV9EWnNkMXJkOFNweVdPWjlqcGRJSTkxSzEyNEhSaER3M2k1N2gydlhwazUwQ0lyenJmNDFaaG5hb1p5aWlieVp2aFdnSmpoR29NNWlMcjhJdw?oc=5",
-      "isNew": false
-    },
-    {
       "id": "00a953b0be9c",
       "title": "Stone Point Credit to acquire majority stake in insurance-focused asset manager AAM",
       "source": "Reinsurance News",
@@ -75,6 +115,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0ViU3pNcW80VXIyRGlXY0hhcmhwSThmRy1vRzB1WVpPLVlCTzRWWWVsSVBCNTVRbUUwZmZMdmRCNl9JTWhkVUpldzhlY01ONFlXZjNlUHlWQk9KdkFGWVVkNHJzaG8wUG1ES0ZtbHgxNUZYZ2Z4YmgwMGNiMU9LUUJrcnF3NWJEZE9JTGVkY2lWdWptT2ctWVFJdnNDbXVHd1Q5dTVicUNjMlhoc2Jid0Yycw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "b84bf2cdf425",
+      "title": "Goldman\u2019s Olson Sees Private Credit Caps as \u2018Education by Fire\u2019",
+      "source": "Bloomberg",
+      "date": "2026-12-09T11:47:48Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGdwMXhPZDIwcVFFNVNlQmpqTTlMeXUyVlpiX04xdWtPN3Z4SkNhb2tjYWVlUnVpa2RxMjdJM0txc2hpdHliclN1Q0ZjaVZtSU9RVDVOeG5HTFgza1dFR3E2RDBqcVdSRGRrVmFaWG80QzNBQm1mNnZ4TXh1S196azNfLVdVa3d1NFNyeUx1NE5xQTF1dzZJeGdZYm9OY0tJNU9kb2tMU2h6c2ppeUlKY2NR?oc=5",
       "isNew": false
     },
     {
@@ -115,16 +165,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBGMkJVc1RTaHI4STJsS3hldzR6d3FueTluY2NvQndDVkZNQ3NlNGtKTWtEYUhqQVNaUjg3LUJILVJ5UjhvZm4zTUpZSjkyMEJWdWRsa2NQUmRWUER0UFYxNnM1MXpGTWMxUVBYeGs5SkRZd1BSX2NWOFlma2ZGbDZlNGUwOU9zYXFhQzhySS1WZVhyZUlpTQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c5f5db79f732",
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-      "source": "WSJ",
-      "date": "2026-12-08T08:47:51Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
       "isNew": false
     },
     {
@@ -265,46 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "837053c0e08e",
-      "title": "India\u2019s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T10:09:08Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS05N0Z1VUxhSXVqMFRVczZLRHpVRUFEM0U2eGJfYVI0bnZpeHpvdGFsZmV4NkRCQ010WG1YY2pJdnFCSjlxV3hOcEVWNnVNQjVyNnZ5dzdqR3VNeURlcV9JVHhoZ3E5S3NpQ29mNnJMekFCeUxOenh0OWVadTBrSXc3eFlOY0VZQnFhMVAweENFWXctTXJ1aFFfdnpDXzdZZ2ZLMHNWOWpTRTVl?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "492bfdf53c17",
-      "title": "Prometeia warns cheap long-term money era is over",
-      "source": "FinTech Global",
-      "date": "2026-12-04T08:49:11Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGZ6Ul9UczA0MjJmS0JiNldOb0RUekJudVlWVDNZVkp0S1gwOUNlS1FuM2tILWVUYVhvbjFlajNxUHJfMmI5NWhudldGM3o2cmVtRnVjY29VczZQcmFIR3BQeEI0dTh1dGIybnBkX3ZzWlNjekpGR1FoeE55ZFRheFZvRmtXNTVWM1A2Qg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "89dc56104efb",
-      "title": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T05:06:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNl94U3VJVkxMajZ5WmZOQ2FMVnFadnp2ME1CUDgzTmdSTXNrdUtQVG1MdGlOWFVKUlhBN0RaM2RvZWlvcW80b0Q0cmdXcm5BYlhvdy1yLTBaZUhUQkxaT0hLSFpmeTZvOEJxNkhhTXpXTzRKRU1sYVpCVWNyTTNEeW1MUUxXVFNfVEVCckJjR2taRVAydzZGOVZHc3ZHRFFCajFQd0FUc293amJTMy1ZVWJfV21LZw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "4e5a2428682f",
-      "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
-      "source": "Reuters",
-      "date": "2026-12-04T04:34:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
       "isNew": false
     }
   ]

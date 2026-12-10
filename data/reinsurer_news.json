@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:05:02Z",
+  "updated": "2026-12-10T18:14:57Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -113,12 +113,24 @@
   ],
   "items": [
     {
+      "id": "00c472b7d819",
+      "title": "Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5",
+      "source": "GuruFocus",
+      "feed": "Google News: RGA",
+      "date": "2026-12-10T16:56:27Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "ec15c9601c9b",
       "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmtUUWxQeVVaSGJjV1Q2NExHM181N09MaTNweFNjcGlDem5ySUk1WGlZYnJCekpENlBXSzFKV0Z5Nk1xeURiNnoxbzFQWWE0N2tQZTE4Ujg4YUhXYkRMZzFFQVVITU5YQzZUNFlNZlYtUGp4OWdMMUZOaFpkTFdzeDRNSVlTTWdyWEVlWk5EQkM4Zlp2enJkQy1fNUtsVzFkcVN4SDVqTDdCZVE4UWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5",
       "source": "EY",
       "feed": "Google News: Talcott",
-      "date": "2026-12-08T23:31:14Z",
+      "date": "2026-12-10T07:03:42Z",
       "summary": "",
       "companies": [
         "Talcott"
@@ -126,11 +138,11 @@
     },
     {
       "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
+      "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
-      "date": "2026-12-07T18:03:50Z",
+      "date": "2026-12-07T20:20:54Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -299,6 +311,18 @@
       "source": "Stock Titan",
       "feed": "Google News: RGA",
       "date": "2026-12-03T21:20:59Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "44deb84d4c2a",
+      "title": "(RGA) Movement Within Algorithmic Entry Frameworks",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlZma2VSMkhXREJPZHZ3c2xUakV5aHE0U1FoV3NmcjV0YVYwLUc1cTFDeXNPZXpmdnhQQ3J6dG5LcllLZDdNS1NDSnNZQVlXVGZRQXBXeGU2TGJvNmg3bmExN0xTSUhCRXRYZFB0M2taMkdnQ1k1dlZUcFpkcmZuMVA4TkNPa2dMWFkzSWE5V2pBWDZHWmg3SmZkRWhJY0NWQ1gtZlFoa1N2N1dWZ0RFYnYzVWxsQUVIVWYxaDNrVFZTaTJ4MjFV?oc=5",
+      "source": "Stock Traders Daily",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T02:10:01Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1886,30 +1910,6 @@
       "summary": "",
       "companies": [
         "Sagicor"
-      ]
-    },
-    {
-      "id": "ae476b692fc7",
-      "title": "Wilton Re modernises 400,000 insurance policies through Cloud transformation with DXC",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRjB5R05yNV9KTmVRMWtfUkxEdThCT1VwR0l0OGJCSGRFUDRXcjBxdWFIdlVqMmpFaDMxNHQ2X1E1cF9MTWJEbC1HeDVIVXVaZ056c2t2N0Nfb2JHeU5kb3ZQZ0V1T3hoRHU3TzdCai11Yk9GVV9KSF9zQ0hjV2JlU1hCNldHT0VwV2NNTDJFRW9jbElCRHhoMS1YWEdmeU1GZndWTTdncFFGcTE1Y0Q4MTdZUXRyblJVZkkyU3NrNTlWemlMQWtZcnhTVFJGSWpfRDN2SV9JRnY?oc=5",
-      "source": "Intelligent CIO",
-      "feed": "Google News: Wilton Re",
-      "date": "2026-10-26T13:01:57Z",
-      "summary": "",
-      "companies": [
-        "Wilton Re"
-      ]
-    },
-    {
-      "id": "25887d2a3f5d",
-      "title": "Reinsurance Group of America, Incorporated $RGA Stake Lifted by Sterling Capital Management LLC",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPakxmVU9ac2pncWs0VVF4RHdCcUhEa21MMHlidW1tUFgzTXZ6R1lVVGJCZUlfMjFKcVRoQVU3ZU9hLXdVQmdyM29VZWpBX0FaMjQ4VEZzb1ZzemtDdUlnSWN1UVdxbmlKZHJhZXp4U3VMZXdhVWEwcjRpR1BrWS1hRlpZX0dkTFZUOFNqN042Ty0xZUI0VUVUd1VxXzlUMm14M0JFZURMbHhmZUdKTzlSRGdKdUJTSzZwZHdzb242ODRZMXFKa1JTZzRMVEFDbmI2NTNYLU90bHJIdXhzMmRiTzFkWnJObVNsRmc?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-10-26T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

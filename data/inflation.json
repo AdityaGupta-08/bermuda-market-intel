@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T03:04:42.389208Z",
+  "updated": "2026-12-10T18:14:32.171876Z",
   "countries": {
     "us": {
       "series": "CPIAUCSL",
       "label": "US CPI-U (SA, BLS)",
-      "yoy": 4.08,
-      "mom": 0.35,
-      "trend": "up",
-      "date": "2026-10-01"
+      "yoy": 3.73,
+      "mom": -0.083,
+      "trend": "down",
+      "date": "2026-11-01"
     },
     "jp": {
       "series": "JPNCPIALLMINMEI",
@@ -45,5 +45,5 @@
       "source": "OECD SDMX (FRED series discontinued)"
     }
   },
-  "_fetched": "2026-12-10T03:04:42.389213Z"
+  "_fetched": "2026-12-10T18:14:32.171880Z"
 }

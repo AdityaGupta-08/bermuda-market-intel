@@ -1,17 +1,17 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 19 items
-Generated Wed 09 Dec 2026, 23:05 AST
+Generated Thu 10 Dec 2026, 14:14 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 34 items
+- ✅ **Google News (16 of 16 companies)** — 35 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Talcott
 
-- **2026-12-08** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmtUUWxQeVVaSGJjV1Q2NExHM181N09MaTNweFNjcGlDem5ySUk1WGlZYnJCekpENlBXSzFKV0Z5Nk1xeURiNnoxbzFQWWE0N2tQZTE4Ujg4YUhXYkRMZzFFQVVITU5YQzZUNFlNZlYtUGp4OWdMMUZOaFpkTFdzeDRNSVlTTWdyWEVlWk5EQkM4Zlp2enJkQy1fNUtsVzFkcVN4SDVqTDdCZVE4UWc?oc=5)
+- **2026-12-10** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5)
 - **2026-12-07** — Wisevoter — [Bank of Utah Sues Talcott Over Unpaid Life Insurance Benefits](https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpoMkxiSFRmSDZtbW9KQzhCRzQtSVB1dk14bFM4dFJVODhJdmtVMTUzQXQtb3FpcWVkdGhTc2RqTnFib19meXB3QTZyWkhkQ29HblBQckVObzlGTkw3WE1lWUhsRC1JRTFFbFFPMzBzNFpvbW0tT2JreEEwbHA2V3k0anBzb0F4amdSOWZB?oc=5)
 - **2026-12-07** — InsuranceNewsNet — [Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5)
 
@@ -22,7 +22,8 @@ Generated Wed 09 Dec 2026, 23:05 AST
 
 ## RGA
 
-- **2026-12-07** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
+- **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
+- **2026-12-07** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5)
 - **2026-12-07** — kalkine.ca — [What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5)
 - **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5)
 - **2026-12-06** — Yahoo Finance — [Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5)
@@ -33,7 +34,6 @@ Generated Wed 09 Dec 2026, 23:05 AST
 - **2026-12-03** — Stock Titan — [Reinsurance Group of America credits Tran 11 dividend units](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmdRdjNMNlNKREhETWs4dGlqVndSWUdfZ0RpZFFfanFOYXdiZlYyalZlclloclR4VnhqZm81WFBiZ3VrdzhpOFZncDhVZWtGUEw1am9YYXBkMjRpdFVwQXJfclJQNDhfMkhfekpqS055SEh0a0NKZWlJSksxekl2LVJOdlYxbWhXOV9HNnRuSFh0VnZVcGdQZ1MtLWcyYkRYVTZHMkJyeFkwMkNOaHZ4RE1JZFJUS0FKUzJHa2pTQ20tTTA?oc=5)
 - **2026-12-03** — Stock Titan — [Reinsurance Group of America credits Albo 43 dividend units](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2szSVNCLVZtSUdPeml2aEhkUXVjWDh3akYzU1lrX1g4bjRENS1BMEZtVXlsSi1PRmxkZ3pqckVCeWhKX2wtMDd4TEVPemdnZFA4M2M5YzJWTEtsRnp6QzhpcFI3NEs4aWdlbWRXSXlndmJQa1F3UEdtMEZfTkxvOTQyalRsTjkyYjZkcXJTX1VOVUhRTmJSa2VlLWU4clU0SFdzRFNiX21xZHdReTVmMkVaYk9HQ1IwQTkzX1BMdEhkQmc?oc=5)
 - **2026-12-03** — Stock Titan — [Reinvested dividend equivalents add 11 units to director Bang’s plan at Reinsurance Group of America (RGA).](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnhHanU4eEY2OW5Zb0c5WGZ5SDN2SDdVUnpkRjdWWGwtcFN2RVFkcERyZ1FTRE9MbmJiRVpzekRRU1p3QWV6eUcwMVk0T0hDSlFzZ2hTcWtnVm1pLWNRb25rRi1BZ0FIVXNiX1VYUGJYem1lb0NrWlJWT0p6NEFXRzVKWHJCU0tYOThjdmEtQnRGX08zYWRkYk9STDYyNEpWNExUVk9lMmc4b2NQR2NOdmhGdjdHZ0E5MzRwM3BfcTE4Slk?oc=5)
-- **2026-12-02** — kalkine.com — [Reinsurance Group of America (NYSE:RGA) Undervalued Growth Stock: Total Revenues, Net Premiums and Capital Returns](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSVN0LUZRdWppTDJHNmxTWWowT2lnM3p0VEZlVk5ucnlwMzMyVkczVmR1c3pOV3A5MVRhR3VGNGowbGk1MzlUOUNLODctSkJicUdmcDdIQTRCQUpZa3hvVEFyVUx6YUl1OEJGUDc4U2FycXh6R3FmUnppcWNFcWpSdkl5cjZOMUlJQl9TR0lXS2FXU1Zua2x3NHJEeDdwS200NTUxR096alFKS2dVRVN6NFBFOS1maWZOdnp6SWZjYlRVTVZjZTJtbDFTUTBwUnFKTmZFZjdYZlhFc0Jl?oc=5)
 
 ## Sagicor
 

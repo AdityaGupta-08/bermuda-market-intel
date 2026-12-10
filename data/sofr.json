@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "NY Fed / FRED",
   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
   "rates": {
@@ -8,19 +8,13 @@
       "desc": "Secured Overnight Financing Rate",
       "rate": 3.91,
       "prior": 3.91,
-      "date": "2026-12-08",
-      "volume": 3221,
+      "date": "2026-12-09",
+      "volume": 3255,
       "percentile_25": 3.89,
       "percentile_75": 3.96
     }
   },
   "history": [
-    {
-      "date": "2025-11-06",
-      "rate": 3.92,
-      "ust_3m": null,
-      "ust_1y": null
-    },
     {
       "date": "2025-11-07",
       "rate": 3.93,
@@ -1634,6 +1628,12 @@
       "rate": 3.91,
       "ust_3m": 4.37,
       "ust_1y": 4.71
+    },
+    {
+      "date": "2026-12-09",
+      "rate": 3.91,
+      "ust_3m": null,
+      "ust_1y": null
     }
   ],
   "year_ago": {
@@ -1643,23 +1643,23 @@
   "term_rates": {
     "1M": {
       "name": "SOFR 30D Avg",
-      "rate": 3.936,
-      "prior": 3.9354,
-      "date": "2026-12-09"
+      "rate": 3.937,
+      "prior": 3.936,
+      "date": "2026-12-10"
     },
     "3M": {
       "name": "SOFR 90D Avg",
-      "rate": 3.904,
-      "prior": 3.9009,
-      "date": "2026-12-09"
+      "rate": 3.9072,
+      "prior": 3.904,
+      "date": "2026-12-10"
     },
     "6M": {
       "name": "SOFR 180D Avg",
-      "rate": 3.7938,
-      "prior": 3.792,
-      "date": "2026-12-09"
+      "rate": 3.7952,
+      "prior": 3.7938,
+      "date": "2026-12-10"
     }
   },
   "note": "Published daily by NY Fed at ~8:00 AM ET. Averages are backward-looking compounded (30/90/180-day) via FRED.",
-  "_fetched": "2026-12-10T03:03:57.606493Z"
+  "_fetched": "2026-12-10T18:13:47.522665Z"
 }

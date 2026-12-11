@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:14:55Z",
+  "updated": "2026-12-11T09:17:47Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -8,13 +8,43 @@
   ],
   "items": [
     {
+      "id": "f6393ccd90ad",
+      "title": "Japan\u2019s lifers deepen private debt push",
+      "source": "International Financing Review",
+      "date": "2026-12-11T05:49:21Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CWGZMQjc1V2dUQkx4U3dScGNBLWxfWWk4OHNJRnZEcy0tR08zVlFYR280WmhCUXlYM3JoOEY5WngzcFBWNWtZSGVMRk9tVEpjVGptaURoVW1uZTFldnRvZVJid1FhSlpOMzJYREdKdDNxeGE3aGtMa1pXT3BOQQ?oc=5",
+      "isNew": false
+    },
+    {
       "id": "28233630b8b5",
       "title": "Highlight Advisors launches investment solutions for captives",
       "source": "Captive Insurance Times",
-      "date": "2026-12-10T15:29:29Z",
+      "date": "2026-12-10T21:04:04Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeVhuYTNSZndSdzBQRFJSd1d5Sl8xTWxHVGxJR2dUZmcwZjZhVzU0OTBLWnVxcDFiS01mUmhMTVBGRXRoTG1MYjNyREMyOThJMDlEM1pVREwxRmtYN3BJUkc4d2dGNERJSVItMWt5ZUF4UDR2Tmx4eGxwaVJ0Wll4MHJ0cXZpTkpjUzZLOWxQSzhBT3Y3S0EyMFdoQWdlM3lpWTVubzl4dWZacVZvTHRlNUVtMTBFT3huR2Y1ZTJjVGpGQjZsSmVONXIzTU9oV2dFdEo4Nm82aXowenV0OS1pUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYm5IbTZaYWl6bmx5amtuMFF6dTVtRlNCODNNd0ZYM01ZbDlybEdFa0hwaUs3cVBnc0RjbUk3emI4T0ZXaFVCWHpCclRCVkkwamdLb1JHRkFVN3VvSTVBVEdRb09oV3FrSS1ncmo2Z21NSndOdU0wNW1zUklBdjdyN2cwRTBKcWlhbWk2b2NTcEgydVRzWjRYOF90bGwteV9rZHJOdEhQYnlfQVFldFRiTWljcmw0RF80ZjAxczhIdUxUQ2JFc3VpSTFLZlNXbU1LbF90ZXh3?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "91cc3b966b8c",
+      "title": "Real estate debt gears up for new-style credit cycle",
+      "source": "PEI PERE",
+      "date": "2026-12-10T20:38:23Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "90ba8c34548b",
+      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+      "source": "WSJ",
+      "date": "2026-12-10T16:44:43Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
       "isNew": false
     },
     {
@@ -25,6 +55,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkU1bWZhWG5DWGlwcE9ZTmtESDBwaXFJWjloNVVnSUVFejRvNGFYaWhXeEZHUWNGejFxNHJhMWdKTEJoOGVFYVlxWXdxQ25zblE0emlRM0xubzBXOHZhakVrLXNQTGlxNkhqLWVjei1pTnJXNTlVMEtRcHNjU3l4WkJSX25fN2pmR2c?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c4158c4b90d3",
+      "title": "Record revenue, federal inquiries: Abacus reviews past financial results",
+      "source": "InsuranceNewsNet",
+      "date": "2026-12-10T11:05:21Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXl6VXJLTGcwYjdzbkNnbXQyVF9GOW43SDQzX0hwQ0tjMGdQTHFZZTBRLXlJTGdkM3JyM1RPd0wwM3dENnM2eFNZek0yQnVXN2xEOURGM21TdUhRcGRkcm1kc0ctLXpObkZlNFIxd1JRRmZIN1JWaWtuLXFuSlE3Z2dSR3FrWnNwLTh5TjczMHprS0RLRWFoakNaMkJ0b2RRMUhsWmFQU0JNOWxUVHhV?oc=5",
       "isNew": false
     },
     {
@@ -45,6 +85,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "0bb5e7e615c2",
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+      "source": "WSJ",
+      "date": "2026-12-09T22:05:38Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
       "isNew": false
     },
     {
@@ -88,16 +138,6 @@
       "isNew": false
     },
     {
-      "id": "0bb5e7e615c2",
-      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-      "source": "WSJ",
-      "date": "2026-12-09T20:22:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
-      "isNew": false
-    },
-    {
       "id": "75d39fd170a7",
       "title": "Tenth Circuit Holds Insured Versus Insured Exclusion Bars Former Director\u2019s Claims Under D&O Policy",
       "source": "Legal 500",
@@ -135,6 +175,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbTRwMFNJLS1nTTNFYndmR0h4eF9PVC1hN0ZjUkR4T2FibUVnYWg0TUF2MUgxVFVLSzZDcmJmZnB2emdtTVRKOGZrT00tOTVKYWszMHB6bFpNNTY3RGRxLTAtRnpwSmlxSW5TSG1PQdIBdEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo0?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "a9b56bec8054",
+      "title": "Unlocking insurance capital: The next opportunity in asset-backed finance",
+      "source": "McDermott Will & Schulte",
+      "date": "2026-12-08T22:49:51Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlVkWGNaelNVYTRNT3VibzVsOGpfWW93clIwcTJyN3ZjbzRrYWV6bWJ5WUpPdmdzYTlXek9IN2ViTW9QWUk3WnQyOUkxRjM3M2ZzTDlzcGhMcnJGWGJabTQyVmx6VlZTRlc1Y3ZaZ1ptSjVjRlpOOW92ZXRJdF92NGVIQnlrQWdDMDVMd2FBMzZJaHVWV2lmYTd3ekJxRE9fbi1RRC1ESWZrZWx2QmFESA?oc=5",
       "isNew": false
     },
     {
@@ -181,10 +231,10 @@
       "id": "87fadbfcf1f0",
       "title": "Will the ECB Raise Interest Rates Again in 2027?",
       "source": "Morningstar",
-      "date": "2026-12-08T07:00:40Z",
+      "date": "2026-12-08T07:10:22Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJhSGtraE9QTFdQRnlVbjFhX0tMUTlxNXB2czhDUnB5VGUxRl9UbjRPb0o1LWZoc19NR0dxUzJ3WTZoUnZIdUR2OW4zVlhIMXVRYzV2akZUTWxyRGtuN2Zqank3aE5wb19GaEZ3a2ZPaHNMdmFOckcxLXRLOUF0VUJaTzZNbEZaMVZvOHl3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
       "isNew": false
     },
     {
@@ -218,6 +268,16 @@
       "isNew": false
     },
     {
+      "id": "bb26ea1a6d8c",
+      "title": "Kosmos Management | Best Places to Work in Money Management 2026",
+      "source": "Pensions & Investments",
+      "date": "2026-12-07T18:17:08Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFZocVVkZ2hKVlBqZ01pTjZhSW1MWXhMcWlRTi02MndQZ21SdVRvaFhnX0NYX2l6enRldVJwMEhlQjhXTldMcTZZVjBzaENhb1NQdlFxdk1vWDlEY1ZwMlJ0SjIwWnNYa0E0WklhRTVoWldJdGRDV3FfdFgzUWFjRmExUU1rZm83M1VJa1BQdEt4TjZPd3kyN1JmSVdIc3QwZGRSUkVFNGZIZ1RGaFM5UjNWaUlyM3R4SkJCbw?oc=5",
+      "isNew": false
+    },
+    {
       "id": "845f97872e21",
       "title": "Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform",
       "source": "citybiz",
@@ -245,66 +305,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclVvRTBNdTdPWmpiNzg5LW13czdoTWhxUXB1dDNiS2FrbFVMcmc3Y0wtUm1iVWVZNEtGdlRHZWRpcFhHU0l5WHhYSXVOTHljRmNrZHgtYkdXZy00QXpCNktzNjdNUHp2UkI2MFYxUm5yY2RpVHNxYVhSNWl5eEpBR2hJXzJJUko3MVJmaEM1NE5JRjJEOXlCQmVUWlF6aTlfQ0p5X0JkUFNjNm8?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "7fb8fb581c61",
-      "title": "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
-      "source": "NBC News",
-      "date": "2026-12-06T18:09:29Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "011103b5e591",
-      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-      "source": "WSJ",
-      "date": "2026-12-04T18:17:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElVQ0x1VzNaQUp1TEMxOXQxX2hWQzJ0TE9zMWxRdWswSkxrREJKaFZoUXpCemU2bEFLazdSX2Uxb19VQ2VhdTZmUjV6UXpXNjNBc1FObkhNZlJkZWlaRUROUmZnZUsxaGY3R2RUdlhsVWVKRVkyZTVBU2JMUDlwSzNTMXBsSTYtcHBtZzFIMDBBQnRjWGdfMWI5ZERTbTZka05lU0pQc3MxM0hC?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "7e770f21603c",
-      "title": "KKR targets $1 tn in assets with insurance and alternatives expansion",
-      "source": "Beinsure",
-      "date": "2026-12-04T15:50:28Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWEViMl9ER1V6UnU5ei1JSDBtRU5sQ3JpZzJRa0kzSGNCQkZjVlNiclhzVmJtVlNtNFAxTXdveHpRemwzRUpLZUlfUG5zU0ZfbE9naHdyWUJMODVVdEV3UUdURUREZG42TmtXaTc3dkRydVZEXzJvZGNseFNEdmIzZUxQdnFxaUpwQ1ZMUEs3dWM?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "a3b3e273478b",
-      "title": "Marsh takes on MS Reinsurance investment mandate as soft market shifts weight to returns",
-      "source": "Insurance Business",
-      "date": "2026-12-04T14:58:49Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUJybDU5QkdoQm55OEFKMENxak9yRDBJdGpjN3ZQMWtKcWZfYzdQcFE1RE9lMzZLYTlocXI0amw5TWNoUzhuOWRsSUVRU2xuc3J3UmU0TVY1WFFEQkp1Nm9adVg0Rl8yQURVSTVuZ0ZFVnhnMUpYSzlGcjhPTktVdmhPbUl1UkZxek8xU0daQk8xQkp4RS12TlI5cXdaVGUwdnNLLWJrYS1yRG11U0JSYnBHNExlNzVzUlUtU0xtRy1zXzNRZEN6bzBoY3VNTFpqOWJKN2dYNUtHaC1oWVZYZlBKbUNOR1luWVdTUXFhc3N3YTBLZnpiV0VTV1k?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "2ff8529e22d3",
-      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan\u2019s real-estate bust, says Bank of America strategist",
-      "source": "MarketWatch",
-      "date": "2026-12-04T13:31:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "518790e9a6ec",
-      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
-      "source": "Reuters",
-      "date": "2026-12-04T10:19:58Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
       "isNew": false
     }
   ]

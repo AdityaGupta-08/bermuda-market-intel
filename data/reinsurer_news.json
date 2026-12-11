@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:14:57Z",
+  "updated": "2026-12-11T09:17:49Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "d38dc63b9732",
+      "title": "Athene\u2019s Dangerous Bet on Apollo\u2019s AMAPS",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iaFBiMS1HRS1wQzJwU0Qwdkdwb1p4ZVlZNXV4QkVTNkpxSjBHX1FUczVDSkRaN2VLNS1MOFJXWUEwbnBPMFhURGFDM3dnRzRnMmMtRV9jc3NOcjVZVmJpNDczc0hqRkpSVWhuNkFhRWtFamZzQ3c?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-10T20:53:17Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
     {
       "id": "00c472b7d819",
       "title": "Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff",
@@ -134,18 +146,6 @@
       "summary": "",
       "companies": [
         "Talcott"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed": "Google News: RGA",
-      "date": "2026-12-07T20:20:54Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -209,6 +209,18 @@
       ]
     },
     {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0bUVidjhaNWJ5R1BPVG92MEItV015SGVya0h2RHJ4NHJET2lNZWpXSFlqU1VqWldiSnRPTVFneXloc3RMcmpCS3VaNVVTWnU3?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "feed": "Google News: RGA",
+      "date": "2026-12-07T00:46:13Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "64bdca379950",
       "title": "Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5",
@@ -239,6 +251,18 @@
       "source": "Stock Titan",
       "feed": "Google News: RGA",
       "date": "2026-12-06T00:56:26Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "5548f2cbb397",
+      "title": "Form 4 Reinsurance Group of America Inc: Michele MI Kyung Bang (Director) For: 1 December",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSGs2amJScHVUbzFSZUVVa1ZqR3RjSWowejN4TmhzbUJTaVZHb1RvQzRDX2s3R0FoblVCUkRZSUFwektNVmxoa1dzS2RDclliSkxQSzBEbm0zbG5EMzZXZXVwVmh0czQtYk9fQi00R2g0elZnV2xSSlduVXpzTTBnd1VmWmZmcnpXdWJybG9DcUFNazhZSFAtZm5ncHJqczh5bDBoR3pQR01HMUp6Qmo0NUVXU0JMUW1xZzNRYnRtWkJJNHBEUzYtUU1QcUNhQ1pKdVgtWjFWajBqWHdRd2ZR?oc=5",
+      "source": "Investing.com Australia",
+      "feed": "Google News: RGA",
+      "date": "2026-12-05T20:23:24Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1898,18 +1922,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "79a04b7dac82",
-      "title": "How Well Do Sagicor Financial\u2019s (TSX:SFC) Core Earnings Cover Its US Dollar Dividend?",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVRHQzYtUmRBNlVjUGJhajFTdnFKZlNINHZ5eWVaOVBicHkzMW1aNkZ5ZnNoS3ZnVHRzZDhzQlhqemx4Q2Fma2xMZmVwSGJDbXpNOG5Vc1JNNG1zbGltaU1LMEJ4QUpTTE5OcnRYUzFXVjM3TE53UEh6b2FQNXM3MFpOR2lEQVJPVlFWWFFJSHdCanJyeXZ5WnBobmtBOC1DdVE3ODhCa2tidWRxcXJrSkxLd0N0Mzh1V2FuMA?oc=5",
-      "source": "kalkine.ca",
-      "feed": "Google News: Sagicor",
-      "date": "2026-10-27T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     }
   ]

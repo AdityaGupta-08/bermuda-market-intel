@@ -84,8 +84,8 @@
     {
       "date": "2025-11-25",
       "rate": 4.01,
-      "ust_3m": 3.9,
-      "ust_1y": 3.6
+      "ust_3m": null,
+      "ust_1y": null
     },
     {
       "date": "2025-11-26",
@@ -1632,13 +1632,13 @@
     {
       "date": "2026-12-09",
       "rate": 3.91,
-      "ust_3m": null,
-      "ust_1y": null
+      "ust_3m": 4.38,
+      "ust_1y": 4.7
     }
   ],
   "year_ago": {
-    "rate": 3.9,
-    "date": "2025-12-10"
+    "rate": 3.66,
+    "date": "2025-12-11"
   },
   "term_rates": {
     "1M": {
@@ -1661,5 +1661,5 @@
     }
   },
   "note": "Published daily by NY Fed at ~8:00 AM ET. Averages are backward-looking compounded (30/90/180-day) via FRED.",
-  "_fetched": "2026-12-10T18:13:47.522665Z"
+  "_fetched": "2026-12-11T09:16:37.344821Z"
 }

@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 21 items
-Generated Sat 12 Dec 2026, 01:54 AST
+Generated Sat 12 Dec 2026, 18:13 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 38 items
+- ✅ **Google News (16 of 16 companies)** — 37 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -30,10 +30,10 @@ Generated Sat 12 Dec 2026, 01:54 AST
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
 - **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
+- **2026-12-11** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
 - **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
 - **2026-12-07** — kalkine.ca — [What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5)
-- **2026-12-06** — Yahoo Finance Singapore — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0bUVidjhaNWJ5R1BPVG92MEItV015SGVya0h2RHJ4NHJET2lNZWpXSFlqU1VqWldiSnRPTVFneXloc3RMcmpCS3VaNVVTWnU3?oc=5)
 - **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5)
 - **2026-12-06** — Yahoo Finance — [Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5)
 - **2026-12-05** — Stock Titan — [RGA (NYSE: RGA) EVP receives new stock appreciation rights and RSUs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTG1sdm5FeHBwVndFclVZVGFBZzdDZDl4cjVOdXRDQmdPRDY5WGxrVHc4RHZJMnNaZFh2V2gyZnJVU3JaVjdROWNIdF9ZZVVJclk3RHoxQWt0TnBOU2VrcDMxSlR1UFUyeWVGWFU0Z0pkaTBYNC1naDFrTUQxcjhpMnRqOElDaGlLUGF3RkptclBBenk4N1lCWF81Q0IyZlBOOVV4aHExZTNLeGlMcFU1ckF5U0xVbkJEM0ZHSGdqR0dLQ28?oc=5)

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:54:50Z",
+  "updated": "2026-12-12T22:13:40Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "91cc3b966b8c",
+      "title": "Real estate debt gears up for new-style credit cycle",
+      "source": "PEI PERE",
+      "date": "2026-12-11T20:43:04Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
+      "isNew": false
+    },
     {
       "id": "9c6943c06beb",
       "title": "Highlight Advisors launches investment solutions for captive insurers",
@@ -48,13 +58,13 @@
       "isNew": false
     },
     {
-      "id": "91cc3b966b8c",
-      "title": "Real estate debt gears up for new-style credit cycle",
-      "source": "PEI PERE",
-      "date": "2026-12-10T20:38:23Z",
-      "topic": "Private Credit",
+      "id": "7a63849e8a65",
+      "title": "Fed Meeting Live Updates: Officials Raise Interest Rates",
+      "source": "The New York Times",
+      "date": "2026-12-10T17:13:27Z",
+      "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFloUVRoc1RaMWxLQnJWQmQ2RXRLWWV2MHpkMDFUMGlSS19KaEV1dDdHd2tMb0ZGeU1TMWR4enZPcnd3cHp2R2tSYUl6U1k3NHNwYTI2RC1oUm9OZkpjdE52OElhY3NVUWRoYjA5S2paejdJLW5iM2ZhZE5EUFpPbHVtZ2NJVGFq?oc=5",
       "isNew": false
     },
     {
@@ -258,6 +268,16 @@
       "isNew": false
     },
     {
+      "id": "b4ac82544b1d",
+      "title": "Fidelity\u2019s Riddell Turns Bullish on Bonds Amid Risks to Growth",
+      "source": "Bloomberg",
+      "date": "2026-12-08T17:37:56Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUzFkZl9jNV9DbnNNTEtqdUpRYnVRRnlsTDN2TVk5Tm9yX2I4YVAxd1FqVC1VWUlxODRwVHpodVpWSUFfOGJXbldjNV9XQ3pmM3BEOVhVSUN5dUhiVG92LVJSc3Rqc2lOTi1tTFdyRkFiNDk0NjJCLS1rX2FHSXFiSmpOMW0wbFh1c0hOMHUwd0tfbFp1cEtRTFRVdVpKZVlSaUo5M3RTb0FlZlB1OE5oUTI0Zw?oc=5",
+      "isNew": false
+    },
+    {
       "id": "49df72321a84",
       "title": "UK Government Bonds in 2027: Are Gilts a Good Investment?",
       "source": "Morningstar",
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "fc65a320a0e7",
-      "title": "RBA Holds Key Rate to Gauge Impact of Earlier Tightening",
-      "source": "Bloomberg",
-      "date": "2026-12-08T06:24:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOal8teXhzal9WWldmcDlnelVpQ01xMVNsOGtwN0lFWG9fNjlnTDQyTVVYWVRPY21CLUw4QVlXUHJoYXhySmJOQjZsdDlKQjFDZ2tFdGRndlFlanZsSWlTM0NRd29MVGZnWlJkQWJOZW42SGxnaUxDeUxiQzFJbi1WY1NmZjUtMmFjOFdIaGxmbWFtd3NYWXlGc1NCUkJNaElxS1p3MGNsSXdYbXVQU0Y4OWRKUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b154f03d7c0e",
-      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
-      "source": "Bloomberg.com",
-      "date": "2026-12-08T06:05:02Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWFGU2hGNTNWOXpnNmgwRFF2TnpBeXE1TDFIRHFBT3d5Ti1seE0taDFUVmRWQURONjlycU45Z0lVVUlFRnFXYklaZlNyR0RWWHVWcFFhbGhNY1FmN0ZzMS1XSlZmRXR1ZER0T0NTRGRaUGk1dGExamh6OTBtTnlCNTFzRDNKQUQtRkdLcmdKX3FBWnZweEo1SGFucjEwUnVuR090X3EwZkhrV241NHJFUg?oc=5",
       "isNew": false
     }
   ]

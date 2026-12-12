@@ -14,15 +14,15 @@
     "30Y"
   ],
   "yields": [
-    6.787,
-    6.824,
-    6.9,
-    7.094,
+    6.717,
+    6.814,
+    6.876,
+    7.073,
     7.184,
     7.231,
-    7.373,
-    7.4633,
-    7.644
+    7.363,
+    7.4613,
+    7.658
   ],
   "prior_yields": [
     6.711,
@@ -39,13 +39,13 @@
   "prior_1m_yields": [
     6.533,
     6.866,
-    6.898,
-    7.057,
+    6.902,
+    7.058,
     7.208,
     7.245,
     7.3675,
     7.485,
-    7.722
+    7.728
   ],
   "prior_1m_date": "",
   "prior_3m_yields": [
@@ -63,13 +63,13 @@
   "year_ago_yields": [
     5.499,
     5.836,
-    6.024,
-    6.309,
+    6.028,
+    6.31,
     6.559,
     6.612,
     null,
     null,
-    7.342
+    7.348
   ],
   "year_ago_date": "",
   "derived": {
@@ -84,5 +84,5 @@
   "cached": [],
   "held": {},
   "note": "FBIL latest first, then Investing/TE/FRED, then local history / cache. India 3M curve is exact once local history accumulates.",
-  "_fetched": "2026-12-12T05:53:26.079616Z"
+  "_fetched": "2026-12-12T22:12:19.121911Z"
 }

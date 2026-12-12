@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 20 items
-Generated Fri 11 Dec 2026, 05:17 AST
+Bermuda life & annuity watchlist — last 14 days — 21 items
+Generated Sat 12 Dec 2026, 01:54 AST
 
 ## Feed status
 
@@ -11,6 +11,7 @@ Generated Fri 11 Dec 2026, 05:17 AST
 
 ## Athene
 
+- **2026-12-11** — Yahoo Finance — [Athene’s online logins go offline for customers and financial professionals](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5)
 - **2026-12-10** — Substack — [Athene’s Dangerous Bet on Apollo’s AMAPS](https://news.google.com/rss/articles/CBMidkFVX3lxTE5iaFBiMS1HRS1wQzJwU0Qwdkdwb1p4ZVlZNXV4QkVTNkpxSjBHX1FUczVDSkRaN2VLNS1MOFJXWUEwbnBPMFhURGFDM3dnRzRnMmMtRV9jc3NOcjVZVmJpNDczc0hqRkpSVWhuNkFhRWtFamZzQ3c?oc=5)
 
 ## Talcott
@@ -26,6 +27,10 @@ Generated Fri 11 Dec 2026, 05:17 AST
 
 ## RGA
 
+- **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
+- **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
+- **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
+- **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
 - **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
 - **2026-12-07** — kalkine.ca — [What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5)
 - **2026-12-06** — Yahoo Finance Singapore — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0bUVidjhaNWJ5R1BPVG92MEItV015SGVya0h2RHJ4NHJET2lNZWpXSFlqU1VqWldiSnRPTVFneXloc3RMcmpCS3VaNVVTWnU3?oc=5)
@@ -34,20 +39,13 @@ Generated Fri 11 Dec 2026, 05:17 AST
 - **2026-12-05** — Stock Titan — [RGA (NYSE: RGA) EVP receives new stock appreciation rights and RSUs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTG1sdm5FeHBwVndFclVZVGFBZzdDZDl4cjVOdXRDQmdPRDY5WGxrVHc4RHZJMnNaZFh2V2gyZnJVU3JaVjdROWNIdF9ZZVVJclk3RHoxQWt0TnBOU2VrcDMxSlR1UFUyeWVGWFU0Z0pkaTBYNC1naDFrTUQxcjhpMnRqOElDaGlLUGF3RkptclBBenk4N1lCWF81Q0IyZlBOOVV4aHExZTNLeGlMcFU1ckF5U0xVbkJEM0ZHSGdqR0dLQ28?oc=5)
 - **2026-12-05** — Investing.com Australia — [Form 4 Reinsurance Group of America Inc: Michele MI Kyung Bang (Director) For: 1 December](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSGs2amJScHVUbzFSZUVVa1ZqR3RjSWowejN4TmhzbUJTaVZHb1RvQzRDX2s3R0FoblVCUkRZSUFwektNVmxoa1dzS2RDclliSkxQSzBEbm0zbG5EMzZXZXVwVmh0czQtYk9fQi00R2g0elZnV2xSSlduVXpzTTBnd1VmWmZmcnpXdWJybG9DcUFNazhZSFAtZm5ncHJqczh5bDBoR3pQR01HMUp6Qmo0NUVXU0JMUW1xZzNRYnRtWkJJNHBEUzYtUU1QcUNhQ1pKdVgtWjFWajBqWHdRd2ZR?oc=5)
 - **2026-12-03** — Stock Titan — [Dividend reinvestment gives Rand 6 units, bringing her balance to 1,655 at Reinsurance Group of America (RGA).](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTJiSVVSYXduZHNYUEo0dnJISHN5Y0hRd2RIaXQ4WHhtd3BDb3FBZllmRnhLUVEzcUNtc1pyRlU5Y0NCbHpWdG1QYVVrQ3UxcGxrR3NMdVZpQmlZN2VMUWJFUURjQjhCMEtrX0I2VnA4WnlDNE1fY096T0c5dFFsdy1IM2dXdjg3bS1icFBSR2ZjSmw3QU53cVhCZHhyY2owX1J5enR6RFhoTWdMbVN5VXR4MTJGa193cms0ZFh1OUlpVEU?oc=5)
-- **2026-12-03** — Stock Titan — [Reinsurance Group of America: Thomas gets 9 dividend units](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0I3RzkxNHNpM2hCU1RSazJXdjg1X0ZBTTItWU9PZndlSW9mTUZfU0pEZlJyLURScG9HeFV2cDhLbE9UMEtjR1U3RXVrQUk3dmptWHZyU3J0YmhUQ2w5TWtLU1lzZGNud19tUUQ0alJkQUFybVFUWnh4T0l1YlRyQ3RyZllrNTFDVTRXajA5Q283cTQtMkZ5YzUzTkQtWlNGNnlfQzUxYVFmTEdqV0pScm0tM0taNnFwRXNoUEV3TVBNdmc?oc=5)
-- **2026-12-03** — Stock Titan — [A dividend credit of 6 units brings Gauthier’s total to 1,655 at Reinsurance Group of America (RGA).](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN091U2VPZEpNRTFUMi1XX1hSZkJXaW5UUWFsUlJVWkNIR2hRdVZySEtSXzNqNWFNYW82bjBRbXdZUG12ZUs1eC1fRkp4dDJpNmJ6dnRwSlVjNzFyaEd3RlNSWTdPS1BGd3Q4bWNnQmt0Y2JNcUh3ZmNPaktzcEVkYk9XQ3BFckkxUXJrS0dFS04wSEFhdTN5ZzE2WmZ4U3VLd3NCZHlyRlNUWUhUTHJHbTNPNEw5MFctZDlqTVE2d1UzVDA?oc=5)
-- **2026-12-03** — Stock Titan — [Reinsurance Group of America credits Tran 11 dividend units](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmdRdjNMNlNKREhETWs4dGlqVndSWUdfZ0RpZFFfanFOYXdiZlYyalZlclloclR4VnhqZm81WFBiZ3VrdzhpOFZncDhVZWtGUEw1am9YYXBkMjRpdFVwQXJfclJQNDhfMkhfekpqS055SEh0a0NKZWlJSksxekl2LVJOdlYxbWhXOV9HNnRuSFh0VnZVcGdQZ1MtLWcyYkRYVTZHMkJyeFkwMkNOaHZ4RE1JZFJUS0FKUzJHa2pTQ20tTTA?oc=5)
-- **2026-12-03** — Stock Titan — [Reinsurance Group of America credits Albo 43 dividend units](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2szSVNCLVZtSUdPeml2aEhkUXVjWDh3akYzU1lrX1g4bjRENS1BMEZtVXlsSi1PRmxkZ3pqckVCeWhKX2wtMDd4TEVPemdnZFA4M2M5YzJWTEtsRnp6QzhpcFI3NEs4aWdlbWRXSXlndmJQa1F3UEdtMEZfTkxvOTQyalRsTjkyYjZkcXJTX1VOVUhRTmJSa2VlLWU4clU0SFdzRFNiX21xZHdReTVmMkVaYk9HQ1IwQTkzX1BMdEhkQmc?oc=5)
 
 ## Sagicor
 
+- **2026-12-01** — kalkine.ca — [Can Sagicor Financial (TSX:SFC) Keep Growing Its Dividend as Core Earnings Strengthen?](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcENJZTViSW1CbWJORlk0c0dCRHI2REJKRVJpUmtKZC1HU3FmRVFBWUFRaHJBUnJ0aEdaVUtOWHlVeGNnbFZ0MFM3Y0JmWmNEV1JUMnRnTUk0X0s1dXpZUEJ4UDdhLUx4WncyV3ZSVFFTbGJjNkxyYUF4SGwtMXhVWGJfNnVjZTBOTlpPeVJoUE1qc2plNDhoM1JYRWM4aXNJY1VHNFhNQm1qRDAydmcxa2Y0MXdpRnBILVEzb2tNQQ?oc=5)
 - **2026-11-30** — Kalkine Media — [Why Did Sagicor Financial (TSX:SFC) Post Core Income but an IFRS Deficit?](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUN5aTBRLW13WXQyQzNoZjh1dm1seEY3WWVTTlV6dy14Y2hZLXRuQW5CaDdlbnNLYnduWjlCLVBoYXoxRFAyNHhsTHhFbmtwV2NlOFBjWXQwRkRMM1pSTzJTemZtRmJFUGxQcXVNeFgyTGs5XzV4cmNLSlRxSFF5VWUxenItMUt1UjdpSHZwVDhDZmNuU2xqdmFVd05sVVpCcDZVWW5GQVZ1VXlkY0hPdE5mLUU?oc=5)
 
-## Catalina
-
-- **2026-11-27** — PEI Private Equity — [Caisse, Ontario Teachers' to exit Catalina Holdings with Apollo buy](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaGVYZnZXUUk4NEZ1d3l1NjBXU1pPUFV4ODRsT0NUQWtPWjB0VVVrZDJPb3dEclhXQkc1NU9YRVhnRFJoWmdvdGhsMHNEWXRkM0Eyd3FxR203dGZtMFhHZQ?oc=5)
-
-_No news in the window: Global Atlantic, Wilton Re, Fortitude Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
+_No news in the window: Global Atlantic, Wilton Re, Fortitude Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare, Catalina_
 
 ---
 

@@ -1,26 +1,20 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "NY Fed / FRED",
   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
   "rates": {
     "SOFR": {
       "name": "SOFR (Daily)",
       "desc": "Secured Overnight Financing Rate",
-      "rate": 3.91,
+      "rate": 4.15,
       "prior": 3.91,
-      "date": "2026-12-09",
-      "volume": 3255,
-      "percentile_25": 3.89,
-      "percentile_75": 3.96
+      "date": "2026-12-10",
+      "volume": 3303,
+      "percentile_25": 4.13,
+      "percentile_75": 4.21
     }
   },
   "history": [
-    {
-      "date": "2025-11-07",
-      "rate": 3.93,
-      "ust_3m": null,
-      "ust_1y": null
-    },
     {
       "date": "2025-11-10",
       "rate": 3.95,
@@ -90,8 +84,8 @@
     {
       "date": "2025-11-26",
       "rate": 4.05,
-      "ust_3m": 3.92,
-      "ust_1y": 3.61
+      "ust_3m": null,
+      "ust_1y": null
     },
     {
       "date": "2025-11-28",
@@ -1634,32 +1628,38 @@
       "rate": 3.91,
       "ust_3m": 4.38,
       "ust_1y": 4.7
+    },
+    {
+      "date": "2026-12-10",
+      "rate": 4.15,
+      "ust_3m": 4.36,
+      "ust_1y": 4.7
     }
   ],
   "year_ago": {
-    "rate": 3.66,
-    "date": "2025-12-11"
+    "rate": 3.67,
+    "date": "2025-12-12"
   },
   "term_rates": {
     "1M": {
       "name": "SOFR 30D Avg",
-      "rate": 3.937,
-      "prior": 3.936,
-      "date": "2026-12-10"
+      "rate": 3.9457,
+      "prior": 3.937,
+      "date": "2026-12-11"
     },
     "3M": {
       "name": "SOFR 90D Avg",
-      "rate": 3.9072,
-      "prior": 3.904,
-      "date": "2026-12-10"
+      "rate": 3.9132,
+      "prior": 3.9072,
+      "date": "2026-12-11"
     },
     "6M": {
       "name": "SOFR 180D Avg",
-      "rate": 3.7952,
-      "prior": 3.7938,
-      "date": "2026-12-10"
+      "rate": 3.7981,
+      "prior": 3.7952,
+      "date": "2026-12-11"
     }
   },
   "note": "Published daily by NY Fed at ~8:00 AM ET. Averages are backward-looking compounded (30/90/180-day) via FRED.",
-  "_fetched": "2026-12-11T09:16:37.344821Z"
+  "_fetched": "2026-12-12T05:53:38.321489Z"
 }

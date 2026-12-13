@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "state": "FL",
   "premium": 100000,
   "source": "My Annuity Store rate marketplace (AnnuityRateWatch data)",
@@ -180,5 +180,5 @@
       "ust_pct": 4.88
     }
   },
-  "_fetched": "2026-12-12T05:54:32.245821Z"
+  "_fetched": "2026-12-13T13:30:30.566609Z"
 }

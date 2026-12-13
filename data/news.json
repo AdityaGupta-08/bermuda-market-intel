@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:13:40Z",
+  "updated": "2026-12-13T13:30:49Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -8,13 +8,23 @@
   ],
   "items": [
     {
-      "id": "91cc3b966b8c",
-      "title": "Real estate debt gears up for new-style credit cycle",
-      "source": "PEI PERE",
-      "date": "2026-12-11T20:43:04Z",
+      "id": "0bb5e7e615c2",
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+      "source": "WSJ",
+      "date": "2026-12-13T00:02:01Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "1f5220348cba",
+      "title": "33 Groups Urge Warren And Waters To Probe Private Equity\u2019s Extensive Ties",
+      "source": "Forbes",
+      "date": "2026-12-11T20:14:27Z",
       "topic": "Private Credit",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONW5OYi1KdzFHYWR6YThtSEp4MnpJUldOX2hRSTlCaVh4MGVnRFo3UUtOaDFpSXpqb0ludXExZFJweTAyZ2ZFMWZ4MHczZU55RkdtTEthZWNRS2syVWtKTEs4Ul8wbHFXTDkzWmxlUldSbXNfeUpaS0hlSVVmUGR0NW5wY290aVhEaV9fejNUREdQSkhObUJERnRMLUtlc3hVV2tWR0puVVhEbE1SVkVnc3JOR0FQMlluZHFCREM2OVJRbk5ncEZ1TERpM0pydjBzeDJNcQ?oc=5",
       "isNew": false
     },
     {
@@ -55,6 +65,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjFEcmhRQkV1Mi1hUW9tWkduV1hpQ0V6SHFWdmstMVBpeFQ2cElic1pYcmNKc3JNMEdubUxwYkc4b3NVZ05KVklMMmlXdlloQnI0T05GMUZCNzI3S0ZPSnl3VENtOVJoY19LaFRwcUJPX2owZW5XTHZpUTNMLVFBZXZ5VmtfOURxYnJLOFpfOHVGMUV2MGtVYlc0VjRrQQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "91cc3b966b8c",
+      "title": "Real estate debt gears up for new-style credit cycle",
+      "source": "PEI PERE",
+      "date": "2026-12-10T20:38:23Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
       "isNew": false
     },
     {
@@ -105,6 +125,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXl6VXJLTGcwYjdzbkNnbXQyVF9GOW43SDQzX0hwQ0tjMGdQTHFZZTBRLXlJTGdkM3JyM1RPd0wwM3dENnM2eFNZek0yQnVXN2xEOURGM21TdUhRcGRkcm1kc0ctLXpObkZlNFIxd1JRRmZIN1JWaWtuLXFuSlE3Z2dSR3FrWnNwLTh5TjczMHprS0RLRWFoakNaMkJ0b2RRMUhsWmFQU0JNOWxUVHhV?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "57f3f99c9ea7",
+      "title": "Swiss Re proposes L&H and investment specialists as decade-long board tenures end",
+      "source": "Insurance Business",
+      "date": "2026-12-10T09:17:29Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUm5XMm1VZm1OQkhiS240NnVPVVFXY2ZqTWl3QWVBU1YxX29nTjNTd2pqYmZoaHBMSG5sTDJzVlNEVWgzSzBLTGhWcmstLUJHaFRyZDlQYUppUHFQWG5iZGQzcUYxbXZTZnlHLXZjNGk2RTVhQnRHR2VOYy1nQ2MyYmliOVVaVkVnYnp3cjNudnN3TlFJMWVESXBZYmpLLWFwV3ZEM2dMRW5ESlZBbWJENjRzMC1mNFRkbEo2NUYxM0R4RENHcU5JUC0zVTVmcDY1Q1U5UFhqcThvaUg5WF8wbkhkU1d1N2pCODdKQW9PanI2MWp0?oc=5",
       "isNew": false
     },
     {
@@ -175,16 +205,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHlReFdUOGR0SHRzMGNBbjJuY3lHcms4MVpUd1ZVNlJQSXlUdGdra0YtaFkyUFdfUDY1dmVUSHZIWi1CLW81UmQ0czZGUGxSZHhnY1htVlJkbE1acW5xNWUtRlg0SVBNa2xjcUQ2UnRqdHZuZnNDU041S0JRV0NfV1lSR1doblBVLXFqQXIzdm9mVjI4UWp6Q3NBM2dVZzcwQVpSUVV3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "0bb5e7e615c2",
-      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-      "source": "WSJ",
-      "date": "2026-12-09T20:22:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
       "isNew": false
     },
     {
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBGMkJVc1RTaHI4STJsS3hldzR6d3FueTluY2NvQndDVkZNQ3NlNGtKTWtEYUhqQVNaUjg3LUJILVJ5UjhvZm4zTUpZSjkyMEJWdWRsa2NQUmRWUER0UFYxNnM1MXpGTWMxUVBYeGs5SkRZd1BSX2NWOFlma2ZGbDZlNGUwOU9zYXFhQzhySS1WZVhyZUlpTQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ba78ad184856",
-      "title": "BSP\u2019s Bevan on Solvency II shake-up and CLO ETFs",
-      "source": "Alternative Credit Investor",
-      "date": "2026-12-08T08:13:14Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUMzcHJ0aGpPMkNTaktfTGV4RmdiSVJyRjhrdU5vdVZqZlNFampzamhUWm9JazY5S1ZDakNWNWpILWFuc1RKYnlQUnFRYTdpdXp2bS1ibUhHWndzZ1VhYVJOZTZGbzNZQ1pZOUlhVDM5R0IzQVRXUWhKZ3RVVkc1VkRfajU4VVA1YjZkTmRaSno3MjBhTXFFR2NwSkl3dw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "87fadbfcf1f0",
-      "title": "Will the ECB Raise Interest Rates Again in 2027?",
-      "source": "Morningstar",
-      "date": "2026-12-08T07:10:22Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
       "isNew": false
     }
   ]

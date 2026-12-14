@@ -1,12 +1,15 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 22 items
-Generated Sun 13 Dec 2026, 09:30 AST
+Generated Mon 14 Dec 2026, 01:43 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 39 items
+- ✅ **Google News (13 of 16 companies)** — 27 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Kuvare** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: Martello Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: RGA** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -20,7 +23,7 @@ Generated Sun 13 Dec 2026, 09:30 AST
 
 ## Talcott
 
-- **2026-12-10** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5)
+- **2026-12-13** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5)
 - **2026-12-07** — Wisevoter — [Bank of Utah Sues Talcott Over Unpaid Life Insurance Benefits](https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpoMkxiSFRmSDZtbW9KQzhCRzQtSVB1dk14bFM4dFJVODhJdmtVMTUzQXQtb3FpcWVkdGhTc2RqTnFib19meXB3QTZyWkhkQ29HblBQckVObzlGTkw3WE1lWUhsRC1JRTFFbFFPMzBzNFpvbW0tT2JreEEwbHA2V3k0anBzb0F4amdSOWZB?oc=5)
 - **2026-12-07** — InsuranceNewsNet — [Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5)
 

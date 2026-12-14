@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:30:49Z",
+  "updated": "2026-12-14T05:43:00Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,16 +7,6 @@
     "Structured Credit"
   ],
   "items": [
-    {
-      "id": "0bb5e7e615c2",
-      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-      "source": "WSJ",
-      "date": "2026-12-13T00:02:01Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
-      "isNew": false
-    },
     {
       "id": "1f5220348cba",
       "title": "33 Groups Urge Warren And Waters To Probe Private Equity\u2019s Extensive Ties",
@@ -208,6 +198,16 @@
       "isNew": false
     },
     {
+      "id": "0bb5e7e615c2",
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+      "source": "WSJ",
+      "date": "2026-12-09T20:22:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+      "isNew": false
+    },
+    {
       "id": "75d39fd170a7",
       "title": "Tenth Circuit Holds Insured Versus Insured Exclusion Bars Former Director\u2019s Claims Under D&O Policy",
       "source": "Legal 500",
@@ -258,6 +258,16 @@
       "isNew": false
     },
     {
+      "id": "3259ce77e4d1",
+      "title": "Fed raises interest rates for second time in 2026, signals two more in 2027",
+      "source": "U.S. Bank",
+      "date": "2026-12-09T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
+      "isNew": false
+    },
+    {
       "id": "a9b56bec8054",
       "title": "Unlocking insurance capital: The next opportunity in asset-backed finance",
       "source": "McDermott Will & Schulte",
@@ -295,16 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUzFkZl9jNV9DbnNNTEtqdUpRYnVRRnlsTDN2TVk5Tm9yX2I4YVAxd1FqVC1VWUlxODRwVHpodVpWSUFfOGJXbldjNV9XQ3pmM3BEOVhVSUN5dUhiVG92LVJSc3Rqc2lOTi1tTFdyRkFiNDk0NjJCLS1rX2FHSXFiSmpOMW0wbFh1c0hOMHUwd0tfbFp1cEtRTFRVdVpKZVlSaUo5M3RTb0FlZlB1OE5oUTI0Zw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "49df72321a84",
-      "title": "UK Government Bonds in 2027: Are Gilts a Good Investment?",
-      "source": "Morningstar",
-      "date": "2026-12-08T16:49:26Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBGMkJVc1RTaHI4STJsS3hldzR6d3FueTluY2NvQndDVkZNQ3NlNGtKTWtEYUhqQVNaUjg3LUJILVJ5UjhvZm4zTUpZSjkyMEJWdWRsa2NQUmRWUER0UFYxNnM1MXpGTWMxUVBYeGs5SkRZd1BSX2NWOFlma2ZGbDZlNGUwOU9zYXFhQzhySS1WZVhyZUlpTQ?oc=5",
       "isNew": false
     }
   ]

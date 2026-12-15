@@ -1,21 +1,29 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 22 items
-Generated Mon 14 Dec 2026, 01:43 AST
+Bermuda life & annuity watchlist — last 14 days — 29 items
+Generated Mon 14 Dec 2026, 21:47 AST
 
 ## Feed status
 
-- ✅ **Google News (13 of 16 companies)** — 27 items
+- ✅ **Google News (16 of 16 companies)** — 37 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Kuvare** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: Martello Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: RGA** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
 
+- **2026-12-14** — MLQ.ai — [Apollo-owned Athene discloses cyberattack that exposed personal data](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5)
+- **2026-12-14** — Reuters — [Apollo's Athene reveals data breach as AI-fuelled hacks surge](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5)
+- **2026-12-14** — MarketWatch — [Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2N2TkNuaEJRQWpMR2dGNFk2b1ZxcGFhbE9FNEhCcWgzVHFwRXA4a094SXl1bGVHdFpvd3oxcnNjMTFJNm9TS3FpNE9aQUhWZTlOYlNQQjdzelhaNFJRcnhYWWZxc3Q5bHpfWnNVZDFNbzFVRXBHYWQ4bzI5cldFVGpzUE9sUjVJYUN4LWpvWWZodTBYOVFOaHVRZ195YWxic3BreUZkdWN5TWxiWW9ZZS0yT2ZZZDBaRHYyOVhwMF9zZjFoT2tvaWRuSG01ZGdmQzdHRGRmMnQ1dVJpOUUw?oc=5)
+- **2026-12-14** — openclassactions.com — [Athene Data Breach: What the Annuity Company Disclosed](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5)
+- **2026-12-14** — Bloomberg — [Athene Cyberattack Hit ‘Substantial Number’ of Individuals](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5)
+- **2026-12-14** — The Economic Times — [Apollo-owned Athene discloses a data breach; hackers steal clients' info](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHp5TVQwNmtSZHBZQWZUckp5UjdwSW04ZTh5ZVNuX2FHem5hVXBGZS1aeWRHM3F2UWpvanZKR09hbWw4a1Uwdmdtc0dlcnZ3S3pXMWkzN0Z1TWVldmpQbWpuWTRHUHk3UkY3bkNUSUl2SHJ0eDJLbTlfX3BwcGVMdjdRcjJBbmdHUk9ETjZPSEx3SWpiZUhqdFRDcGpkMk1BcGo2MndkbXYwNzRNakRnVm4yUkNxQ2pBMDFpOExqbFB6ajhRMURpSW1sX2xBaTgyTzdhU0FzONIB3AFBVV95cUxQM1NCVW5uUUFiUVNrNmlnWDJZUUxlQnc3TURrdTVCZ0tSV3BDbVZPNFdYM1l0UDJIVDVIdmpVTFRoZU5iakJqVERLYkRmMXFzeTlXQTFkYWliUnlOdG5EbFZEcDktU1Q5SkJCU281Zk1oLWNCVldyWmdZNEs5TGQ5WTQ5LUNlMVR0Y3V4cmV0UUZ4NmxvcVpNMDdGSFdxSGlZRExkMlkydkd6N3JhdkpvME9pVy1aaldGTFBPY0FGZlpsWmFHanJRSHBqWE05ZzhGc1R2dENjbXdBdmM4?oc=5)
 - **2026-12-11** — Yahoo Finance — [Athene’s online logins go offline for customers and financial professionals](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5)
 - **2026-12-10** — Substack — [Athene’s Dangerous Bet on Apollo’s AMAPS](https://news.google.com/rss/articles/CBMidkFVX3lxTE5iaFBiMS1HRS1wQzJwU0Qwdkdwb1p4ZVlZNXV4QkVTNkpxSjBHX1FUczVDSkRaN2VLNS1MOFJXWUEwbnBPMFhURGFDM3dnRzRnMmMtRV9jc3NOcjVZVmJpNDczc0hqRkpSVWhuNkFhRWtFamZzQ3c?oc=5)
+
+## Fortitude Re
+
+- **2026-12-14** — Royal Gazette | Bermuda — [BZS reaps $100,000 Fortitude Re donation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5)
+- **2026-12-14** — Rutland Herald — [Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation](https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ0tQSmlMV2l0b1NXMEd1d24xVGd3Q0dvaXdlVHJVcnFuVzBpM3RwbjZrT1F6MVhIWjJaTG5EbVVtMWVwRkxXU2Rod0VwMk1OaG9MWEZQSkl1SkRrQWE1RzZCZjJZM1BxNWR2NTc4VkNualdTMXM4MDVTLWhZVnhCc0RwYjVNRXprV3FXTnUxdERGX21BR3FuZWxTN2tuRmdlaThQMGNiZDU2YlNSOVVxNWpQYzJjY19wVWJDSkNKek5MQ0IzUS1yZEtzeE1vU083cWJ5RVNxOUFOYVhodmdKYUJSN0dmbURoaU5GM1JpNjBoZE00TWNuU1d6eUFOWk5LZFNuUF8zdF9sM05ZSHdobmZrVEI5b1R0OHc?oc=5)
 
 ## Prismic Re
 
@@ -34,7 +42,7 @@ Generated Mon 14 Dec 2026, 01:43 AST
 
 ## RGA
 
-- **2026-12-13** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
+- **2026-12-12** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5)
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
 - **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
@@ -50,9 +58,8 @@ Generated Mon 14 Dec 2026, 01:43 AST
 ## Sagicor
 
 - **2026-12-01** — kalkine.ca — [Can Sagicor Financial (TSX:SFC) Keep Growing Its Dividend as Core Earnings Strengthen?](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcENJZTViSW1CbWJORlk0c0dCRHI2REJKRVJpUmtKZC1HU3FmRVFBWUFRaHJBUnJ0aEdaVUtOWHlVeGNnbFZ0MFM3Y0JmWmNEV1JUMnRnTUk0X0s1dXpZUEJ4UDdhLUx4WncyV3ZSVFFTbGJjNkxyYUF4SGwtMXhVWGJfNnVjZTBOTlpPeVJoUE1qc2plNDhoM1JYRWM4aXNJY1VHNFhNQm1qRDAydmcxa2Y0MXdpRnBILVEzb2tNQQ?oc=5)
-- **2026-11-30** — Kalkine Media — [Why Did Sagicor Financial (TSX:SFC) Post Core Income but an IFRS Deficit?](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUN5aTBRLW13WXQyQzNoZjh1dm1seEY3WWVTTlV6dy14Y2hZLXRuQW5CaDdlbnNLYnduWjlCLVBoYXoxRFAyNHhsTHhFbmtwV2NlOFBjWXQwRkRMM1pSTzJTemZtRmJFUGxQcXVNeFgyTGs5XzV4cmNLSlRxSFF5VWUxenItMUt1UjdpSHZwVDhDZmNuU2xqdmFVd05sVVpCcDZVWW5GQVZ1VXlkY0hPdE5mLUU?oc=5)
 
-_No news in the window: Global Atlantic, Wilton Re, Fortitude Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
+_No news in the window: Global Atlantic, Wilton Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
 
 ---
 

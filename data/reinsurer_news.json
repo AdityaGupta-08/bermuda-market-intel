@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:43:03Z",
+  "updated": "2026-12-15T01:47:49Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -29,26 +29,26 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "name": "Google News: Kuvare",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: Martello Re",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: Monument Re",
@@ -64,14 +64,14 @@
     },
     {
       "name": "Google News: RGA",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 8,
+      "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -112,6 +112,102 @@
     }
   ],
   "items": [
+    {
+      "id": "da9c50070c88",
+      "title": "BZS reaps $100,000 Fortitude Re donation",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5",
+      "source": "Royal Gazette | Bermuda",
+      "feed": "Google News: Fortitude Re",
+      "date": "2026-12-14T21:30:00Z",
+      "summary": "",
+      "companies": [
+        "Fortitude Re"
+      ]
+    },
+    {
+      "id": "abe2e113a4eb",
+      "title": "Apollo-owned Athene discloses cyberattack that exposed personal data",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5",
+      "source": "MLQ.ai",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T21:12:38Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "ede6eab3398b",
+      "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
+      "source": "Reuters",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T21:03:56Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "afc2a2c458f4",
+      "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2N2TkNuaEJRQWpMR2dGNFk2b1ZxcGFhbE9FNEhCcWgzVHFwRXA4a094SXl1bGVHdFpvd3oxcnNjMTFJNm9TS3FpNE9aQUhWZTlOYlNQQjdzelhaNFJRcnhYWWZxc3Q5bHpfWnNVZDFNbzFVRXBHYWQ4bzI5cldFVGpzUE9sUjVJYUN4LWpvWWZodTBYOVFOaHVRZ195YWxic3BreUZkdWN5TWxiWW9ZZS0yT2ZZZDBaRHYyOVhwMF9zZjFoT2tvaWRuSG01ZGdmQzdHRGRmMnQ1dVJpOUUw?oc=5",
+      "source": "MarketWatch",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T20:25:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "e027bfa3d188",
+      "title": "Athene Data Breach: What the Annuity Company Disclosed",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
+      "source": "openclassactions.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T18:05:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "d24e77869f2f",
+      "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
+      "source": "Bloomberg",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T16:18:04Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "63d0ebfa67aa",
+      "title": "Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ0tQSmlMV2l0b1NXMEd1d24xVGd3Q0dvaXdlVHJVcnFuVzBpM3RwbjZrT1F6MVhIWjJaTG5EbVVtMWVwRkxXU2Rod0VwMk1OaG9MWEZQSkl1SkRrQWE1RzZCZjJZM1BxNWR2NTc4VkNualdTMXM4MDVTLWhZVnhCc0RwYjVNRXprV3FXTnUxdERGX21BR3FuZWxTN2tuRmdlaThQMGNiZDU2YlNSOVVxNWpQYzJjY19wVWJDSkNKek5MQ0IzUS1yZEtzeE1vU083cWJ5RVNxOUFOYVhodmdKYUJSN0dmbURoaU5GM1JpNjBoZE00TWNuU1d6eUFOWk5LZFNuUF8zdF9sM05ZSHdobmZrVEI5b1R0OHc?oc=5",
+      "source": "Rutland Herald",
+      "feed": "Google News: Fortitude Re",
+      "date": "2026-12-14T15:20:51Z",
+      "summary": "",
+      "companies": [
+        "Fortitude Re"
+      ]
+    },
+    {
+      "id": "27df57bb6924",
+      "title": "Apollo-owned Athene discloses a data breach; hackers steal clients' info",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHp5TVQwNmtSZHBZQWZUckp5UjdwSW04ZTh5ZVNuX2FHem5hVXBGZS1aeWRHM3F2UWpvanZKR09hbWw4a1Uwdmdtc0dlcnZ3S3pXMWkzN0Z1TWVldmpQbWpuWTRHUHk3UkY3bkNUSUl2SHJ0eDJLbTlfX3BwcGVMdjdRcjJBbmdHUk9ETjZPSEx3SWpiZUhqdFRDcGpkMk1BcGo2MndkbXYwNzRNakRnVm4yUkNxQ2pBMDFpOExqbFB6ajhRMURpSW1sX2xBaTgyTzdhU0FzONIB3AFBVV95cUxQM1NCVW5uUUFiUVNrNmlnWDJZUUxlQnc3TURrdTVCZ0tSV3BDbVZPNFdYM1l0UDJIVDVIdmpVTFRoZU5iakJqVERLYkRmMXFzeTlXQTFkYWliUnlOdG5EbFZEcDktU1Q5SkJCU281Zk1oLWNCVldyWmdZNEs5TGQ5WTQ5LUNlMVR0Y3V4cmV0UUZ4NmxvcVpNMDdGSFdxSGlZRExkMlkydkd6N3JhdkpvME9pVy1aaldGTFBPY0FGZlpsWmFHanJRSHBqWE05ZzhGc1R2dENjbXdBdmM4?oc=5",
+      "source": "The Economic Times",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T14:52:38Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
     {
       "id": "ec15c9601c9b",
       "title": "Case study: Talcott retail annuity transformation",
@@ -126,11 +222,11 @@
     },
     {
       "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
+      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
+      "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
-      "date": "2026-12-13T10:10:55Z",
+      "date": "2026-12-12T07:47:28Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1943,30 +2039,6 @@
       "source": "https://www.dars.gov.et/",
       "feed": "Google News: RGA",
       "date": "2026-10-31T07:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "bb3bcb515a9f",
-      "title": "Athene groups AI financing exposures by underlying counterparty credit",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjhyQzhVRGRzMmxUamFFTmh1MXU1YXJFYVdoVE56Nm1PUTRQaUpvLWRtZ2trZHFlY0hOY1dvTGZjNmJOeTZ4b2E0aTRWNWdqX1czd2N0bTV3TEZ6WUxVLWdQeklrODBaYVFlYkpQY21FbmhobXRzQ19fUFpHQkw0Q243R0xKR1N3b2RVLXZWaEh6NHNHVnVV?oc=5",
-      "source": "OpenTools",
-      "feed": "Google News: Athene",
-      "date": "2026-10-30T23:36:42Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "502bb76b019e",
-      "title": "Should Value Investors Buy Reinsurance Group of America (RGA) Stock?",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjdnQUptQ05ORk54cEV2aXNEeEpadEdZaW9yazh4YVdWLXpubUZPMnBiTnpLMkl0VG5XNjBDcTA4V1JfNVZ4VTl6U0tyUlRNWGdXTXppZ3J6UlFHWnZjWHpKWHNKM3FZXzN4LWxzNEFDMXI1MGRZbVhGRjk3QUVFYVY0dHdfcHBEWUZzN1ZyTzhpMjdBeVJfbVpXM1RnMUxVMGdMMg?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-10-30T07:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

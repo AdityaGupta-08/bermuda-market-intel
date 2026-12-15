@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "FRED ICE BofA / TradingEconomics",
   "status": "partial",
   "sovereign": {
@@ -14,61 +14,61 @@
   "corporate": {
     "aaa": {
       "name": "AAA Corp",
-      "spread": 48,
+      "spread": 50,
       "prior": 48,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "aa": {
       "name": "AA Corp",
-      "spread": 69,
-      "prior": 68,
+      "spread": 71,
+      "prior": 69,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "a": {
       "name": "A Corp",
-      "spread": 80,
-      "prior": 79,
+      "spread": 82,
+      "prior": 80,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "bbb": {
       "name": "BBB Corp",
-      "spread": 121,
-      "prior": 120,
+      "spread": 124,
+      "prior": 121,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "bb": {
       "name": "BB Corp",
-      "spread": 227,
-      "prior": 217,
+      "spread": 230,
+      "prior": 227,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "b": {
       "name": "B Corp",
-      "spread": 417,
-      "prior": 404,
+      "spread": 421,
+      "prior": 417,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     },
     "ccc": {
       "name": "CCC Corp",
-      "spread": 1381,
-      "prior": 1369,
+      "spread": 1380,
+      "prior": 1381,
       "series_id": "",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "credit.json"
     }
   },
   "sector": {},
-  "_fetched": "2026-12-14T05:41:49.073370Z"
+  "_fetched": "2026-12-15T01:46:24.798374Z"
 }

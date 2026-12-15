@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:43:00Z",
+  "updated": "2026-12-15T01:47:47Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -8,6 +8,56 @@
   ],
   "items": [
     {
+      "id": "97a7244049ec",
+      "title": "Sunlife looks to GreenOak to spearhead its asset management growth ambitions",
+      "source": "PEI PERE",
+      "date": "2026-12-14T12:41:30Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUG82UkVab1BPR3lUMU1iSDN1bVhDSjhPaUpJUzRsWHJyRmlXdHRLVkdxdzlRb1FTc2lfX21MNzVhTGVORlBKaENUOTRPM0hEZzY2UzZhaTJMTE9nQUdNX1c2OThxdDBLcHdhcnREUHBKLUp3Yjd5cG9BLTlGQ3ZPR1FPbnJzcGM5bHJHMmpGZFNzS2NuYmk4SHMtOWlFQ3VUYV9Ub0tBQnNROE5fWVExUDdPVlpyaDVacmFWV3JnSQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ece3d0d9fd9f",
+      "title": "European AAA CLOs",
+      "source": "UBS",
+      "date": "2026-12-14T12:39:10Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0tLOWV2eUNCcy1PVEw2TDBweVdabHZoM1ZvX2QwZ25xZUJSVWdNOHNzMUlhM0FfMUhRTUo0M2wtN09hNkZhUTllYl84SFl6TDlfbEM2SVRtQ0JudElSV3J0X2J0OW50ZmhNSUtsUE9hSFh0R0hnQm5LNTRtRDJUTlJFTmRDeFBuUVFsLVJiMGNCY0dDeFUzTkFlVm5rLTVReGF2SlY2OW9DVWpxVUEwWlJYNHJOV3RDMmJubnR0NA?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "45b7ac026f77",
+      "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields",
+      "source": "www.stonex.com",
+      "date": "2026-12-14T11:30:31Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0tjZm4tNXFsSWwwSTEzQ3ZfTEZsNXFTdDRmMG9TQ3h4b3VhZnpRRTYyanY?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "4c864b043f66",
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+      "source": "CNBC",
+      "date": "2026-12-14T10:45:51Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "91cc3b966b8c",
+      "title": "Real estate debt gears up for new-style credit cycle",
+      "source": "PEI PERE",
+      "date": "2026-12-11T20:43:04Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
+      "isNew": false
+    },
+    {
       "id": "1f5220348cba",
       "title": "33 Groups Urge Warren And Waters To Probe Private Equity\u2019s Extensive Ties",
       "source": "Forbes",
@@ -15,6 +65,26 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONW5OYi1KdzFHYWR6YThtSEp4MnpJUldOX2hRSTlCaVh4MGVnRFo3UUtOaDFpSXpqb0ludXExZFJweTAyZ2ZFMWZ4MHczZU55RkdtTEthZWNRS2syVWtKTEs4Ul8wbHFXTDkzWmxlUldSbXNfeUpaS0hlSVVmUGR0NW5wY290aVhEaV9fejNUREdQSkhObUJERnRMLUtlc3hVV2tWR0puVVhEbE1SVkVnc3JOR0FQMlluZHFCREM2OVJRbk5ncEZ1TERpM0pydjBzeDJNcQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "486262286119",
+      "title": "The Big Problem with the Next Leg of AI funding",
+      "source": "Bloomberg",
+      "date": "2026-12-11T16:33:07Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmZuY0E4QjE1ZGxrOGg2TTFYdHo5dE5OOF9tTU5tTnFrVWMxYWtiYjhlTUlCSndWRE11bEdLek5yeC1YdWg5eHpyVW8wa1dFZkV5blBtckxaOTVmaUZ6X2xKSE44Y1RDb0xfWUZPT1FBeEV1N3lOYXRWcWt4aWZfR1lhSlA2NDNkUWZaUW1fZ19LSFZrLVl1MTNmWFZfWThlRXo0?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "8d9fa731c2e7",
+      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
+      "source": "WSJ",
+      "date": "2026-12-11T14:34:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHZETTRMOTVRNlVJSEtudVpFaDY2QXVxdjF1cGF3U1dyZEZNR3ZrRVZRVnowZzdRVlp3Q2JsUUYyMnhYTlFxNWxucEZwLWRnMlJvWXBOUHVFTWZmQXdxM3oxTEhFbjA0VzBFa3hCd3hqcy1ERWlYSFRqczFUTTFBZ1JOYVMxLThsQUlTQWx0MER5ZWN6YjhnRTRWMGxDbDhPWWpNc3pn?oc=5",
       "isNew": false
     },
     {
@@ -48,6 +118,16 @@
       "isNew": false
     },
     {
+      "id": "3b1db2a7af03",
+      "title": "Fed Raises Rates Again and Plans for More",
+      "source": "The New York Times",
+      "date": "2026-12-11T04:35:32Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+      "isNew": false
+    },
+    {
       "id": "ea9d6bb153aa",
       "title": "The convergence of insurance and asset management: The role of private credit",
       "source": "PwC",
@@ -55,16 +135,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjFEcmhRQkV1Mi1hUW9tWkduV1hpQ0V6SHFWdmstMVBpeFQ2cElic1pYcmNKc3JNMEdubUxwYkc4b3NVZ05KVklMMmlXdlloQnI0T05GMUZCNzI3S0ZPSnl3VENtOVJoY19LaFRwcUJPX2owZW5XTHZpUTNMLVFBZXZ5VmtfOURxYnJLOFpfOHVGMUV2MGtVYlc0VjRrQQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "91cc3b966b8c",
-      "title": "Real estate debt gears up for new-style credit cycle",
-      "source": "PEI PERE",
-      "date": "2026-12-10T20:38:23Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
       "isNew": false
     },
     {
@@ -125,6 +195,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUm5XMm1VZm1OQkhiS240NnVPVVFXY2ZqTWl3QWVBU1YxX29nTjNTd2pqYmZoaHBMSG5sTDJzVlNEVWgzSzBLTGhWcmstLUJHaFRyZDlQYUppUHFQWG5iZGQzcUYxbXZTZnlHLXZjNGk2RTVhQnRHR2VOYy1nQ2MyYmliOVVaVkVnYnp3cjNudnN3TlFJMWVESXBZYmpLLWFwV3ZEM2dMRW5ESlZBbWJENjRzMC1mNFRkbEo2NUYxM0R4RENHcU5JUC0zVTVmcDY1Q1U5UFhqcThvaUg5WF8wbkhkU1d1N2pCODdKQW9PanI2MWp0?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "7829a334a845",
+      "title": "Brookfield Corporation: Hidden Risks Behind Management's $151 Billion NAV (NYSE:BN)",
+      "source": "Seeking Alpha",
+      "date": "2026-12-10T08:14:44Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUVxNVRSM3lTaEJBWmdac2dxU1FkcDFySTRobFFveHRTUk9qMlRmSHJHRFYtZEd3WGRsSjVHZjVmSkw1Nk9PeTg5cHZOTk44Zmx1b09odFE3aDVMMjZ1VjNzS1ZzSk1pTWZQWS1zMUduLWtVeHloWWJ2QmdXSkMyY1E2TjZjX1FsSGNzY1JLT3NCbDRSMUpXQ2dja0c4c3hM?oc=5",
       "isNew": false
     },
     {
@@ -218,93 +298,13 @@
       "isNew": false
     },
     {
-      "id": "68e2c76afb87",
-      "title": "Securities Suit Against Guggenheim Fund Tied to Mark Walter Investigations",
-      "source": "The D&O Diary",
-      "date": "2026-12-09T15:05:49Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPam4zc05RTVNva1ZtQ0FQWm9hdEx6UjY4ZERUTXBCUkl4ODZFUkhVTzc0aHBMOFB0YzIwemxPbjVPS3Q2aXZKVUQwdm9IQ18xWi1VX2JmQXh0NF8xeUhqblFiRl9SVnFKLTNfak0ta1M4NUVnWUgtYUpHWlVsdWdmRS1PeWxrdDNWclQtaWdVVlBhT1dHeHhocUVnQWV1c2hqQ2V0elU2ZUMtZWx2NEtQN19vZ2oxSlRTbGg5dE1ZZXBJQU8zUXhTQWJodV9xNEk?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "00a953b0be9c",
-      "title": "Stone Point Credit to acquire majority stake in insurance-focused asset manager AAM",
-      "source": "Reinsurance News",
-      "date": "2026-12-09T15:03:30Z",
+      "id": "38474f58e82d",
+      "title": "Allianz gets up to $231m investment from T&D for Sconset Re II life reinsurance sidecar",
+      "source": "Artemis.bm",
+      "date": "2026-12-09T17:04:41Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0ViU3pNcW80VXIyRGlXY0hhcmhwSThmRy1vRzB1WVpPLVlCTzRWWWVsSVBCNTVRbUUwZmZMdmRCNl9JTWhkVUpldzhlY01ONFlXZjNlUHlWQk9KdkFGWVVkNHJzaG8wUG1ES0ZtbHgxNUZYZ2Z4YmgwMGNiMU9LUUJrcnF3NWJEZE9JTGVkY2lWdWptT2ctWVFJdnNDbXVHd1Q5dTVicUNjMlhoc2Jid0Yycw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b84bf2cdf425",
-      "title": "Goldman\u2019s Olson Sees Private Credit Caps as \u2018Education by Fire\u2019",
-      "source": "Bloomberg",
-      "date": "2026-12-09T11:47:48Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGdwMXhPZDIwcVFFNVNlQmpqTTlMeXUyVlpiX04xdWtPN3Z4SkNhb2tjYWVlUnVpa2RxMjdJM0txc2hpdHliclN1Q0ZjaVZtSU9RVDVOeG5HTFgza1dFR3E2RDBqcVdSRGRrVmFaWG80QzNBQm1mNnZ4TXh1S196azNfLVdVa3d1NFNyeUx1NE5xQTF1dzZJeGdZYm9OY0tJNU9kb2tMU2h6c2ppeUlKY2NR?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b6e5cd7df484",
-      "title": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation",
-      "source": "CNBC",
-      "date": "2026-12-09T09:48:57Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbTRwMFNJLS1nTTNFYndmR0h4eF9PVC1hN0ZjUkR4T2FibUVnYWg0TUF2MUgxVFVLSzZDcmJmZnB2emdtTVRKOGZrT00tOTVKYWszMHB6bFpNNTY3RGRxLTAtRnpwSmlxSW5TSG1PQdIBdEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo0?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "3259ce77e4d1",
-      "title": "Fed raises interest rates for second time in 2026, signals two more in 2027",
-      "source": "U.S. Bank",
-      "date": "2026-12-09T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "a9b56bec8054",
-      "title": "Unlocking insurance capital: The next opportunity in asset-backed finance",
-      "source": "McDermott Will & Schulte",
-      "date": "2026-12-08T22:49:51Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlVkWGNaelNVYTRNT3VibzVsOGpfWW93clIwcTJyN3ZjbzRrYWV6bWJ5WUpPdmdzYTlXek9IN2ViTW9QWUk3WnQyOUkxRjM3M2ZzTDlzcGhMcnJGWGJabTQyVmx6VlZTRlc1Y3ZaZ1ptSjVjRlpOOW92ZXRJdF92NGVIQnlrQWdDMDVMd2FBMzZJaHVWV2lmYTd3ekJxRE9fbi1RRC1ESWZrZWx2QmFESA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "6adf31edac24",
-      "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
-      "source": "Reuters",
-      "date": "2026-12-08T21:58:09Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaXlNNjNETjBFOGJvTTUzSTVUaG9jY19hYmpzRnlnUTRaamROVjc0dl92NndnVG03a0tRY3lHeFM1dXVJRUNVYktrTUxRal82UGdjR3kzWnVqQkJuTERGTkc3bWFUUzF0cF9ydll2aDFQeDNjNl80OWhBOXV6OEI5Slk5N1pPVklONTBrSkNaYlVidUZXRnhOQnFrSUJPSEhGcDB0SVdjdVhrTGxaVUllVmlRbHdUYzRXWHhnNWhOcEo4RmhjX0FIWVdNMGVkRG4y?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ad7e92f9ddcc",
-      "title": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
-      "source": "WSJ",
-      "date": "2026-12-08T21:53:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b4ac82544b1d",
-      "title": "Fidelity\u2019s Riddell Turns Bullish on Bonds Amid Risks to Growth",
-      "source": "Bloomberg",
-      "date": "2026-12-08T17:37:56Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUzFkZl9jNV9DbnNNTEtqdUpRYnVRRnlsTDN2TVk5Tm9yX2I4YVAxd1FqVC1VWUlxODRwVHpodVpWSUFfOGJXbldjNV9XQ3pmM3BEOVhVSUN5dUhiVG92LVJSc3Rqc2lOTi1tTFdyRkFiNDk0NjJCLS1rX2FHSXFiSmpOMW0wbFh1c0hOMHUwd0tfbFp1cEtRTFRVdVpKZVlSaUo5M3RTb0FlZlB1OE5oUTI0Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX05BbkpEQVBWcWZwZjU2b05fWGc5VTZzV0ZfWk9zeVkxdEFSVU5aWm15cHhNa040NXlmNGJ3RDFZSXlMWlVIWXVzendJU1dBUHJYUTFXcUYxeFlfUEJ4Tm1DUE5OSEhkVndJN3RNX1VvT0htMVgyeVktOHZNanBvTDdnZkpMRDhReWxIeWN5QWkza0psVlJBcWgwX0pkblkxVndkeHFhZ193d2h3dEoxcFJsUjE?oc=5",
       "isNew": false
     }
   ]

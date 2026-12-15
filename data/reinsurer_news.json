@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:47:49Z",
+  "updated": "2026-12-15T23:09:51Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 9,
+      "count": 20,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -65,19 +65,19 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "error": null
     },
     {
@@ -112,6 +112,90 @@
     }
   ],
   "items": [
+    {
+      "id": "faff07af9878",
+      "title": "Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here\u2019s How to Protect Your Accounts",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5",
+      "source": "All About Cookies",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T20:44:47Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "66aa930b146a",
+      "title": "Apollo Disclosed $1.38 Billion in Equity Awards as Athene Detected Hack",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eGFSempncnRZZFEtMkhacXQ3V2dHT2NXUWhXQ096cWNsM01Jb3V1YVV3VktIcGFwTFMzN1ZYVWtWSC1VRWRLNEdtbTBIWFdVRG1VdWZTbEo?oc=5",
+      "source": "www.tokenpost.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T15:45:20Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "43e558cfeb59",
+      "title": "Insurer Athene Hacked in Another Cyber Hit to Financial Industry",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlN4VzVzcUpyYW1RbDBOZmFpMFNrbEpvYzZhd1NKZ2s1WnU5ZlV6YUxYNG5oaGY5WnFNbmQ4R0RiY1JYWUFBaDFPM3hEUUhkdW1tTWpfOUEwVWdkWkhFbTlQTXc4VzlfcUNubVB3STlOc2FNbHp4emlRZ3kxanJ3UzN1dllsNjFxelhTNklnejRvcm1oeURrN0h3Z1ZDTzJ6UXF5ZmdxeV8zSjZ2dWtfcg?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T12:33:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "e04275fd3a37",
+      "title": "Athene Discloses Unauthorized Access to Personal Information \u00b7 cyber.hendryadrian.com",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5LYlNZZ1JqekRKd3NUSmYwWmV3QzhOdWU0OTJxRXpNYVpnTWR3NTBFN0oxVm9RQXFmM0pv?oc=5",
+      "source": "Howl.Link",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T04:20:28Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "1595f3fa71e6",
+      "title": "Apollo-Owned Athene Suffers Data Breach, Hackers Steal Personal Information",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNdmk4cFVfLWE4ZzdwVEozVl9SMjFZcDE3NHYwN0JaU3lXdDJJQ0FNRUhYWXVyTVY2a2tKNmFVTzY0UEkxYmNxaXp3Wm9HbzJQMS1ad3RNYUJwd3U1MGc?oc=5",
+      "source": "The 420.in",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T04:13:24Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "9fa97eedf9d8",
+      "title": "Athene, Apollo's annuity giant, discloses data breach affecting unspecified number of customers",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xyU1BsN0QzN1dCQmkzcjRVa1VVcXdYcjQxNk5IcE02N1BPUHpWX1g2RzZXajVnSF9oUWljXzVTd2xNMU5aT2dxUFNDSWRVZ0FKbnlBQzNsdkFpV1kwMUo0UG9ZZ3JDNVltLXdLenV1UDFSaEtSZ3F3THpQR1lySVhfVjNfRmplTjRqZ1VZWUtYQWU0bkVmVVpVVVpOVmt6VHdn?oc=5",
+      "source": "CEO Economy",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T01:23:30Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "ca97d7325855",
+      "title": "Athene says cyber incident may have exposed personal information",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZzlHUzk2ZGtJRkwwSWxzV0JqMGFWQ1ZQb2VGaWhNR3dDems1bGJJNjYzTzRzdGpFN0gzcklEd2VBTGgxTEswQjFSQ3VkT0Q5eWFoYWRINWkyTldvODF6LVFwdzVtRm5CRnNPVHl0N3h1TmdJWDVxUXdMZVU?oc=5",
+      "source": "DysruptionHub",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T23:15:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
     {
       "id": "da9c50070c88",
       "title": "BZS reaps $100,000 Fortitude Re donation",
@@ -161,6 +245,18 @@
       ]
     },
     {
+      "id": "f39aea9ea50a",
+      "title": "Athene says cyberattack may involve personal information of \u2018substantial number\u2019 of people",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFp1dVhrc1lYUDVvMlVHQkdlWWRQNjZlRFpDYU40c0trTk5HYW9PX3FrZjB2VWotRXdtN3R1dVlWZlAtcmk5WjJwdTUyV1JWSVk0VndoNkZXTl9hcDg0QXBxZFhuNlRXREpvMTlmbHJnSVdMbVFtaHZvdHlCSFpGbzFPbVA0dEt5WGxabVVLNzRFZm8?oc=5",
+      "source": "Yahoo",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T18:15:54Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "e027bfa3d188",
       "title": "Athene Data Breach: What the Annuity Company Disclosed",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
@@ -176,7 +272,7 @@
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",
@@ -206,18 +302,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-13T14:19:34Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     },
     {
@@ -283,13 +367,25 @@
     {
       "id": "9f5518a1badd",
       "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
-      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYU5SNnVlU3oyMHBMLWl0VzFyamtZaWVXeFdJclZqbUl3RlA0U0J1TF9xRkw3ak4tYnRxenBMMVFZQnd3NXBZMm8xYlJyTjhCbGlnaEVjSERIakx5QXVnXzQyWXUtZkhqblBoT3ZYa1NESC1lNEVhaG5jZmpvbDNuUDJ3QUN3c0U4RHFvTFlsUXd5bWlGb2VPNFR6Y2t0eXhnV1B2elhEdDE?oc=5",
+      "source": "Nasdaq",
       "feed": "Google News: RGA",
-      "date": "2026-12-11T13:35:02Z",
+      "date": "2026-12-11T13:35:00Z",
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVVyekQzNjdoQ3dlbGpfR0tOOE11bkdnOVlRYmRvVk8zdUNWNFJZSGFJWS1YTDk0bV9sSm9sUVZGMjV1WTI3LVFkZEpQLXo4RlBGajVsZmNHel8wYlV3T2lYYTV2NWlneFVlOU9Bb2c4U0pZYU5pcGdvemN4aVhEWmVJNllpQ0llZ29wQU1Va2o1NFN1X2hMeTFKb29kUF9XX2lxRG83NnNwV0JsSWc?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-11T11:32:44Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
       ]
     },
     {
@@ -574,7 +670,7 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2tud3JuTUFITEMzMWdXd19ENEl6V1VBS3NVWFM0SWZ0NV9oSmlIa0dfX1pqQkJpbmFCMmcwazF1OVlIcE4xRWIwZnplSVlfa3RHMV9IRzU3Ti02bld5VVNoZHBUcHhHNjR4aDJ2cmZaRDlVUjBRLUtXTkFzcDRjMnhQX19oalB2TFkwUDdOZw?oc=5",
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
-      "date": "2026-12-02T18:54:47Z",
+      "date": "2026-12-02T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -2027,18 +2123,6 @@
       "source": "Simply Wall St",
       "feed": "Google News: RGA",
       "date": "2026-11-02T02:46:56Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "72c206f43896",
-      "title": "RGA Q2 2026 Earnings: EPS of $8.89 Tops Consensus by 35% on a Modest Stock Reaction - Final Results",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzMwV0tqS1diT2lfN0xQcW41Y2hwaExtQ3hlSnA3RmlIY1pRajl6cEh1QTVYbVM2TTQ3QkFxQlVIOVRqRWJFYWN3emxyNmFKTVQ2Zmp0QWNxeVQzOHl6YXdkNG00aXByeHA4MWNybHQ1d1lkQnBNNXdMOXRoQUNlQW1Geko3a2hfVzJKUjFwMTVlMU1iR25naTFic2V3NG1QeEtZTXR1QmRNZ1FBcjdQZmk4VHFHdU4wWWxaTE9Edw?oc=5",
-      "source": "https://www.dars.gov.et/",
-      "feed": "Google News: RGA",
-      "date": "2026-10-31T07:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

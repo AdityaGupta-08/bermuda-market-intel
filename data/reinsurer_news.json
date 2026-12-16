@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:47:14Z",
+  "updated": "2026-12-16T21:06:36Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 23,
+      "count": 24,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -112,6 +112,30 @@
     }
   ],
   "items": [
+    {
+      "id": "ac9e6040def9",
+      "title": "Demand for annuities tied to income and unforeseen needs booming: Global Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOby1fT1V5S19PTG90Wnk1ZFdqSzlvR1BvYlVuaXNCX3l3NlpIb1NtbmFiZmljenplTHFpM2ZMQ1JwWS1NN2psT0ZqNTcwZXllTWZDcTNqazdRTUlWX0owSlBKQ0FvdUl5SDhoNnM3dnA0S2RpX1RZUU93dG9hcEhQVTZuOG9TVF9Hd25oUnlGRkVWcUF2NW5RQzNCV1E2V2R5SlNWeEVxZUhTczBkN2tMSWR2eE9xRzItbVBacDhMdzdwQy1oaFkwTmZ6WFk2YU41X2QtTg?oc=5",
+      "source": "InvestmentNews",
+      "feed": "Google News: Global Atlantic",
+      "date": "2026-12-16T19:54:10Z",
+      "summary": "",
+      "companies": [
+        "Global Atlantic"
+      ]
+    },
+    {
+      "id": "66acdcd06d89",
+      "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5",
+      "source": "Insurance Business",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T18:46:58Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
     {
       "id": "98dfc3ca1fc2",
       "title": "Reinsurance Group of America (NYSE:RGA) Raised to \"Buy (B+)\" at Weiss Ratings",
@@ -320,7 +344,7 @@
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",

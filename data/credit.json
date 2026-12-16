@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "FRED / ICE BofA Indices",
   "url": "https://fred.stlouisfed.org/release?rid=209",
   "status": "ok",
@@ -10,102 +10,102 @@
   "spreads": {
     "ig": {
       "name": "US IG",
-      "spread": 101,
-      "prior": 99,
+      "spread": 103,
+      "prior": 101,
       "bucket": "IG",
       "source": "fred",
       "series_id": "BAMLC0A0CM",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "aaa": {
       "name": "US AAA",
       "spread": 51,
-      "prior": 50,
+      "prior": 51,
       "bucket": "AAA",
       "source": "fred",
       "series_id": "BAMLC0A1CAAA",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "aa": {
       "name": "US AA",
-      "spread": 72,
-      "prior": 71,
+      "spread": 74,
+      "prior": 72,
       "bucket": "AA",
       "source": "fred",
       "series_id": "BAMLC0A2CAA",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "a": {
       "name": "US A",
-      "spread": 84,
-      "prior": 82,
+      "spread": 85,
+      "prior": 84,
       "bucket": "A",
       "source": "fred",
       "series_id": "BAMLC0A3CA",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "bbb": {
       "name": "US BBB",
-      "spread": 126,
-      "prior": 124,
+      "spread": 128,
+      "prior": 126,
       "bucket": "BBB",
       "source": "fred",
       "series_id": "BAMLC0A4CBBB",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "hy": {
       "name": "US HY",
-      "spread": 385,
-      "prior": 380,
+      "spread": 391,
+      "prior": 385,
       "bucket": "HY",
       "source": "fred",
       "series_id": "BAMLH0A0HYM2",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "bb": {
       "name": "US BB",
-      "spread": 236,
-      "prior": 230,
+      "spread": 241,
+      "prior": 236,
       "bucket": "BB",
       "source": "fred",
       "series_id": "BAMLH0A1HYBB",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "b": {
       "name": "US B",
-      "spread": 428,
-      "prior": 421,
+      "spread": 437,
+      "prior": 428,
       "bucket": "B",
       "source": "fred",
       "series_id": "BAMLH0A2HYB",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     },
     "ccc": {
       "name": "US CCC+",
-      "spread": 1374,
-      "prior": 1380,
+      "spread": 1370,
+      "prior": 1374,
       "bucket": "CCC",
       "source": "fred",
       "series_id": "BAMLH0A3HYC",
-      "date": "2026-12-14",
-      "prior_date": "2026-12-11",
-      "age_days": 2
+      "date": "2026-12-15",
+      "prior_date": "2026-12-14",
+      "age_days": 1
     }
   },
   "quarter_history": [
@@ -175,5 +175,5 @@
     }
   ],
   "note": "ICE BofA option-adjusted spreads from FRED. Uses bounded CSV and graph API fallbacks over a recent window; cache is used only where FRED data is unavailable. Values are basis points.",
-  "_fetched": "2026-12-16T11:47:01.967947Z"
+  "_fetched": "2026-12-16T21:06:23.599818Z"
 }

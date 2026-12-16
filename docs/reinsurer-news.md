@@ -1,16 +1,17 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 32 items
-Generated Wed 16 Dec 2026, 07:47 AST
+Bermuda life & annuity watchlist — last 14 days — 33 items
+Generated Wed 16 Dec 2026, 17:06 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 58 items
+- ✅ **Google News (16 of 16 companies)** — 59 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
 
+- **2026-12-16** — Insurance Business — [Allstate blames AI for its outage as MetLife and Athene report breaches](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5)
 - **2026-12-16** — Security Affairs — [After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnRkUW8yTzZDNXhUdy0yZTlMdThuTWZ3Yjd3YWFBaFhKY285cEJBUl9reDJkcEJMal9wSmZkOF92V2hmQ3lQSnk1dXAxcHlma1pKQ3BqeTdXckU0TC1vM3NDUFpDWFBHYk5rMklLSFp4OC11d0V2Nl9XOTEzeXh2TWg1UElLX083TUZONGx2WjJ4NjJnMWhMRlpwT0JGNTlyTTh0VmF1RHZzRHFfU1pGWVhPd1VVcEEtTGFMTU1vTnEwREZUb3pOQkNwM0JkbGvSAdQBQVVfeXFMT3oyelVNUEpFSXlBbXVPNkd0TGFROC1tVk1FVTZGb2U0cV8tQlo1NHpNSE12b3l3RDJMU0hLbjVmMXVlbDhrVUlmcTAxUFpaMFZRZW1zYjM4R2VjUmN1QnNJNHVUNWtUemloUUNsai0tdjZfb0h5ZnpsQ1Jjd2s2VllEa1JZR3pYZ0F4d0JoQkNCanBHZF9iT3E1ZnFTaU55dTBLZTBSOF9lNVBOd1VHWDlwVlJNYVBPdmZpeV9fNW1ES0h5OU5rUnJNQ25ySXFJemFQYzU?oc=5)
 - **2026-12-15** — Gridinsoft — [Athene Reports Likely Access to Personal Data](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5)
 - **2026-12-15** — All About Cookies — [Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here’s How to Protect Your Accounts](https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5)
@@ -22,7 +23,10 @@ Generated Wed 16 Dec 2026, 07:47 AST
 - **2026-12-14** — DysruptionHub — [Athene says cyber incident may have exposed personal information](https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZzlHUzk2ZGtJRkwwSWxzV0JqMGFWQ1ZQb2VGaWhNR3dDems1bGJJNjYzTzRzdGpFN0gzcklEd2VBTGgxTEswQjFSQ3VkT0Q5eWFoYWRINWkyTldvODF6LVFwdzVtRm5CRnNPVHl0N3h1TmdJWDVxUXdMZVU?oc=5)
 - **2026-12-14** — MLQ.ai — [Apollo-owned Athene discloses cyberattack that exposed personal data](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5)
 - **2026-12-14** — Reuters — [Apollo's Athene reveals data breach as AI-fuelled hacks surge](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5)
-- **2026-12-14** — MarketWatch — [Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2N2TkNuaEJRQWpMR2dGNFk2b1ZxcGFhbE9FNEhCcWgzVHFwRXA4a094SXl1bGVHdFpvd3oxcnNjMTFJNm9TS3FpNE9aQUhWZTlOYlNQQjdzelhaNFJRcnhYWWZxc3Q5bHpfWnNVZDFNbzFVRXBHYWQ4bzI5cldFVGpzUE9sUjVJYUN4LWpvWWZodTBYOVFOaHVRZ195YWxic3BreUZkdWN5TWxiWW9ZZS0yT2ZZZDBaRHYyOVhwMF9zZjFoT2tvaWRuSG01ZGdmQzdHRGRmMnQ1dVJpOUUw?oc=5)
+
+## Global Atlantic
+
+- **2026-12-16** — InvestmentNews — [Demand for annuities tied to income and unforeseen needs booming: Global Atlantic](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOby1fT1V5S19PTG90Wnk1ZFdqSzlvR1BvYlVuaXNCX3l3NlpIb1NtbmFiZmljenplTHFpM2ZMQ1JwWS1NN2psT0ZqNTcwZXllTWZDcTNqazdRTUlWX0owSlBKQ0FvdUl5SDhoNnM3dnA0S2RpX1RZUU93dG9hcEhQVTZuOG9TVF9Hd25oUnlGRkVWcUF2NW5RQzNCV1E2V2R5SlNWeEVxZUhTczBkN2tMSWR2eE9xRzItbVBacDhMdzdwQy1oaFkwTmZ6WFk2YU41X2QtTg?oc=5)
 
 ## Fortitude Re
 
@@ -59,7 +63,7 @@ Generated Wed 16 Dec 2026, 07:47 AST
 - **2026-12-06** — Yahoo Finance Australia — [Reinsurance Group of America, Incorporated (RGA) latest stock news and headlines](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CdHFXVjBaOUtpRG1uM296dngxVElqR0x6cFZ2NjVySDAyaUZSQkpGdmRxWkk2U3VNR3lFQUxxeTdvbmxWQ3lybXM4cmVvN3VIcGJHS3pWNA?oc=5)
 - **2026-12-06** — Yahoo Finance — [Reinsurance Group Of America (RGA) Stock May Still Trade Below Fair Value](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHhYUFV3Y0J1NWJaUy11bm5kTnhaWDJVbU01UEN3SWt6Ny11c3hnTWkyYnl1eTFqcnU4UDJSMGloWVM3M0JaM0xLSm9ycnVLX1RCa1cwbTJDS0FUU0NfQlp5a043XzdabVBmS1kzMlpzbmg1YU1KR0puMWF5cWRwQUYyWE5sczNWYzlBMTBJQnV0OTdiSkQzdnJGWVFYd2xaV3c?oc=5)
 
-_No news in the window: Global Atlantic, Wilton Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Sagicor, Catalina_
+_No news in the window: Wilton Re, Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Sagicor, Catalina_
 
 ---
 

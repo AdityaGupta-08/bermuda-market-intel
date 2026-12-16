@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:09:51Z",
+  "updated": "2026-12-16T11:47:14Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 20,
+      "count": 23,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -65,13 +65,13 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 9,
+      "count": 11,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -113,6 +113,42 @@
   ],
   "items": [
     {
+      "id": "98dfc3ca1fc2",
+      "title": "Reinsurance Group of America (NYSE:RGA) Raised to \"Buy (B+)\" at Weiss Ratings",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5",
+      "source": "MarketBeat",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T11:16:19Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "8dbe2c59158b",
+      "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnRkUW8yTzZDNXhUdy0yZTlMdThuTWZ3Yjd3YWFBaFhKY285cEJBUl9reDJkcEJMal9wSmZkOF92V2hmQ3lQSnk1dXAxcHlma1pKQ3BqeTdXckU0TC1vM3NDUFpDWFBHYk5rMklLSFp4OC11d0V2Nl9XOTEzeXh2TWg1UElLX083TUZONGx2WjJ4NjJnMWhMRlpwT0JGNTlyTTh0VmF1RHZzRHFfU1pGWVhPd1VVcEEtTGFMTU1vTnEwREZUb3pOQkNwM0JkbGvSAdQBQVVfeXFMT3oyelVNUEpFSXlBbXVPNkd0TGFROC1tVk1FVTZGb2U0cV8tQlo1NHpNSE12b3l3RDJMU0hLbjVmMXVlbDhrVUlmcTAxUFpaMFZRZW1zYjM4R2VjUmN1QnNJNHVUNWtUemloUUNsai0tdjZfb0h5ZnpsQ1Jjd2s2VllEa1JZR3pYZ0F4d0JoQkNCanBHZF9iT3E1ZnFTaU55dTBLZTBSOF9lNVBOd1VHWDlwVlJNYVBPdmZpeV9fNW1ES0h5OU5rUnJNQ25ySXFJemFQYzU?oc=5",
+      "source": "Security Affairs",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T09:59:42Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "3f3664dbbba4",
+      "title": "Athene Reports Likely Access to Personal Data",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5",
+      "source": "Gridinsoft",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T00:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "faff07af9878",
       "title": "Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here\u2019s How to Protect Your Accounts",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5",
@@ -134,6 +170,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-15T13:19:28Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
       ]
     },
     {
@@ -272,7 +320,7 @@
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",
@@ -377,18 +425,6 @@
       ]
     },
     {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVVyekQzNjdoQ3dlbGpfR0tOOE11bkdnOVlRYmRvVk8zdUNWNFJZSGFJWS1YTDk0bV9sSm9sUVZGMjV1WTI3LVFkZEpQLXo4RlBGajVsZmNHel8wYlV3T2lYYTV2NWlneFVlOU9Bb2c4U0pZYU5pcGdvemN4aVhEWmVJNllpQ0llZ29wQU1Va2o1NFN1X2hMeTFKb29kUF9XX2lxRG83NnNwV0JsSWc?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-11T11:32:44Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
-      ]
-    },
-    {
       "id": "a9940483fcc2",
       "title": "RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5",
@@ -431,6 +467,18 @@
       "source": "GuruFocus",
       "feed": "Google News: RGA",
       "date": "2026-12-10T16:56:27Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "1afa5ded1043",
+      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-09T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -617,6 +665,18 @@
       ]
     },
     {
+      "id": "3d4030b083db",
+      "title": "Reinsurance Group of America credits Guinn 7 dividend units",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGk3VDA4M0k2S2lZcnV3N0pVaHh4azdoSW5ERW4xQjdrQktGc3lmT2c3YmJQanVUM2R5Q2ZQNEZ3emsxRW1DT0N3YkFvY3NmSVh3b1JUTjJiNzVKQjNBa0xfMzFqNWRvR25iTkF2ZDU3SjJyOWFfWW1RUUloUmx6WkFQSVBEbTl2MzdiWVRVVGJLOW53ZkNzeExlOXhweEFuMmpZTFRHcUMtenVBVHlTa0xhVjNyVnNtTkp2X2RGU0Y2RTg?oc=5",
+      "source": "StockTitan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-03T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "44deb84d4c2a",
       "title": "(RGA) Movement Within Algorithmic Entry Frameworks",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlZma2VSMkhXREJPZHZ3c2xUakV5aHE0U1FoV3NmcjV0YVYwLUc1cTFDeXNPZXpmdnhQQ3J6dG5LcllLZDdNS1NDSnNZQVlXVGZRQXBXeGU2TGJvNmg3bmExN0xTSUhCRXRYZFB0M2taMkdnQ1k1dlZUcFpkcmZuMVA4TkNPa2dMWFkzSWE5V2pBWDZHWmg3SmZkRWhJY0NWQ1gtZlFoa1N2N1dWZ0RFYnYzVWxsQUVIVWYxaDNrVFZTaTJ4MjFV?oc=5",
@@ -665,12 +725,12 @@
       ]
     },
     {
-      "id": "1afa5ded1043",
-      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2tud3JuTUFITEMzMWdXd19ENEl6V1VBS3NVWFM0SWZ0NV9oSmlIa0dfX1pqQkJpbmFCMmcwazF1OVlIcE4xRWIwZnplSVlfa3RHMV9IRzU3Ti02bld5VVNoZHBUcHhHNjR4aDJ2cmZaRDlVUjBRLUtXTkFzcDRjMnhQX19oalB2TFkwUDdOZw?oc=5",
-      "source": "Yahoo Finance",
+      "id": "8314c63ab73c",
+      "title": "Jefferies Maintains Reinsurance Group of America(RGA.US) With Buy Rating, Raises Target Price to $330",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWwzYU9uTnlOS1BMeV9iVXRSaEdwTU91em9ZM1NwZHV1Tklabnpac2xGc3VjZU83bi14ejNxRzVRWGJQMUQtakFYc24wVWlXU0x4ZVFqRnctM05uTWg5alJYWFVHZkVYYUREaDhfcmk3MUpaSlI4elJRcWd2UHlHNXlnWXNPd1JGTzlnQmdIclNFTWFHdzlmdVBGS3VkYlpaVWFobmF5c2t0c1ZUcFlsWUxQM1g?oc=5",
+      "source": "Moomoo",
       "feed": "Google News: RGA",
-      "date": "2026-12-02T08:00:00Z",
+      "date": "2026-12-02T17:18:42Z",
       "summary": "",
       "companies": [
         "RGA"

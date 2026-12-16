@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:09:49Z",
+  "updated": "2026-12-16T11:47:12Z",
   "naic": [
     {
       "id": "c706d080b9a5",
@@ -132,6 +132,16 @@
       "isNew": false
     },
     {
+      "id": "289f6961ad9a",
+      "title": "NAIC Fall Meeting: What CLO, Rated Fund and CFO Market Participants Need to Know",
+      "date": "2026-11-19",
+      "cat": "General",
+      "summary": "",
+      "source": "Dechert",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTgtMHpSa3JoZU1YazhTY3BnM2hzOS1GajBWaVBmY1JCa2tpeDctemJ3U1l5aFNSVEVIbkhxMlFDSmgweDVpRVMyRHBqcjRrQmE3eEZrWlAyQnhIZ3gzVFFxVHR2X1U5MXJPVmlXUjNqQTZ1VEpzdk9zM3FlUktIci11MkFPOUdMUXV6WUJ5bnhzZHR0X2VicGdLYkR2aVBveVdYVUFQRk84MXl4SXg3YWdhc3oyM3ZDTFZr?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f5bb758cf650",
       "title": "Demotech, Inc.\u2019s Recent Recommendation Addresses Climate Risk from the NAIC and UN Perspective",
       "date": "2026-11-19",
@@ -239,16 +249,6 @@
       "summary": "",
       "source": "McDermott Will & Schulte",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2hXV090OGZmOVFzc1N1dkhiX2J3MWlXTk9CSlVZaTU5cUtTaEdxUVJPRlRpbGlMSVBiU3ZRVUpRR2N3dTJNcWdDWlJKUlFJWG1MX3FlTnpJYVpxeklBcjhnbVA3c0pyYVlCLUZWLWdVYnlJYW1xOEZYNTBaaTFpQTFPb2FJQV82cHJqOENiNlhpSUF4Mjl6SUl4Ync5ZUI4VUVwcTFhbTE5bHBFUjVpTVQzaXF6cEFpcWh6TmNjSUIzSlN1Ny1INFFfZjM?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "b09629b6e97c",
-      "title": "NAIC fall meeting to take up private credit as insurer exposure tops $1.2T",
-      "date": "2026-11-13",
-      "cat": "Investment",
-      "summary": "",
-      "source": "InsuranceNewsNet",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSl9GaHB1VW1Ud0VYeHAxRElmTEdjSDk4NFlxREFZZUpiT3dURFI0WkhDSjJpODQ2S3RQWGpVMnNaMHJxVUQyTmRCa0V1OWxKNkFQdlJFbHducnd6MUxHbE9tZmFCMWtTZU14X09iLXZhbmFXQzRIV0tVdWt4STJlMFRMNkpmUEVET0JzMlExM051VWc2OU0wcm5QenpELURmVFo4T29qWWpmU1M1Smo0WUw3Yw?oc=5",
       "isNew": false
     }
   ],

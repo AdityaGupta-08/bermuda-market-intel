@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:09:49Z",
+  "updated": "2026-12-16T11:47:12Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "ba0ba19ef25b",
+      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+      "source": "Reuters",
+      "date": "2026-12-16T09:12:55Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "2feedb114f97",
+      "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+      "source": "WSJ",
+      "date": "2026-12-15T23:46:44Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+      "isNew": false
+    },
     {
       "id": "066d4c365362",
       "title": "Profit-starved CLO managers experiment with new deal structures",
@@ -60,11 +80,11 @@
     {
       "id": "45b7ac026f77",
       "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields",
-      "source": "StoneX",
-      "date": "2026-12-14T11:59:00Z",
+      "source": "www.stonex.com",
+      "date": "2026-12-14T11:30:31Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX09DV3phVkxDaUViSHpaeV94YUdlQjFtV3dMMzhBVTFpcDBzZHZ1X0hpZjZ3d1JMd215R1ZwY21ia3dUM1NVSjJfcy05eXBOWnY4MTBzbFJRa2lfNkVJaVNkV2szM1dUbEQybkRkTXptQ2JBZjdBV0dpX3pxYzdnbFVfa0lzWWY4S015VzJ1cW83ejdheXlndnlrbjdVUzlvcHBKWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0tjZm4tNXFsSWwwSTEzQ3ZfTEZsNXFTdDRmMG9TQ3h4b3VhZnpRRTYyanY?oc=5",
       "isNew": false
     },
     {
@@ -75,6 +95,46 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVdIBiAFBVV95cUxPMlRGc3dQdDAyWGs1ZVBmbTNEOGV6RkxrbEJXbU9SUkJuQ0tBTEhUREVuaUNNdEU2QkRaX1FLckZlQ3RFN3BNcG5TOE1DRVFVYi16RklVV1prNTlEenB3X0tHN2pGNnBJQUxWaGljOXpaSXRWdDktbEw3Y1YybEE3cVhMQnhtbnln?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "e42af90c8f25",
+      "title": "ECB Rate Decision: What to Expect on Dec. 17",
+      "source": "Morningstar",
+      "date": "2026-12-14T06:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "3b1db2a7af03",
+      "title": "Fed Raises Rates Again and Plans for More",
+      "source": "The New York Times",
+      "date": "2026-12-13T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "425400487e50",
+      "title": "Rates Markets Always Provide the Guiding Light: Common Inflation Factor, Distinct Growth News",
+      "source": "The Dark Side Of The Boom",
+      "date": "2026-12-13T02:00:34Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVlRQcXowZC1saVNMZVdvM3Y5bzJNOFd2MjJma2k4bm5xRU1YS0QwLWdBME9tWkJVeERxM1UtUndoUXQ5V3Nyai1SZEc1RVNobmZlUG9VRzNlX2lsbUFKb3lXQTRtTTI4cXRBbWwzbVFlQnpOQXQtSk03bmlJMU1odFB3?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "e3d196bd5b1a",
+      "title": "Blackstone Credit & Insurance Closed-End Funds Declare Monthly Distributions",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T21:15:00Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmVaLUl0bExvSUM0Uk5aSVNNVFRWV1FFTnVVLUpKNTdadzdlOTVHWEROWTJYRkFDcmF3UndxMjJPOUhScUZYdUh5djZwb0lSRW9rd2hVUlM0MnpSY1I1WkdDbmJjbm5xcEJ5RGtvdk5meXczWjhnRnJkUVJtT0x4Sk44NFpMRDYzRk02UEpwc2FhWXJBSTNxWVQ0MlQ5UW9veG5wSm53?oc=5",
       "isNew": false
     },
     {
@@ -148,16 +208,6 @@
       "isNew": false
     },
     {
-      "id": "3b1db2a7af03",
-      "title": "Fed Raises Rates Again and Plans for More",
-      "source": "The New York Times",
-      "date": "2026-12-11T04:35:32Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
-      "isNew": false
-    },
-    {
       "id": "ea9d6bb153aa",
       "title": "The convergence of insurance and asset management: The role of private credit",
       "source": "PwC",
@@ -165,6 +215,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjFEcmhRQkV1Mi1hUW9tWkduV1hpQ0V6SHFWdmstMVBpeFQ2cElic1pYcmNKc3JNMEdubUxwYkc4b3NVZ05KVklMMmlXdlloQnI0T05GMUZCNzI3S0ZPSnl3VENtOVJoY19LaFRwcUJPX2owZW5XTHZpUTNMLVFBZXZ5VmtfOURxYnJLOFpfOHVGMUV2MGtVYlc0VjRrQQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "28233630b8b5",
+      "title": "Highlight Advisors launches investment solutions for captives",
+      "source": "Captive Insurance Times",
+      "date": "2026-12-10T21:04:04Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcnpxS2pjaGc4cHg5SmNUbnlEb3ZCU3RGaUhHY1VvWVg3UjFxMWVCeFdhUEl3R1hTaVFBLVRRLVNlbHpWWEU1UWFOWTRweWtoQTFYTHJaaXUzRVBBb09acFY4eHNBRENpVGFhdDVUN0hXdkt1LXpCM1VTNmJEdnV4TC15NWYwWlEtcjdvbmxpcHp3ZjVNM3BXdWxJQXhqcGM4N1hFaXg5QnBjRDJJU0xZNDd0YXdvcGhnWEhDaWVYOFVRZW1EaFVuVndObjNlRDNNb2xwY3BBRUxmdTBZSDdB?oc=5",
       "isNew": false
     },
     {
@@ -185,16 +245,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "28233630b8b5",
-      "title": "Highlight Advisors launches investment solutions for captives",
-      "source": "Captive Insurance Times",
-      "date": "2026-12-10T15:29:29Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeVhuYTNSZndSdzBQRFJSd1d5Sl8xTWxHVGxJR2dUZmcwZjZhVzU0OTBLWnVxcDFiS01mUmhMTVBGRXRoTG1MYjNyREMyOThJMDlEM1pVREwxRmtYN3BJUkc4d2dGNERJSVItMWt5ZUF4UDR2Tmx4eGxwaVJ0Wll4MHJ0cXZpTkpjUzZLOWxQSzhBT3Y3S0EyMFdoQWdlM3lpWTVubzl4dWZacVZvTHRlNUVtMTBFT3huR2Y1ZTJjVGpGQjZsSmVONXIzTU9oV2dFdEo4Nm82aXowenV0OS1pUQ?oc=5",
       "isNew": false
     },
     {
@@ -255,56 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "329fde8007c4",
-      "title": "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
-      "source": "The New York Times",
-      "date": "2026-12-09T21:33:28Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "4c6c45a5f26b",
-      "title": "Goldman Sachs Executive Calls Private Credit Redemption Caps \u2018Education by Fire\u2019 for Investors",
-      "source": "Yahoo Finance",
-      "date": "2026-12-09T21:21:34Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXJNeTV0M01EMUZsd3JxTGNyQ0pOa21XX1RuX0VZQVNFZWIxbnQ3aURJemlabGdoWUtRRGZxaGgwcnFpU0Q1SFYxVEJCLTFYaFVoRzNwTzl3amM1dU9EbXB3bVFSNHI4UkRCb1h2MlpDU0RBcWJla2lzakpSdmJDQ01MWTZqaUdYc1hjRl91Y2JyQ29SVDhpejF3RkxSaUI4OVFtMg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "83ae4a64d84f",
-      "title": "Fed unanimously raises rates; Treasury yields pull back",
-      "source": "Yahoo Finance",
-      "date": "2026-12-09T21:07:41Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "fda6ded2d3f7",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "source": "BBC",
-      "date": "2026-12-09T21:02:37Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "462c1ef11b34",
-      "title": "After a Second Straight Rate Hike, Will the Bank of Canada Hit Pause?",
-      "source": "Morningstar",
-      "date": "2026-12-09T20:22:02Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHlReFdUOGR0SHRzMGNBbjJuY3lHcms4MVpUd1ZVNlJQSXlUdGdra0YtaFkyUFdfUDY1dmVUSHZIWi1CLW81UmQ0czZGUGxSZHhnY1htVlJkbE1acW5xNWUtRlg0SVBNa2xjcUQ2UnRqdHZuZnNDU041S0JRV0NfV1lSR1doblBVLXFqQXIzdm9mVjI4UWp6Q3NBM2dVZzcwQVpSUVV3?oc=5",
       "isNew": false
     }
   ]

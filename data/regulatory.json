@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:06:34Z",
+  "updated": "2026-12-17T01:49:30Z",
   "naic": [
     {
       "id": "c706d080b9a5",
@@ -29,7 +29,7 @@
       "summary": "",
       "source": "Dentons",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGJmc19zYm5IOFN1RWdMaFF1T3VwTUFwZ2h4c3FnMG5hQmIyNWpPeHg0aEhHWjZWdjEyVlpwcUtic1RseG9QNy0wUVpoNzkwa2Z1dVk1ancxdTJiNVhzU3BNaTRhWG1USGJiY3YzX1U5NjJpd1dQWjY5SmxiMkdUa1YtV3dfc1VRa2s5M2hKTV91N2haekplaEtyS1M5UkFNX2JIdg?oc=5",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ad570521c0e7",
@@ -576,16 +576,6 @@
       "isNew": false
     },
     {
-      "id": "0aa7041fb4b7",
-      "title": "Insurance Prudential Requirements Cayman Islands 2026",
-      "date": "2026-11-22",
-      "cat": "General",
-      "summary": "",
-      "source": "Global Advisory Experts",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVlRZl94VmR2UmFPeE85TFQyQXhPaklEelRwQmRkTnFmMG8wWEk0TVdRREF3TGx1ejZuNnIwdUxVM2pYZm53QmZrTWpTZmRGTGhQc3ptRE8zRE1EVnMwck5abzlRaEtDYW9PMzBvQ0ZyZ0Fxd2x6LThvTUpxSy1yOU16Tl9pd2paTGR1Vm5UWWxMUWZrNlYzdmkwclJLT1E?oc=5",
-      "isNew": false
-    },
-    {
       "id": "15368dcc13e7",
       "title": "New CIMA Rule And Statement Of Guidance On Reinsurance Arrangements",
       "date": "2026-11-17",
@@ -633,6 +623,16 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWE14cXQtaTMwSDZrRTRQZ1BVaGlmMUl6VWUtNklIZkxDd0hSbnBfNEoxTzc0VFl2dnYtakFwek9YcEdmZ0lQUEVCdWdGSjlHWUQ1NHh6OWxUU3NjWXF0SV9NZUljVW1QLW81UmRWeEtrSmJCLW1ISzk1OXZST3ZVOWZEWGZqLXdGUmNLeE9IQkk?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "0aa7041fb4b7",
+      "title": "Insurance Prudential Requirements Cayman Islands 2026",
+      "date": "2026-10-23",
+      "cat": "General",
+      "summary": "",
+      "source": "Global Advisory Experts",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVlRZl94VmR2UmFPeE85TFQyQXhPaklEelRwQmRkTnFmMG8wWEk0TVdRREF3TGx1ejZuNnIwdUxVM2pYZm53QmZrTWpTZmRGTGhQc3ptRE8zRE1EVnMwck5abzlRaEtDYW9PMzBvQ0ZyZ0Fxd2x6LThvTUpxSy1yOU16Tl9pd2paTGR1Vm5UWWxMUWZrNlYzdmkwclJLT1E?oc=5",
       "isNew": false
     },
     {

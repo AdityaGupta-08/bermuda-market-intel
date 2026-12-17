@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:53:31.684085Z",
+  "updated": "2026-12-17T17:57:54.369880Z",
   "countries": {
     "us": {
       "series": "CPIAUCSL",
@@ -30,10 +30,10 @@
     "eur": {
       "series": "CP0000EZ19M086NEST",
       "label": "Euro area HICP all items (ECB/FRED)",
-      "yoy": 4.01,
-      "mom": 0.451,
-      "trend": "up",
-      "date": "2026-10-01"
+      "yoy": 3.63,
+      "mom": -0.649,
+      "trend": "down",
+      "date": "2026-11-01"
     },
     "in": {
       "series": "INDCPIALLMINMEI",
@@ -45,5 +45,5 @@
       "source": "OECD SDMX (FRED series discontinued)"
     }
   },
-  "_fetched": "2026-12-17T09:53:31.684089Z"
+  "_fetched": "2026-12-17T17:57:54.369884Z"
 }

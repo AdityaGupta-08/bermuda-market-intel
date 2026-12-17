@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:53:53Z",
+  "updated": "2026-12-17T17:58:20Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
@@ -113,6 +113,18 @@
   ],
   "items": [
     {
+      "id": "b7be5a0947ad",
+      "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5",
+      "source": "TradingView",
+      "feed": "Google News: RGA",
+      "date": "2026-12-17T14:40:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "4c3cf145b00e",
       "title": "Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUpsUFROSm9TR3lfUTRaVkFGSEg3aEJ6SUFzMXRSa2pnMWplNjkyMFFvSmFEX0dYMkFOM1E1bk1LUVlfWm04RUdRYm1ITHlQeHNZekI5X1FreER0SmNjUnQtMXNvS2pwbFpvRlJkeXQ2UlhiaV91UWpjOTVLSy1nX2hTVkh0c2tMYVp1bzRMcmFKSktWY19aWnNRX3FWejdhU2l2MldSYXM?oc=5",
@@ -139,7 +151,7 @@
     {
       "id": "66acdcd06d89",
       "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2RhVENub3hjcVVRWE4tOFVmdzVCZ3dRRG56Q0N2b1cxSTRHdEtUeUViXzFYRUtyTFZoczFaM1ZadXl6eno1NFBHWGRENHByTUJnOC10ajIxQ3ZwQjBVSWFyeWt4RzlfSllkdkc3M2x2bHk1Q0xjc0NVOV9GekNHN1p0Sm9OSExaMzFtWDFHd204Zkkyc3o1NElEZHpjYm1nODZLeTAxRGx5MnVFTktvSklrYjd6bkNuZnRpTUpmU2NZSEY2RGtKbnlqZ1VBclU?oc=5",
       "source": "Insurance Business",
       "feed": "Google News: Athene",
       "date": "2026-12-16T18:46:58Z",
@@ -158,6 +170,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T15:32:45Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -203,18 +227,6 @@
       "source": "Yahoo Finance UK",
       "feed": "Google News: RGA",
       "date": "2026-12-16T09:43:12Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News: RGA",
-      "date": "2026-12-16T02:23:06Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -389,10 +401,22 @@
       ]
     },
     {
+      "id": "49c3356e148e",
+      "title": "Apollo\u2019s Athene Data Breach Exposes \u201cSubstantial\u201d Number of Individuals as Hackers Hit Another Financial Giant",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXpVbk50VlhfRDBJYV9yQUczeWNXaFEtUzY1Vk91ckplME05ZU03OEVWeXVwSGlQam8wZUFhTE1EbmNGOUVzRC1TbnBTU01lSUtDYWZBVmhrZGdHdXVnc1hjNDhXV2EzS20taTB2U0lQMDkycFZtQTY4RmljcVZBeGg5X1NPNXRqS0ZWT3NMOHNtTGpGeHJNTjFHaFZBd1pqWUJiemMtVkdFYm9MSDI5dmhZaWk1TmdkSjc0Wm1aMkcybmhDUWdLOXFR?oc=5",
+      "source": "USA Herald",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T17:25:03Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",
@@ -569,18 +593,6 @@
       ]
     },
     {
-      "id": "dbd26c9c877d",
-      "title": "Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5",
-      "source": "InsuranceNewsNet",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-07T17:23:57Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
-      ]
-    },
-    {
       "id": "1a4a89a13cd7",
       "title": "Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5",
@@ -602,6 +614,18 @@
       "summary": "",
       "companies": [
         "Venerable"
+      ]
+    },
+    {
+      "id": "dbd26c9c877d",
+      "title": "Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5",
+      "source": "InsuranceNewsNet",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-07T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
       ]
     },
     {

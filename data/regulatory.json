@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:58:18Z",
+  "updated": "2026-12-17T22:07:36Z",
   "naic": [
     {
       "id": "a98e6ec899af",
@@ -586,6 +586,16 @@
       "isNew": false
     },
     {
+      "id": "70d60adfd9ca",
+      "title": "CIMA: Application Article 13 Code CIMA Affirms 'Pas de Prime, Pas de Garantie'",
+      "date": "2026-11-14",
+      "cat": "General",
+      "summary": "",
+      "source": "Wansom AI",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEc2WjFiS0RFYmIyX0FIM094VmU0V1FWNUU2TW1fVTYweGhiUXZDZDRfb2NPYzU5ekp3VlRwN0pQaFZxR3dnbjBnenBKQnh0TnFDbU12RW8yei11b0NBY2NfeFBuTFJsUFBLRkJzYkFlN1JaZ0xiTXpoMHVaaGZWV3lLUFJ0a1RlMm5IUkV2Z1phZUpBSG94Q3RPTUQ2YmZhcFljSzNHM3pudmc3ZTBBTzk2aGZaMVBYand1dXpqMm8?oc=5",
+      "isNew": false
+    },
+    {
       "id": "5fcdea8bb837",
       "title": "CIMA launches CGMA Week 2026",
       "date": "2026-11-03",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEpiSWZxQzlqTjlDX2ZMVUI5d2JudnhxZEc1dkllUW9jLU8yYUEtbnpDSkJzN3h0b3NSZWVqaUhzUHllNHpDdGczTElFSmJOQ0wyeHB0ZUVMdlVVRnJBeFVNd1NoV2ZBTFB3M1lLdUprVVFlWVV1WFBOcGJzbXZ2TF8wRWRBcmlnRXhUT2RaNGZzVmFfeTJKMEFGT0ZUaDh3V0NUNjdNT0ZWa1ppU04w?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "5a0c19623177",
-      "title": "CIMA halts Level 7 apprenticeships over policy shift in UK",
-      "date": "2026-09-30",
-      "cat": "General",
-      "summary": "",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclA3Ui1ZUDNTdFMxT1BKSXVISm9fYUxuRkkxNlkzUk1CN290RWhhU09YeDJaMmJxUVNrdXNRc2g1NlBOaXJJeGRHbldYWXBWRGpRRGRzVmtwREUwbjRDVHp6V0dRb2ZkWUp4R01Mdll0UjJfRWZhZGtEQTRDMkNURHYtQTlUR1BuRlVSdkxEWTdWV051U3YwTnR4U2QwcXJ1?oc=5",
       "isNew": false
     }
   ]

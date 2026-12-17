@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:58:20Z",
+  "updated": "2026-12-17T22:07:38Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 29,
+      "count": 32,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -113,6 +113,18 @@
   ],
   "items": [
     {
+      "id": "8f8d0268eca0",
+      "title": "Athene Holding cyberattack may have exposed personal data of many individuals",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5",
+      "source": "Beinsure",
+      "feed": "Google News: Athene",
+      "date": "2026-12-17T18:28:03Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "b7be5a0947ad",
       "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5",
@@ -134,6 +146,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "1afa5ded1043",
+      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxOSFBPcHhMQ2Y1dFZXZFRZaGRKMEZFdWVfS3d2anVOaTZoWU1rNnJjUjRGN19XU1pkMGloZVQtQXJrcWVlTWx4bzYxVVNoUVdOblRmRGRuU282bjAyTExmX2gzUHIwWHNSc1F3UFZEbnJKakFWOWhMaEY1YTJxTG5oR09CSkdINmN1cURkQTc?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T23:05:23Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -416,7 +440,7 @@
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",
@@ -551,18 +575,6 @@
       "source": "GuruFocus",
       "feed": "Google News: RGA",
       "date": "2026-12-10T16:56:27Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "1afa5ded1043",
-      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-12-09T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:49:32Z",
+  "updated": "2026-12-17T09:53:53Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 4,
+      "count": 6,
       "error": null
     },
     {
@@ -161,6 +161,18 @@
       ]
     },
     {
+      "id": "ad0a38b55719",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5",
+      "source": "SecurityWeek",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T11:31:30Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "98dfc3ca1fc2",
       "title": "Reinsurance Group of America (NYSE:RGA) Raised to \"Buy (B+)\" at Weiss Ratings",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5",
@@ -182,6 +194,30 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "fa4d6891793d",
+      "title": "Reinsurance Group of America, Incorporated (RGA) options chain",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWNSbGlxY2dzYkVTUjQ3aEdHYkVUeDkyZWM4LWZCXzZDMFdMcG1NbTlLckNYZ1I3b0lqbkc0MlNEWVFOZlZnMDVVLTduSXJ2SlItVzJhU29JTGF6U18xUTkxVTZVclpFcWNFalF1M1hpU0ZFaXlVVGN4ZXhuT0cwc0loQkhZSkFyRmE3MkN6amU?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T09:43:12Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T02:23:06Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -367,10 +403,10 @@
     {
       "id": "63d0ebfa67aa",
       "title": "Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ0tQSmlMV2l0b1NXMEd1d24xVGd3Q0dvaXdlVHJVcnFuVzBpM3RwbjZrT1F6MVhIWjJaTG5EbVVtMWVwRkxXU2Rod0VwMk1OaG9MWEZQSkl1SkRrQWE1RzZCZjJZM1BxNWR2NTc4VkNualdTMXM4MDVTLWhZVnhCc0RwYjVNRXprV3FXTnUxdERGX21BR3FuZWxTN2tuRmdlaThQMGNiZDU2YlNSOVVxNWpQYzJjY19wVWJDSkNKek5MQ0IzUS1yZEtzeE1vU083cWJ5RVNxOUFOYVhodmdKYUJSN0dmbURoaU5GM1JpNjBoZE00TWNuU1d6eUFOWk5LZFNuUF8zdF9sM05ZSHdobmZrVEI5b1R0OHc?oc=5",
-      "source": "Rutland Herald",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdy1qVUNCSHR2RE9GY21QbGJtSE1HMlFJV0N5Y2ZYV0E5WWZIdnZrbGlHd2t5T1VMSDdZQkxiSExJaHlERmhZLTNyMUtUeGRsb1FocTZudEMxbGkwNG1WNE1KdmQzNlBvTFhOSklWczE3Q2cyZWszcVo5NWotZHU5VHNGcmRXa2ozLUQ0VWFqX2gxQkR3dGZTTUFGbU5vWkpQaS1FeDdRdVZ0THU2RFcwOXJrcDJSX2JRdkRKYXJTelNtaXc4LVJaVXdIa2dqS2F2d1R6dlloeXJ5V0NrTlpMNWVadm5tQ183OHNj?oc=5",
+      "source": "Business Wire",
       "feed": "Google News: Fortitude Re",
-      "date": "2026-12-14T15:20:51Z",
+      "date": "2026-12-14T15:20:00Z",
       "summary": "",
       "companies": [
         "Fortitude Re"
@@ -386,18 +422,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yXy1Yd0VxYl81bGtMT0p2WXQ5QnVqQlRXSTk4UUROZlVMeXJMbnJ2VXI2dlZQREFtVDZEa25ETVBmMkxOUTdJTTAzR04tT0RY?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed": "Google News: RGA",
-      "date": "2026-12-12T07:47:28Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -451,10 +475,10 @@
     {
       "id": "9f5518a1badd",
       "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
-      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYU5SNnVlU3oyMHBMLWl0VzFyamtZaWVXeFdJclZqbUl3RlA0U0J1TF9xRkw3ak4tYnRxenBMMVFZQnd3NXBZMm8xYlJyTjhCbGlnaEVjSERIakx5QXVnXzQyWXUtZkhqblBoT3ZYa1NESC1lNEVhaG5jZmpvbDNuUDJ3QUN3c0U4RHFvTFlsUXd5bWlGb2VPNFR6Y2t0eXhnV1B2elhEdDE?oc=5",
+      "source": "Nasdaq",
       "feed": "Google News: RGA",
-      "date": "2026-12-11T13:35:02Z",
+      "date": "2026-12-11T13:35:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -779,18 +803,6 @@
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-12-02T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "fa4d6891793d",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Options Chain - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2NIR0s4RDFEVGdUZzBvSm1nOGR6S1FEMVN6V1VFcXhfUXotTTRxRG93R0NnOUFmOEczZ1dFUHBsUnZGUE1sTEtqWnpZZGNtU0t0Rl9ZZWU4RGVOcjZ6Nl9zOENUTTNrVjhYODJMeWN3ck1QeTZ0MURrd01nd0VhWk1tdi1aV2hJUkJ2ajBoVEQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News: RGA",
-      "date": "2026-12-01T14:43:50Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -2159,66 +2171,6 @@
       "source": "Stock Traders Daily",
       "feed": "Google News: RGA",
       "date": "2026-11-03T07:36:01Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "ddfba5477534",
-      "title": "Will Reinsurance Group (RGA) Beat Estimates Again in Its Next Earnings Report?",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUwzbEMydzN4V25aZDN1c0ZPdXRMSmlFaEFKT2R3bExFMzg4ck44b3VNTEoxODVRNG1NUjVwV3R6OWZtMFJ0Wl93NjVqQW45Z05odHZWY3ZhNFNkYl9XWGtzY0Ntcm5qUmtLeDVLc09qSlB2YkFmR1BXcU1JZFlkWW1DeEN4QXc4Qmk3aTM1ODAxbDhKN1otSFR2a3J1MkpaU1VB?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a4ba6991271b",
-      "title": "What Is Drawing Attention To Reinsurance Group of America (RGA)?",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVp5bWlwc0pkXzlLOE5hajdOV3ltQTBrS3g4VmpDNzlKaF8yU0NPMGF1a0RydnotSUlUamxGSHpRWjN4V1VnakgzOFAxLTVMdUY1OUF5dmxDd0JlSklZZ3JPc0xaalVVYVB0aFlDNmxmNjRYT2gyTVpjNnRvOFZ4dnBEY0Q4MWtRRHhnZEVabHpQTE5qMUJPUnlSeUtoSUZSenVQODN2OFhIQXBw?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "b131532c5ec7",
-      "title": "Reinsurance Group of America, Incorporated $RGA Stock Sold by ProShare Advisors LLC",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW1BZTlSTFEyTHZncWQ2OG5zRHBuTmY2U1Iwd3BXX0xGcGRLQTVyVzk1a3FIUXV5MHZiYmJ0bU1PQzJNN21SWnhwTktMQVNBd0c1VWJ6Sy1sdEpGTHNnUjNod0pUM0FBdXFfZmRlcHVvZDJkaUd2ck5aQjIyZzFoaWp3amIyTHVfTk1jc0dYaFhhVDlIZThQR1RBbFF0WmZQRGpSZ2owenRlREx3LTgySDdFMEdqSWhpTEZmT3RMWFdnSTMtLXN5dTFNTVVvT0NDbzRuZDFueTZ0dw?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "0efb4bc64b8e",
-      "title": "Is Reinsurance Group Of America (RGA) Priced Right On Earnings?",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkhBTmY0eXNmQUxOMUx5cllhODJsMGRjRWQtNGRLdm8xYkZ3Z3ZCeS1JajRGekQ5QXJxZjdyTUwyQW9aRW9UdUFsNjNDbzU4djhPLXNYYWp3QTFzUUtPWVk3QzhmUnBaVXViUFZkOUpSUnNEVTFMdG1KWHFpX3o0V184X1VjLUtEc3piUlhtNC1RUXRibzVVNzBqd1B5cHhPcHhj?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-02T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "773497fde28a",
-      "title": "Is Reinsurance Group of America (RGA) A Bargain After Its 30% Year To Date Gain?",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSnRQeVZKY1ZhMU9ZOElISEZMMXpUYUZBel9EcE5DVUEwdWYxckhwTUdvNnNubnJzUVNaa1JVVWMyQUlwOG1FNk01Wl9uTm1JLWpmS0dpYXNvN3lqNmhxbVRXbjJJdEhOWlVHRGhhbnlCeXdKaHI2NE00MW82bGRJVG9RbUtoYWZUdmE4ZXNNOEpZU2F0Q3Z1TXdPbVh0UTI2LW9wWUZpcjVsUHIwbTMtQkJOeWFhcVpFOG05cUFiVUdMZ3VVd1VpVjBpaFhoZWFKOWUyRURZWjFSM2pYRFHSAeMBQVVfeXFMUHRoQndaUTBrX0NvUUQ4cHkxWXo2ZndpUkk1YjExM1F1QXBtc1RUX3UybkxyVlRRU1NIdzhPbDlFZTNibkdwaE0yQjhFNmRNYm1NdmYyeGl2QU1CTWtocEp1cEtJVVJSZFp0SEpwRG9SbDZoWGdFRm5hZmFVMFp5QnktNUxlM2FzNjc0R3ZLZE9rYmJJdnd0c0U2TGlrbHY1d0NIcXVXVjdaZ2JmbDR3cThZc2FHUUdSRFB4cjY3T0otQ0ZkbnJvSVVoUmcwWWR0cmI3R3NoeWk3UGRSWThrNVJZbHc?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-02T02:46:56Z",
       "summary": "",
       "companies": [
         "RGA"

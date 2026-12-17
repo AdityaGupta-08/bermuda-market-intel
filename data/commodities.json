@@ -2,25 +2,25 @@
   "date": "2026-12-17",
   "source": "TradingEconomics / Swissquote (gold spot) / Yahoo Finance (crude spot, futures) / FRED",
   "gold": {
-    "spot": 3672.53,
-    "spot_date": "2026-12-16",
+    "spot": 3682.59,
+    "spot_date": "2026-12-17",
     "spot_source": "TradingEconomics",
     "spot_kind": "spot",
     "unit": "USD/troy oz",
-    "prior_1d": 3704.02,
-    "prior_1d_date": "2026-12-15",
-    "prior_1m": 3865.54,
-    "prior_1m_date": "2026-11-16",
-    "prior_3m": 4264.06,
-    "prior_3m_date": "2026-09-16",
-    "prior_1y": 4332.3,
-    "prior_1y_date": "2025-12-16",
-    "prior_2y": 2670.0,
-    "prior_2y_date": "2024-12-16",
+    "prior_1d": 3672.53,
+    "prior_1d_date": "2026-12-16",
+    "prior_1m": 3876.47,
+    "prior_1m_date": "2026-11-17",
+    "prior_3m": 4341.39,
+    "prior_3m_date": "2026-09-17",
+    "prior_1y": 4373.9,
+    "prior_1y_date": "2025-12-17",
+    "prior_2y": 2662.0,
+    "prior_2y_date": "2024-12-17",
     "futures": {
       "3M": {
-        "price": 3711.4,
-        "price_date": "2026-12-16",
+        "price": 3731.6,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Apr 2027",
         "contract": "GCJ27",
@@ -38,8 +38,8 @@
         "prior_2y_contract": "GCJ25"
       },
       "6M": {
-        "price": 3747.6,
-        "price_date": "2026-12-16",
+        "price": 3765.2,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Jun 2027",
         "contract": "GCM27",
@@ -57,8 +57,8 @@
         "prior_2y_contract": "GCM25"
       },
       "12M": {
-        "price": 3833.8,
-        "price_date": "2026-12-16",
+        "price": 3858.4,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Dec 2027",
         "contract": "GCZ27",
@@ -76,7 +76,7 @@
         "prior_2y_contract": "GCZ25"
       },
       "24M": {
-        "price": 3984.7,
+        "price": 3974.3,
         "price_date": "2026-12-16",
         "price_source": "Yahoo",
         "expiry": "Dec 2028",
@@ -97,25 +97,25 @@
     }
   },
   "wti": {
-    "spot": 79.07,
-    "spot_date": "2026-12-16",
+    "spot": 79.3,
+    "spot_date": "2026-12-17",
     "spot_source": "Yahoo CL=F (front month)",
     "spot_kind": "front",
     "unit": "USD/barrel",
-    "prior_1d": 76.08,
-    "prior_1d_date": "2026-12-15",
-    "prior_1m": 85.72,
-    "prior_1m_date": "2026-11-16",
-    "prior_3m": 101.91,
-    "prior_3m_date": "2026-09-16",
-    "prior_1y": 55.27,
-    "prior_1y_date": "2025-12-16",
-    "prior_2y": 70.71,
-    "prior_2y_date": "2024-12-16",
+    "prior_1d": 77.94,
+    "prior_1d_date": "2026-12-16",
+    "prior_1m": 86.01,
+    "prior_1m_date": "2026-11-17",
+    "prior_3m": 100.3,
+    "prior_3m_date": "2026-09-17",
+    "prior_1y": 55.94,
+    "prior_1y_date": "2025-12-17",
+    "prior_2y": 70.08,
+    "prior_2y_date": "2024-12-17",
     "futures": {
       "3M": {
-        "price": 78.05,
-        "price_date": "2026-12-16",
+        "price": 78.68,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Mar 2027",
         "contract": "CLH27",
@@ -133,8 +133,8 @@
         "prior_2y_contract": "CLH25"
       },
       "6M": {
-        "price": 75.52,
-        "price_date": "2026-12-16",
+        "price": 76.14,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Jun 2027",
         "contract": "CLM27",
@@ -152,8 +152,8 @@
         "prior_2y_contract": "CLM25"
       },
       "12M": {
-        "price": 70.54,
-        "price_date": "2026-12-16",
+        "price": 71.1,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Dec 2027",
         "contract": "CLZ27",
@@ -171,8 +171,8 @@
         "prior_2y_contract": "CLZ25"
       },
       "24M": {
-        "price": 66.82,
-        "price_date": "2026-12-16",
+        "price": 67.25,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Dec 2028",
         "contract": "CLZ28",
@@ -192,25 +192,25 @@
     }
   },
   "brent": {
-    "spot": 85.25,
-    "spot_date": "2026-12-16",
+    "spot": 85.87,
+    "spot_date": "2026-12-17",
     "spot_source": "Yahoo BZ=F (front month)",
     "spot_kind": "front",
     "unit": "USD/barrel",
-    "prior_1d": 81.78,
-    "prior_1d_date": "2026-12-15",
-    "prior_1m": 92.44,
-    "prior_1m_date": "2026-11-16",
-    "prior_3m": 104.82,
-    "prior_3m_date": "2026-09-16",
-    "prior_1y": 58.92,
-    "prior_1y_date": "2025-12-16",
-    "prior_2y": 73.91,
-    "prior_2y_date": "2024-12-16",
+    "prior_1d": 84.6,
+    "prior_1d_date": "2026-12-16",
+    "prior_1m": 93.14,
+    "prior_1m_date": "2026-11-17",
+    "prior_3m": 103.87,
+    "prior_3m_date": "2026-09-17",
+    "prior_1y": 59.68,
+    "prior_1y_date": "2025-12-17",
+    "prior_2y": 73.19,
+    "prior_2y_date": "2024-12-17",
     "futures": {
       "3M": {
-        "price": 85.25,
-        "price_date": "2026-12-16",
+        "price": 85.87,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Mar 2027",
         "contract": "BZH27",
@@ -228,8 +228,8 @@
         "prior_2y_contract": "BZH25"
       },
       "6M": {
-        "price": 81.04,
-        "price_date": "2026-12-16",
+        "price": 82.11,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Jun 2027",
         "contract": "BZM27",
@@ -247,8 +247,8 @@
         "prior_2y_contract": "BZM25"
       },
       "12M": {
-        "price": 75.28,
-        "price_date": "2026-12-16",
+        "price": 76.36,
+        "price_date": "2026-12-17",
         "price_source": "Yahoo",
         "expiry": "Dec 2027",
         "contract": "BZZ27",
@@ -266,7 +266,7 @@
         "prior_2y_contract": "BZZ25"
       },
       "24M": {
-        "price": 70.89,
+        "price": 70.98,
         "price_date": "2026-12-16",
         "price_source": "Yahoo",
         "expiry": "Dec 2028",
@@ -287,12 +287,12 @@
     }
   },
   "usdinr": {
-    "spot": 92.01,
-    "spot_date": "2026-12-16",
+    "spot": 92.315,
+    "spot_date": "2026-12-17",
     "spot_source": "Yahoo INR=X",
     "unit": "INR per USD",
-    "prior_1d": 92.1829,
-    "prior_1d_date": "2026-12-15",
+    "prior_1d": 92.01,
+    "prior_1d_date": "2026-12-16",
     "prior_1m": 93.47,
     "prior_1m_date": "2026-11-18",
     "prior_3m": 95.87,
@@ -303,7 +303,7 @@
     "prior_2y_date": "2024-12-18",
     "futures": {
       "3M": {
-        "price": 92.57,
+        "price": 92.87,
         "price_date": "",
         "price_source": null,
         "expiry": "3M",
@@ -322,7 +322,7 @@
         "prior_2y_contract": "INRH25"
       },
       "6M": {
-        "price": 93.03,
+        "price": 93.32,
         "price_date": "",
         "price_source": null,
         "expiry": "6M",
@@ -341,7 +341,7 @@
         "prior_2y_contract": "INRM25"
       },
       "12M": {
-        "price": 93.9,
+        "price": 94.18,
         "price_date": "",
         "price_source": null,
         "expiry": "12M",
@@ -360,7 +360,7 @@
         "prior_2y_contract": "INRZ25"
       },
       "24M": {
-        "price": 95.54,
+        "price": 95.89,
         "price_date": "",
         "price_source": null,
         "expiry": "24M",
@@ -381,5 +381,5 @@
     }
   },
   "note": "Gold spot is physical XAU/USD (TradingEconomics, then Swissquote / gold-api.com), sanity-checked against the front-month future. WTI/Brent spot is the front-month future (Yahoo), with FRED's weekly EIA series as fallback. Spot priors come from the same series as spot (1d = previous session). Futures history is roll-aware by target date, backed by data/commodities_history.jsonl where Yahoo no longer lists expired contracts. USD/INR latest spot: FRED DEXINUS, then Yahoo INR=X / keyless FX APIs when FRED lags; forwards fall back to CIP derivation from India/UST curves when market quotes are unavailable.",
-  "_fetched": "2026-12-17T01:49:07.289463Z"
+  "_fetched": "2026-12-17T09:53:25.577256Z"
 }

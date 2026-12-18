@@ -1,16 +1,17 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 34 items
-Generated Fri 18 Dec 2026, 08:49 AST
+Generated Fri 18 Dec 2026, 15:50 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 79 items
+- ✅ **Google News (16 of 16 companies)** — 82 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
 
+- **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
 - **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
 - **2026-12-16** — plansponsor — [Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUpsUFROSm9TR3lfUTRaVkFGSEg3aEJ6SUFzMXRSa2pnMWplNjkyMFFvSmFEX0dYMkFOM1E1bk1LUVlfWm04RUdRYm1ITHlQeHNZekI5X1FreER0SmNjUnQtMXNvS2pwbFpvRlJkeXQ2UlhiaV91UWpjOTVLSy1nX2hTVkh0c2tMYVp1bzRMcmFKSktWY19aWnNRX3FWejdhU2l2MldSYXM?oc=5)
 - **2026-12-16** — Insurance Business — [Allstate blames AI for its outage as MetLife and Athene report breaches](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5)
@@ -22,7 +23,6 @@ Generated Fri 18 Dec 2026, 08:49 AST
 - **2026-12-15** — www.tokenpost.com — [Apollo Disclosed $1.38 Billion in Equity Awards as Athene Detected Hack](https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eGFSempncnRZZFEtMkhacXQ3V2dHT2NXUWhXQ096cWNsM01Jb3V1YVV3VktIcGFwTFMzN1ZYVWtWSC1VRWRLNEdtbTBIWFdVRG1VdWZTbEo?oc=5)
 - **2026-12-15** — WSJ — [Insurer Athene Hacked in Another Cyber Hit to Financial Industry](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlN4VzVzcUpyYW1RbDBOZmFpMFNrbEpvYzZhd1NKZ2s1WnU5ZlV6YUxYNG5oaGY5WnFNbmQ4R0RiY1JYWUFBaDFPM3hEUUhkdW1tTWpfOUEwVWdkWkhFbTlQTXc4VzlfcUNubVB3STlOc2FNbHp4emlRZ3kxanJ3UzN1dllsNjFxelhTNklnejRvcm1oeURrN0h3Z1ZDTzJ6UXF5ZmdxeV8zSjZ2dWtfcg?oc=5)
 - **2026-12-15** — Howl.Link — [Athene Discloses Unauthorized Access to Personal Information · cyber.hendryadrian.com](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5LYlNZZ1JqekRKd3NUSmYwWmV3QzhOdWU0OTJxRXpNYVpnTWR3NTBFN0oxVm9RQXFmM0pv?oc=5)
-- **2026-12-15** — The 420.in — [Apollo-Owned Athene Suffers Data Breach, Hackers Steal Personal Information](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNdmk4cFVfLWE4ZzdwVEozVl9SMjFZcDE3NHYwN0JaU3lXdDJJQ0FNRUhYWXVyTVY2a2tKNmFVTzY0UEkxYmNxaXp3Wm9HbzJQMS1ad3RNYUJwd3U1MGc?oc=5)
 
 ## Global Atlantic
 
@@ -49,11 +49,12 @@ Generated Fri 18 Dec 2026, 08:49 AST
 
 ## Venerable
 
-- **2026-12-07** — citybiz — [Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5)
 - **2026-12-07** — Yahoo Finance — [Venerable and Guardian Complete Transition of Assets to Venerable’s Investment Advisory Platform](https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFNcktCd3ZzNW5DNzh1b3g0Q1lTOTBaVjAtZ1h5NDVWQnBGOVJJYXVTNENna1lDSFVMdVlaSkE3M1E3eUowU1dicVZURVp4WXo2OUU5RlhrWVItekVreldlQ1BzQ1c2T09OOFVoelQzMmdkZ1p2Rm1Zdm5wcVhfM3pmdGx5WmhpR2pPbGlRZEtEVUIydEtlUzA5Mm1VZklFcmlPazRMeXluTVJXVkVv?oc=5)
+- **2026-12-07** — citybiz — [Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5)
 
 ## RGA
 
+- **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
 - **2026-12-17** — TradingView — [Can RGA's Investment Portfolio Sustain Earnings Momentum?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5)
 - **2026-12-16** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-16** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Raised to "Buy (B+)" at Weiss Ratings](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5)
@@ -62,10 +63,9 @@ Generated Fri 18 Dec 2026, 08:49 AST
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
 - **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
-- **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
+- **2026-12-11** — Nasdaq — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYU5SNnVlU3oyMHBMLWl0VzFyamtZaWVXeFdJclZqbUl3RlA0U0J1TF9xRkw3ak4tYnRxenBMMVFZQnd3NXBZMm8xYlJyTjhCbGlnaEVjSERIakx5QXVnXzQyWXUtZkhqblBoT3ZYa1NESC1lNEVhaG5jZmpvbDNuUDJ3QUN3c0U4RHFvTFlsUXd5bWlGb2VPNFR6Y2t0eXhnV1B2elhEdDE?oc=5)
 - **2026-12-11** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 - **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
-- **2026-12-07** — kalkine.ca — [What Explains Reinsurance Group of America (NYSE:RGA) Trading at 10.45 Times Earnings as EPS Climbs 99.98%?](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEdPbHl3Q0dSdDRnZ1hIN2JWZ002V1hzcFMtcngzclNJVDM4WjhaZWJ0UHFYZ284X0RKWVZxYkJ4OUJRcEZlTkdXcEppV0puZkdXaHNLSDVCeWRBSFM1aHdRVERYaThGZVAzR1RpalRnbk5TcHVGel9kM2pHdWJ5a2JkMF81d0lLcUZGQVVJYWZhSWx1UHlzZ3otRkxjVlV3RU1JaVJIamVVdzVITlA1RW5aNHVobGZvN2w2d3p5ZEdXMmU1aV9yTlZtMjd1R2c?oc=5)
 
 _No news in the window: Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Sagicor, Catalina_
 

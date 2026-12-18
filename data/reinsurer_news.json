@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:26:28Z",
+  "updated": "2026-12-18T12:49:35Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 35,
+      "count": 36,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -206,6 +206,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "268c18d7c74f",
+      "title": "MetLife, Athene and Allstate disclose cyber incidents",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2FtY1JjUW9COHZ5b0JIZXFWZXVmOEpxUjJBZ2x1OWtVZDVhbFRLMGJsUVBhaGtGQjlEUzBDVnkzVWs1TnNnSFR5R2ZZeWZaQXZGZGdReWpQY0VqMVVfdXp6c3hNN2Q0Z2JlbWVNdUl2cG85cXl3Qm9Yc3VUZFlocmhISkplTmZtZ00wTGxkS1VOdw?oc=5",
+      "source": "2-Spyware",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T14:23:02Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -535,10 +547,10 @@
     {
       "id": "9f5518a1badd",
       "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYU5SNnVlU3oyMHBMLWl0VzFyamtZaWVXeFdJclZqbUl3RlA0U0J1TF9xRkw3ak4tYnRxenBMMVFZQnd3NXBZMm8xYlJyTjhCbGlnaEVjSERIakx5QXVnXzQyWXUtZkhqblBoT3ZYa1NESC1lNEVhaG5jZmpvbDNuUDJ3QUN3c0U4RHFvTFlsUXd5bWlGb2VPNFR6Y2t0eXhnV1B2elhEdDE?oc=5",
-      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
+      "source": "Yahoo Finance",
       "feed": "Google News: RGA",
-      "date": "2026-12-11T13:35:00Z",
+      "date": "2026-12-11T13:35:02Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -2162,66 +2174,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "12043cd2ba41",
-      "title": "Is Reinsurance Group Of America (RGA) Stock Near Fair Value?",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTN2OXlFejJxWkx2d0tIZzRyc2NPU243QXZQZ3FEazBQYmtoRmN0dF95TGY1SFZvU096ZFhFWmhWSFZzQkt3MklJdWpOd0k4OTZKTG1JaS14OWdfQ3JCaGg5WHZPM0Vua1BVS3lkSGdpRGcyZzNGOHpwWjUtNElxNm44bG50QjNoS2gtenJkMDR4allGYUlGRTNwOEhpbUhDNk5rRDJ2MEIya1loRjFudUt0RC1PNVRwSF91UlRjRkdhSDFveW95dmR6dXluTV91S05xV1ZiSThYZ9IB3wFBVV95cUxQZVZNMFZ5TU9NN2x1UEpiSGJGbnlqY1V4VzBRWnVQOTFXMlR3R2U2SkhROGRfYWpjQzZyazRWMEM1dTJPOVh3Mmh2WUFpTzNjbHlDdHRoclFVTjdBX3VNRmpjRUpraGEzRmpsaG03YlNvRVdrZ1JMeEhXSm1qaVJSbnpEOTlHZzJpWUJma2MyOUZ1V1k5NE4xMkgxMlMxelltdE8zLVdybElNZjRRR1F3N19Yb2ZyVFZWanh2X0hzZ0QzMHpwNDltVlFydHh2NXJ6ejlHOVA2Qm80Y29tTi0w?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-03T09:44:52Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a87a63c0a38b",
-      "title": "Unum Group Closes $3.8 Billion Long-Term Care Reinsurance Transaction with Fortitude Re",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSl9SUDBUZkpXZTFJY1oxT0VCc3B5Ymt1ZXpHaS1FR2tRNXNBMjdaYnpfbDJidENLUGJqdXJQVk5KalNfZk45TTBzSFp2UUdjY0k2aHZDcDFGbmNuNVlrWG43VklEOS1Ca1lydTQwNDN4M3ZtV05MNUFCSTdQRFhaWlFQa3k0TGNwbG1Lc2JnZEFQUVRYTjZScHVYRHpaWFJERDltOGd6N2FDUHc3Mk9Eck9KTkhTZw?oc=5",
-      "source": "Quantisnow",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "ae911c65adbb",
-      "title": "Reinsurance Group of America, Incorporated $RGA Shares Bought by VIRGINIA RETIREMENT SYSTEMS ET Al",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM2Ntak9NOE9vek9Pclp4cVViQlh4LUNCZXRrS3pxaGNSbEpkN01aZXZSSFpiZ2ZIbVh6cXF0UUp4bmpfV3hpSXNCSnZ0NW5SdXRxTGtpYzlvbWJZMllxRmNkMEQ2TG1NRmVKV2h3cjM3WGtVM3Q1clY5TERVOUxhbjU1ZUpSVmdhamo0cU94NkRDMnBycDBvZlBxakxta1ExX1pvbEloQVVKRnZsdXY0ajFUX040M2hEbWthV1lUSzFSNUFpX1ZOcXNOWVV1aElXTktieW1hMFFHOG5ZVi1vdVU2TkwyWGZBY1plWlhR?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "d614fe9440f4",
-      "title": "Fortitude Re Announces Closing of $3.8 Billion Long-Term Care Reinsurance Agreement with Unum Group",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbkJlekg5ckk5RmNFWGJ2MlJ5Vld5M0NaLVhXb0xCWnIyUFhidFFxemlCZlY5elNuZ0NMMmk0QldZVmM3RG1ON3ItLXVhX29EWDdHRzhuWTZqZnRpMkNvU19rZUZHbThtUVdidkl6em9RT25NcXVWd1B0MEZlY3lVUjhrZFFZd2NyNFMtaTlCNEdwRU9MeHk1SlRPYVlWU3BLVFd5NmFTcDFFaDl2ZHRicDRHdW9pcWJjdXdHZFdmRllQOUhyZDMzYjd0eTFwQzV0ZnpXSjVSOGNlbnJDVEhwSVhCeWFQOTl0SkcxSjVoUQ?oc=5",
-      "source": "Business Wire",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-03T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "300fb201465f",
-      "title": "How Reinsurance Group Of America Incorporated (RGA) Affects Rotational Strategy Timing",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSVNDTXczcXp4d2R4N0syNGdfSXR2cmJkcXVtZmdWZ19NRUNId0JrdXdGa25GS0pKQVIzZ1Vhdmt3TGRXeHRIcjRmV09udWRaTldTX2ljU0xuQjRPR0dNaDJUU0pmcUdyWHZqc2x1anp3Q3Z3cjNLU3V6ZEQtNjVIWW94T1hPTkRFdWVlZm1nelJPd2hacWx0YUYwQVBtSFU2UDJUUDZvR0JUOENnYkQ0SFRtR051VUUyMEVKcXZQVVNZMnV1UVhMdWdTMS1GS3M5d1BxSHZoZ2tEdE80VUduVUxKMnFIQVoxR1ZBM3RLcDRiVlF2RnBv?oc=5",
-      "source": "Stock Traders Daily",
-      "feed": "Google News: RGA",
-      "date": "2026-11-03T07:36:01Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

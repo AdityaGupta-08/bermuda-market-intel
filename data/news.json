@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:26:26Z",
+  "updated": "2026-12-18T12:49:32Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "78146dc26752",
+      "title": "The \"Mole Tunnel\" Problem in U.S. Private Credit... PE Firms Buy Life Insurers to Fund Loans",
+      "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
+      "date": "2026-12-18T09:58:00Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EakFHemZWelM5NlZiTElYUGFTWUFuYkFTcmRmcDdCd3JJTmpOT0ZoMDNjY2VQYl92MjVXR25rOFZGd2ZZcXJaUkpMWmNyMDRQNURvMnVpYV9XamdpcUgzTnRpVUE?oc=5",
+      "isNew": false
+    },
     {
       "id": "246c30afa3ab",
       "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
@@ -58,6 +68,16 @@
       "isNew": false
     },
     {
+      "id": "5c1be1a903d8",
+      "title": "VIEW ECB raises rates for third time this year",
+      "source": "Reuters",
+      "date": "2026-12-17T13:42:03Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
+      "isNew": false
+    },
+    {
       "id": "cc2b4ce87d4a",
       "title": "Washington Supreme Court Allows Insured To Maintain Procedural Bad Faith Action Against Insurer That Has No Duty To Defend, Settle, Or Indemnify",
       "source": "Legal 500",
@@ -78,9 +98,19 @@
       "isNew": false
     },
     {
+      "id": "ce6a77e553bd",
+      "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
+      "source": "WSJ",
+      "date": "2026-12-16T21:26:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f8bd140e4a8f",
       "title": "Japan\u2019s Private Credit Sector on Cusp of \u2018Tectonic\u2019 Shift",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-16T12:20:40Z",
       "topic": "Private Credit",
       "summary": "",
@@ -105,6 +135,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT20tSmx3MUEzOEZPd0JaYnlDcEZjZ2xzeFRYQUxDZDZka3FsQkR5UGJiak5GWWVlY2hxcmcxbXAwenZuWGNyWGJQRW5sNVEtZHBuNnEtVUo0bU9XX0dGckZuN1RSNlpQME5TRzNQdk1HY2xvU1lyWnlnY1p0RDdreExKdjR0bWNuN1BOYnpaVGtKS0w3WGRjcE5fYzFJVm13ZFUwTFVzLWN2TnNKSmxjcms2eGFoOG9ieGVta21tYw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c07c07137665",
+      "title": "Zurich Insurance Group hires global head of real estate",
+      "source": "PEI PERE",
+      "date": "2026-12-16T08:08:38Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakU1TURvRUVkemJWSDR4Nzd6Q2w0ejVxTnRVT0VnRUhMc2J5VTBnX2NkYjEwcGNzZGpDTUhibG5pbG5oTTlvYkFOWGNWZ1pod0VsZm02WlRrRGZJWHk2RUdmYktDZ2FUaFAwcF9mUTYtUXRNaFNicnhMaVZYS0VlTzlBaFZYa2VTM3ByVndKS0tCeWx3X3huaDBQaTBxTjNmelgw?oc=5",
       "isNew": false
     },
     {
@@ -201,7 +241,7 @@
       "id": "45b7ac026f77",
       "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields",
       "source": "www.stonex.com",
-      "date": "2026-12-14T10:46:00Z",
+      "date": "2026-12-14T11:30:31Z",
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0tjZm4tNXFsSWwwSTEzQ3ZfTEZsNXFTdDRmMG9TQ3h4b3VhZnpRRTYyanY?oc=5",
@@ -265,46 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVlRQcXowZC1saVNMZVdvM3Y5bzJNOFd2MjJma2k4bm5xRU1YS0QwLWdBME9tWkJVeERxM1UtUndoUXQ5V3Nyai1SZEc1RVNobmZlUG9VRzNlX2lsbUFKb3lXQTRtTTI4cXRBbWwzbVFlQnpOQXQtSk03bmlJMU1odFB3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e3d196bd5b1a",
-      "title": "Blackstone Credit & Insurance Closed-End Funds Declare Monthly Distributions",
-      "source": "Yahoo Finance",
-      "date": "2026-12-11T21:15:00Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmVaLUl0bExvSUM0Uk5aSVNNVFRWV1FFTnVVLUpKNTdadzdlOTVHWEROWTJYRkFDcmF3UndxMjJPOUhScUZYdUh5djZwb0lSRW9rd2hVUlM0MnpSY1I1WkdDbmJjbm5xcEJ5RGtvdk5meXczWjhnRnJkUVJtT0x4Sk44NFpMRDYzRk02UEpwc2FhWXJBSTNxWVQ0MlQ5UW9veG5wSm53?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "91cc3b966b8c",
-      "title": "Real estate debt gears up for new-style credit cycle",
-      "source": "PEI PERE",
-      "date": "2026-12-11T20:43:04Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3FRdnpCMnI5WmdEaXhNSXBENUkxcGhsWTNUUllIbFhvNG81cFZ0RFdOeVcyd3ZPcVBQYnJhbUVpS0Z3TmdJQnJIbGdtOWNkVzI4dzlTaEFueE04UE5RTEM2WFVwM1dMMi12anI3TzJyMU55dTBSc1EzbEFyMHhHZFlhUFNFVlU1S1dqb3N0VjV2UGpuMHZYRGtwMWdzeEk?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "1f5220348cba",
-      "title": "33 Groups Urge Warren And Waters To Probe Private Equity\u2019s Extensive Ties",
-      "source": "Forbes",
-      "date": "2026-12-11T20:14:27Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONW5OYi1KdzFHYWR6YThtSEp4MnpJUldOX2hRSTlCaVh4MGVnRFo3UUtOaDFpSXpqb0ludXExZFJweTAyZ2ZFMWZ4MHczZU55RkdtTEthZWNRS2syVWtKTEs4Ul8wbHFXTDkzWmxlUldSbXNfeUpaS0hlSVVmUGR0NW5wY290aVhEaV9fejNUREdQSkhObUJERnRMLUtlc3hVV2tWR0puVVhEbE1SVkVnc3JOR0FQMlluZHFCREM2OVJRbk5ncEZ1TERpM0pydjBzeDJNcQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "486262286119",
-      "title": "The Big Problem with the Next Leg of AI funding",
-      "source": "Bloomberg",
-      "date": "2026-12-11T16:33:07Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmZuY0E4QjE1ZGxrOGg2TTFYdHo5dE5OOF9tTU5tTnFrVWMxYWtiYjhlTUlCSndWRE11bEdLek5yeC1YdWg5eHpyVW8wa1dFZkV5blBtckxaOTVmaUZ6X2xKSE44Y1RDb0xfWUZPT1FBeEV1N3lOYXRWcWt4aWZfR1lhSlA2NDNkUWZaUW1fZ19LSFZrLVl1MTNmWFZfWThlRXo0?oc=5",
       "isNew": false
     }
   ]

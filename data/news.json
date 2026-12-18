@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:07:36Z",
+  "updated": "2026-12-18T05:26:26Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "246c30afa3ab",
+      "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+      "source": "Reuters",
+      "date": "2026-12-17T17:12:52Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "cf96aa66d919",
+      "title": "The stories that shaped real estate credit in 2026",
+      "source": "PEI PERE",
+      "date": "2026-12-17T17:00:46Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHJlUWtLYnFiUUFWcmJfTEluNDRJWVNfMTI5dlh0a2hOd0UwTjRjMmlsVWxQa3NTbmJfSFpHS1JhZXhQYXBXQm11QVFDdVlXRW9zeUpMdUZSaUk2SXVGc3JWdnZQRHRoTUJRZENIRE9Sank1RWR6VzJmSW5SQy01emxqX0gwY2tFeFpiNUVvSEJCSlNCb2dLRjVjWjQ?oc=5",
+      "isNew": false
+    },
     {
       "id": "678b274ed255",
       "title": "Tech rally lifts shares as Europe's central banks diverge",
@@ -35,6 +55,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVVl6OGZwd3plMzc5cEFEaVBpSUJ1ZHpIcWplUndxclN4V21VSnNJTXItbkZhUTdNX1ctVm1FQnZlRTJtd21tSEhHRVk0UGlCSmVUdk1iZVhsN2RDTWVIVTR3TTFiYnlRZTRnaTJTQ09BQ0FCdkNiN0lablcxZkZidHpzLWxMUndwQ2lVejk4QmxKMVZnbU5DS3dSNmNvM2pGc2RJS1Jyc0pPZkRiMDEwQUlLRG1Ga1FzQWhLR2NLYURvSW1nWjlhOUFRUnZfZGZpRmRwX2tuWmJhTlJEUVpPU0dyQ3RRWlJ1b3VGQ1dqV3Z0ZE4ycUdLTzBTQzAwbVRjZy1nNVdFX2NWSUlUeVN3Um5DNGpUMDJSdHhveVR3?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "cc2b4ce87d4a",
+      "title": "Washington Supreme Court Allows Insured To Maintain Procedural Bad Faith Action Against Insurer That Has No Duty To Defend, Settle, Or Indemnify",
+      "source": "Legal 500",
+      "date": "2026-12-17T12:05:07Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNazNndVZmU0s0VnVnQlpTSXR1clFXeXkyWllEbkZyNlIxY0ZmRnp0YTA4d1ROXzU0ZEhKLWJjT0VlZ0RMT0FnMS1oVWE0VjlvUHhfYWtNY29XbjFvTGdBeHg4SzBiWHpKcTRLTU1SWHJ3TGJHNC04SmFpaVdYWnI1UTB3Ni1DM0p2V2dqazVQakhCNWp2QWhFVFBrc1Q1MUZUN29UaktiTVFsaUJ6Um5TWU01NzE4SC02a0tZMmN5dzdNX2N2Wm9WOFlWTU43N3VyS095emRXZldoY0lfZUtZaWRUYzgzbDAweVVZQkVmcGFPcVUwNHBRejJkZGNrTGFHNTFKSktrLU1RUlB0YkI2U0E1SWRtbGVLY2p6bFRCT1dtbnpvT3F4X0NDenM?oc=5",
       "isNew": false
     },
     {
@@ -98,16 +128,6 @@
       "isNew": false
     },
     {
-      "id": "f42f846d52fd",
-      "title": "GreenOak survey: Insurers turn to private markets in search of income",
-      "source": "Yahoo! Finance Canada",
-      "date": "2026-12-15T19:44:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVBLNW5mU04tU0dWN2VITUFJRHZJXzBUd1RSNW83aGxoWWU1amN1SFFzYkhYQXJsOHA1TF85ZUw2WDQ4SVpoNEhMTnp3Z2dyYzZtUEdSZE1wY3hnSnNEYjk1UXhRczRFR1FsOWw5Y2hhREdoS1BsVXg3RjFrM2NUVDJSdTNlc1VXV0E5SnhqRQ?oc=5",
-      "isNew": false
-    },
-    {
       "id": "066d4c365362",
       "title": "Profit-starved CLO managers experiment with new deal structures",
       "source": "Asset Securitization Report",
@@ -125,6 +145,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "f42f846d52fd",
+      "title": "GreenOak survey: Insurers turn to private markets in search of income",
+      "source": "Webull",
+      "date": "2026-12-15T08:00:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BV2R3ZXVfbWs5V09Qdmt1aG9lMXh6dTZhbWxjRl9udDZ2c2tHcE1sTHFPc0pNcHhQZE01RFNiai03UWFVcVV3ZG5hV0FXUDFQMlJsb1JXczU?oc=5",
       "isNew": false
     },
     {
@@ -275,36 +305,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmZuY0E4QjE1ZGxrOGg2TTFYdHo5dE5OOF9tTU5tTnFrVWMxYWtiYjhlTUlCSndWRE11bEdLek5yeC1YdWg5eHpyVW8wa1dFZkV5blBtckxaOTVmaUZ6X2xKSE44Y1RDb0xfWUZPT1FBeEV1N3lOYXRWcWt4aWZfR1lhSlA2NDNkUWZaUW1fZ19LSFZrLVl1MTNmWFZfWThlRXo0?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "8d9fa731c2e7",
-      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
-      "source": "WSJ",
-      "date": "2026-12-11T14:34:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHZETTRMOTVRNlVJSEtudVpFaDY2QXVxdjF1cGF3U1dyZEZNR3ZrRVZRVnowZzdRVlp3Q2JsUUYyMnhYTlFxNWxucEZwLWRnMlJvWXBOUHVFTWZmQXdxM3oxTEhFbjA0VzBFa3hCd3hqcy1ERWlYSFRqczFUTTFBZ1JOYVMxLThsQUlTQWx0MER5ZWN6YjhnRTRWMGxDbDhPWWpNc3pn?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "9c6943c06beb",
-      "title": "Highlight Advisors launches investment solutions for captive insurers",
-      "source": "Captive International",
-      "date": "2026-12-11T13:10:18Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV2RMMlE4SVZzLU9xekVBUXc1dHpFcy0zQmxVbEZ1Y0VvNVNwbW5LZHN6a20yc3NFaGZJQVQyWERiSUphMXVESXEtNnVPUFV2V3lVeXNJdjFOemxlZWMwaXN5dUwtM1hkUEZmaHpSeVNQZ1FhcXNiWkdpbmVwUGs0Ry04XzV6WUZhUW0xNHlsVHBwZGpLc09weEdyc3Iwd0w0ZHNpR1lYbEJkZw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "200d3903ef79",
-      "title": "Michigan Federal Court Holds Excessive Fee Litigation Retention In Fiduciary Liability Policy Does Not Apply To Lawsuit Alleging Improper Use Of Forfeited Matching Contributions",
-      "source": "Legal 500",
-      "date": "2026-12-11T11:08:58Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZ3ZoV1ZnaGdXSjhxS3o0Y093RDlVS2xpaFZTRHYyMzdqLVdycndCUjVnRGxhVzYta0M2UGlsb3dLZWl4cjV4OUNkZ0tVUV9kRW1NWHFEbWJHWjZBTjRiVUJQMC1DeDV5NmV5S2h5ZWIwWXR1dDZTQjlhMTlrTGZjckVKVEdPM3V4QUREeUN3Zm5Fd2dPRUR3cEFKenV6NXhwNGN3eTk0R3o2RVFfVUZaVTlNUGVndk1abWZUTGwxQ3ZTdjNRdGZZUXZMWVhHSklpLU1PUmx2OUo1MF9WRU9iVlE5bC1VdUtRcnQxZTdfSXItT3BhZGFnWFk0WC1WVF8wQTB4M1U2RVV5dU9UQzhRRFEyYVdBYm5Odi1HRG81TFk5S0FUMWlmNWlGVjFMbjZwemNrUktkaHhKU1FjVGNCYlNNQTdIa1pRYmZMZE1DVS1xNEZvbjB6VWRWQQ?oc=5",
       "isNew": false
     }
   ]

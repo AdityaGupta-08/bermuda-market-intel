@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:07:38Z",
+  "updated": "2026-12-18T05:26:28Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 32,
+      "count": 35,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -95,13 +95,13 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 8,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "0250951178c5",
+      "title": "AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSE5fWG95ZFRvZmFCazVoYkt4OWZGOVR4ZzU1SVdYLWhZUnpLV01GaEJlZnR3RVBHYVFYVUx5RVdpLXhLWHNJRVh0SHQwNUJvQ1ZUQ2taZ3VJTWtyZmUzRm9BblRkcnBmRjkteXExeXlldXBqakFpdHBDQTd1MkxIc2stTmx1NWM4RUptTDlsSnFoX25taEFjdXdYUHdFaThXTUlQTGZtM1liQU4wb1IxeC1jcFVKZE9najdoOVI5WldJZGNR?oc=5",
+      "source": "Business Wire",
+      "feed": "Google News: Wilton Re",
+      "date": "2026-12-17T23:43:00Z",
+      "summary": "",
+      "companies": [
+        "Wilton Re"
+      ]
+    },
     {
       "id": "8f8d0268eca0",
       "title": "Athene Holding cyberattack may have exposed personal data of many individuals",
@@ -149,18 +161,6 @@
       ]
     },
     {
-      "id": "1afa5ded1043",
-      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxOSFBPcHhMQ2Y1dFZXZFRZaGRKMEZFdWVfS3d2anVOaTZoWU1rNnJjUjRGN19XU1pkMGloZVQtQXJrcWVlTWx4bzYxVVNoUVdOblRmRGRuU282bjAyTExmX2gzUHIwWHNSc1F3UFZEbnJKakFWOWhMaEY1YTJxTG5oR09CSkdINmN1cURkQTc?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-12-16T23:05:23Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
       "id": "ac9e6040def9",
       "title": "Demand for annuities tied to income and unforeseen needs booming: Global Atlantic",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOby1fT1V5S19PTG90Wnk1ZFdqSzlvR1BvYlVuaXNCX3l3NlpIb1NtbmFiZmljenplTHFpM2ZMQ1JwWS1NN2psT0ZqNTcwZXllTWZDcTNqazdRTUlWX0owSlBKQ0FvdUl5SDhoNnM3dnA0S2RpX1RZUU93dG9hcEhQVTZuOG9TVF9Hd25oUnlGRkVWcUF2NW5RQzNCV1E2V2R5SlNWeEVxZUhTczBkN2tMSWR2eE9xRzItbVBacDhMdzdwQy1oaFkwTmZ6WFk2YU41X2QtTg?oc=5",
@@ -175,7 +175,7 @@
     {
       "id": "66acdcd06d89",
       "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2RhVENub3hjcVVRWE4tOFVmdzVCZ3dRRG56Q0N2b1cxSTRHdEtUeUViXzFYRUtyTFZoczFaM1ZadXl6eno1NFBHWGRENHByTUJnOC10ajIxQ3ZwQjBVSWFyeWt4RzlfSllkdkc3M2x2bHk1Q0xjc0NVOV9GekNHN1p0Sm9OSExaMzFtWDFHd204Zkkyc3o1NElEZHpjYm1nODZLeTAxRGx5MnVFTktvSklrYjd6bkNuZnRpTUpmU2NZSEY2RGtKbnlqZ1VBclU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5",
       "source": "Insurance Business",
       "feed": "Google News: Athene",
       "date": "2026-12-16T18:46:58Z",
@@ -302,6 +302,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "1afa5ded1043",
+      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-15T07:59:26Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {

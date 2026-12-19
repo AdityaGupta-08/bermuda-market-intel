@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:16:10Z",
+  "updated": "2026-12-19T15:04:58Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 37,
+      "count": 39,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1,
+      "error": null
     },
     {
       "name": "Google News: Prismic Re",
@@ -70,9 +70,9 @@
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2,
+      "error": null
     },
     {
       "name": "Google News: Sagicor",
@@ -488,7 +488,7 @@
       "id": "d24e77869f2f",
       "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "feed": "Google News: Athene",
       "date": "2026-12-14T16:18:04Z",
       "summary": "",
@@ -557,18 +557,6 @@
       ]
     },
     {
-      "id": "5f446adc7658",
-      "title": "Athene\u2019s online logins go offline for customers and financial professionals",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: Athene",
-      "date": "2026-12-11T17:39:54Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "9f5518a1badd",
       "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
@@ -590,6 +578,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "5f446adc7658",
+      "title": "Athene\u2019s online logins go offline for customers and financial professionals",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Athene",
+      "date": "2026-12-11T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -2078,30 +2078,6 @@
       "summary": "",
       "companies": [
         "Fortitude Re"
-      ]
-    },
-    {
-      "id": "5a1218205815",
-      "title": "RGA Q3'26 Earnings: EPS estimate is 6.97 USD",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVE5qY1BfOGFHb2Y3bU16RFdKdlhyZDdMQS1oZGJVblRKTVRIdjBMMzJhRXVZNDNyekpCVkJ0VmpMRlZpQlItUlk0RWxZVlFFeFY5Y1FSQzU3LXN3SVZ1Mmo0elkzMUYxcjRpQ0dRQ1dxMkxoU21WQnlZb0hkMDVRMWxXcEtLakFjWmlzMkRyWDN1V0x4RzVjY0pNd2VMRy1yN01XczdUbFQ?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: RGA",
-      "date": "2026-11-04T12:00:19Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "6bad72d6ee72",
-      "title": "Apollo Outlines AI Financing as Athene Discloses $12.9 Billion in Digital Infrastructure Investments",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSEhkX0JzWE1OeHhpNjJhQkJUZEh5YzVoTXN0VGdYN1poMVZoV2pFMWF6bHp1cVJBQWU0Nm53VmhrSHFzYTFhVG9qSWVUODhYSUhZNUF4WGc?oc=5",
-      "source": "www.tokenpost.com",
-      "feed": "Google News: Athene",
-      "date": "2026-11-04T10:25:47Z",
-      "summary": "",
-      "companies": [
-        "Athene"
       ]
     }
   ]

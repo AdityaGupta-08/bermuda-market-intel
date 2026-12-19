@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18T19:50:46Z",
+  "updated": "2026-12-19T00:33:14Z",
   "naic": [
+    {
+      "id": "65b7982bf9b9",
+      "title": "US NAIC Summer 2022 National Meeting Highlights: Collaboration Forum On Algorithmic Bias",
+      "date": "2026-12-18",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWkJsTXBld3lhVlpWTUl3REtySl9zSGdmMHcya1IwM2hNQzVvZHBCY2I2d2NLMk40S21XbG00LXVNRGRuZFJzUnYydHRnQ08wb2RhUnBNT3VRMDJRWVFhMFhETWhaN19MamM0TFdrZlY0aVlzaVlrWnZNek1qd3JBcmJuN2tyZ05Nay16QUNPZE5ySVZ6UE5IUFpmd3FnQjRMQ1ZzYlotbm5jOW1IWXhMVWdXb3dtNUQ2ZUtZR0x2ZG51Z29NSVpwejZPSjJLdzZFeGdZYnNDX3JmV3c1Y0VQUFFXWQ?oc=5",
+      "isNew": true
+    },
     {
       "id": "e789ebb6585d",
       "title": "Reinsurance Collateral Requirements \u2013 They Are A-Changing: An Update On The Covered Agreement Prior To The NAIC Fall Meeting",
@@ -239,16 +249,6 @@
       "summary": "",
       "source": "InsuranceNewsNet",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaW1oeHZOc09oY002cEt1eTRhOTM1eXNhdkVpdGlYcHIybW9Xbl9razFSY1FoZXI3ZkgyTU5WX2gxVEFwX3l6ZWljWXFrMDByNi15Mi1hY25zdXVLekV0Q1hSWE9RMWxlUWVxRU9SWjlWSkxmRXVtS1hkNG91Vno5WUVQZw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "a881f014c454",
-      "title": "NAIC Releases Version 7.0 Of Its AI Risk Evaluation Supplement Ahead Of Fall National Meeting",
-      "date": "2026-11-18",
-      "cat": "Governance",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeU1Pa2U1MmtnQkNIUHp4d05lQy04RVVTRHBEc1ZtOXRibk1fQS04aUZQUl9ud1QwTmdnQnhLdV9qZVQ0WldTSzVtTmFUQ3VlcFR5TkJCdmlJWjFvb3l5azdLRVdULXM1N3kwbndiTHJ6dnRhX1ZqT3ozUmZHTUJmNUdPY1B6TXMtejZNNnQ1SFE2OTNvcngzbkJRM0xXV1VsVFBudXRPaEsxODRJUVRhYUFrTkJrV2tndTZLQ2lOb2dnVHIwV1p6WlJzQUZ6dVVpd0lYVVFERk5ycnRMc0RKSGZtbTdoOW44dkE?oc=5",
       "isNew": false
     }
   ],

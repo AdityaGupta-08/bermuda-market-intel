@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:50:46Z",
+  "updated": "2026-12-19T00:33:14Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "41ad6eca888f",
+      "title": "New Year, New Scale: Taking Private Capital Further into Emerging Markets",
+      "source": "International Finance Corporation (IFC)",
+      "date": "2026-12-18T17:50:47Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXA4RG1JSXZWdUFGUklfWmk5SXJQWF9wdHRHS2dLdXh6QmFIU3lVbm8tVG9Ca2NXZWtTbHJ5ZlpLRkM4S2YzTEh6WnlYTk1vQ29XdzF4Z21CQ3NfYVgyRHRPekhLWXRqQlppbm5FQjBmVlJiRE5UV3g0QlFxV0lER3F1eGpXWWI1RXdreUpIVGpZaVNhLXZObXNfU0VUdTBETWUxanlZbVBVdG8?oc=5",
+      "isNew": false
+    },
     {
       "id": "f80c775fdef4",
       "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
@@ -24,7 +34,7 @@
       "date": "2026-12-18T10:48:00Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTZzV3c3czExMjdORTV2VEhCOWdhbFJmQUtmNXBwMmNycW9rei1tdksyMzFseUl0c0xHMXVSNHJ5U1ZsQnJpTVI0aFl3Vy1waXVtbGt3ek5zVDl3MG9rWU5WQ3lCNHVBZEVieEdQUy1ncFdORk1MeTRfNmJnUU9RS1h1Rzk4ZWpIZ3J2YXVNdzhMakNzVV8yVWJQU2VDUHRIT2VZa2VGdw?oc=5",
       "isNew": false
     },
     {
@@ -138,6 +148,26 @@
       "isNew": false
     },
     {
+      "id": "e42af90c8f25",
+      "title": "ECB Rate Decision: What to Expect on Dec. 17",
+      "source": "Morningstar",
+      "date": "2026-12-17T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "f9fcddedf275",
+      "title": "AI\u2019s $1.5 Trillion Debt Boom Obscures Who Bears The Risk",
+      "source": "Forbes",
+      "date": "2026-12-17T00:23:24Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0YyZkk1ODZrOVVaN2haVXFtYkZmY3pfdG4yelFFRlBFN2dBejRQUEhPRUF0WWtPZ0I1akVxUDZsekdLTm1sZnNETG05SVFHU01ZVEJYTWFoWGd6aUUzd04tcC1vcDhXcS1NeTFMbmVRZXlQdmZqaERTSXJjYTlNVk0yZU5kSXBERlU0U29ZUFBaNVAyVnQ5RUg5aEhJYmpBOXVRcEk3TGFUNThNSmFHTGRkVGItQkllQ2F3?oc=5",
+      "isNew": false
+    },
+    {
       "id": "ce6a77e553bd",
       "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
       "source": "WSJ",
@@ -168,6 +198,16 @@
       "isNew": false
     },
     {
+      "id": "ba0ba19ef25b",
+      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+      "source": "Reuters",
+      "date": "2026-12-16T10:10:35Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+      "isNew": false
+    },
+    {
       "id": "08c2a51014ae",
       "title": "An Uncompromising Insurer: What Is A Policyholder To Do? (Video)",
       "source": "Legal 500",
@@ -181,20 +221,10 @@
       "id": "c07c07137665",
       "title": "Zurich Insurance Group hires global head of real estate",
       "source": "PEI PERE",
-      "date": "2026-12-16T08:08:38Z",
+      "date": "2026-12-16T08:00:03Z",
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakU1TURvRUVkemJWSDR4Nzd6Q2w0ejVxTnRVT0VnRUhMc2J5VTBnX2NkYjEwcGNzZGpDTUhibG5pbG5oTTlvYkFOWGNWZ1pod0VsZm02WlRrRGZJWHk2RUdmYktDZ2FUaFAwcF9mUTYtUXRNaFNicnhMaVZYS0VlTzlBaFZYa2VTM3ByVndKS0tCeWx3X3huaDBQaTBxTjNmelgw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ba0ba19ef25b",
-      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
-      "source": "Reuters",
-      "date": "2026-12-16T07:25:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
       "isNew": false
     },
     {
@@ -275,36 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPX1JXSTU5cUpQMy0xUjZzcWE2a3hUUmJubl8wUERZejNnMkM3Yi0yUjNqbFExNjFUSEk0S2k3ODJlaUhGblo2MEJXbFhNWU94V2wwazh0dVNvQXVsbWVjdjJDc0UwbGV6bWhvWHE3cDl2YUFFVUJhX24tZlJqQnh4WWlqeEg5SmdjbGl1WklISUpBc1FXQnBOU2hyNTR3SGY2LWVmdlF5WERwUi15QmVMU2NmbnlWcWpkNWNOd0F6U3kzdXlpeVRTQU5XYjJ3Z3Q5eWdsV0p3TlZScXpVQXBqXzRJRkwzWVRTbWgwNGM1WWY0eF9meDREOXp3aHprUDlMamhBWmo3VFdrdFFrbmhzblRQMUJGSkk5aWRidTlPTExYNnNLVGQ4U2Q2QWNxd1Jza3dreURqNE5ObTA0ZUQzbF9uVThVbW8?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "45b7ac026f77",
-      "title": "Behind U.S. Federal Debt Sits a Bond Market Demanding Higher Yields",
-      "source": "www.stonex.com",
-      "date": "2026-12-14T11:30:31Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUJXX1ZIQnFLUnBtYTN0NlBUYVl3dXVIUlY0ZVl2ZXA1N1UxNDEyNHBfTFY5Tm5veTkzeDdjLUk5MkRwVXZUaWJleWRlMXA1QTFoRHdXQUV6U2wwbVNzUXN1cG0wdjRjRWI3NTE0ZDdBNmVSbXdCSnZCYjVVa0tjZm4tNXFsSWwwSTEzQ3ZfTEZsNXFTdDRmMG9TQ3h4b3VhZnpRRTYyanY?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "4c864b043f66",
-      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
-      "source": "CNBC",
-      "date": "2026-12-14T10:45:51Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVdIBiAFBVV95cUxPMlRGc3dQdDAyWGs1ZVBmbTNEOGV6RkxrbEJXbU9SUkJuQ0tBTEhUREVuaUNNdEU2QkRaX1FLckZlQ3RFN3BNcG5TOE1DRVFVYi16RklVV1prNTlEenB3X0tHN2pGNnBJQUxWaGljOXpaSXRWdDktbEw3Y1YybEE3cVhMQnhtbnln?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "eb8aa2da29f3",
-      "title": "AllianzGI raises \u20ac1.2B in first close of European senior direct lending fund",
-      "source": "Dealroom",
-      "date": "2026-12-14T09:28:39Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTRaa2cxRVRuWG05SkVaT3NfTWQ5clFXVVNDU0lOZWhXSklPcElxVlRzWmQ1Wl9TdW0tWW1xc0c2Q0lpTWNLeXFsODNZSU0xRi1MR3FQRUtsc0d3aW5hRlBBZ01iODdiUFBXejdMYUluLXNfWWJjT21XR2tMeGgzYUpMd290aHdlVl9DVEtWRWM0MThjaHBOUlRpdDh1Y1dtSFFJdU1WQ0FSYXdpOUE?oc=5",
       "isNew": false
     }
   ]

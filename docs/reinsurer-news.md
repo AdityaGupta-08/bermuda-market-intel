@@ -1,12 +1,14 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 34 items
-Generated Fri 18 Dec 2026, 20:33 AST
+Generated Sat 19 Dec 2026, 05:16 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 82 items
+- ✅ **Google News (14 of 16 companies)** — 79 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: Resolution Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -14,7 +16,7 @@ Generated Fri 18 Dec 2026, 20:33 AST
 - **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
 - **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
 - **2026-12-16** — plansponsor — [Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUpsUFROSm9TR3lfUTRaVkFGSEg3aEJ6SUFzMXRSa2pnMWplNjkyMFFvSmFEX0dYMkFOM1E1bk1LUVlfWm04RUdRYm1ITHlQeHNZekI5X1FreER0SmNjUnQtMXNvS2pwbFpvRlJkeXQ2UlhiaV91UWpjOTVLSy1nX2hTVkh0c2tMYVp1bzRMcmFKSktWY19aWnNRX3FWejdhU2l2MldSYXM?oc=5)
-- **2026-12-16** — Insurance Business — [Allstate blames AI for its outage as MetLife and Athene report breaches](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5)
+- **2026-12-16** — Insurance Business — [Allstate blames AI for its outage as MetLife and Athene report breaches](https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2RhVENub3hjcVVRWE4tOFVmdzVCZ3dRRG56Q0N2b1cxSTRHdEtUeUViXzFYRUtyTFZoczFaM1ZadXl6eno1NFBHWGRENHByTUJnOC10ajIxQ3ZwQjBVSWFyeWt4RzlfSllkdkc3M2x2bHk1Q0xjc0NVOV9GekNHN1p0Sm9OSExaMzFtWDFHd204Zkkyc3o1NElEZHpjYm1nODZLeTAxRGx5MnVFTktvSklrYjd6bkNuZnRpTUpmU2NZSEY2RGtKbnlqZ1VBclU?oc=5)
 - **2026-12-16** — Gridinsoft — [Athene Reports Likely Access to Personal Data](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5)
 - **2026-12-16** — 2-Spyware — [MetLife, Athene and Allstate disclose cyber incidents](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2FtY1JjUW9COHZ5b0JIZXFWZXVmOEpxUjJBZ2x1OWtVZDVhbFRLMGJsUVBhaGtGQjlEUzBDVnkzVWs1TnNnSFR5R2ZZeWZaQXZGZGdReWpQY0VqMVVfdXp6c3hNN2Q0Z2JlbWVNdUl2cG85cXl3Qm9Yc3VUZFlocmhISkplTmZtZ00wTGxkS1VOdw?oc=5)
 - **2026-12-16** — SecurityWeek — [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5)

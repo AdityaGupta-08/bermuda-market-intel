@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:33:17Z",
+  "updated": "2026-12-19T09:16:10Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": true,
-      "count": 1,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Prismic Re",
@@ -65,14 +65,14 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": true,
-      "count": 2,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Sagicor",
@@ -199,7 +199,7 @@
     {
       "id": "66acdcd06d89",
       "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYWl5eVJZWlpQME96OXFKZmp5UWRpSGsySTVYTDRQU3BSeUhIQ2VvcnJLQ3MxZV9Ia05pcmNPOFExU3Z6VzlPT3BjT0J3dWRvckF5U2VCcDRDWXpYOXlnQWlrNlFBLTV1UFVkRWVrTHJCbjhNQ1M0WVN1RzdjUURES0JFcXpydUM0MkxsbzRiVEhqQXF3V2dTczRPVHNyRjJqb2xabXJpZ21pYll4Ql8tM0tZcnRja2xiVEdFMFJmaFo3VXNFc3dqamVGS1pqd0FXM2FrbFpTcDBHQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2RhVENub3hjcVVRWE4tOFVmdzVCZ3dRRG56Q0N2b1cxSTRHdEtUeUViXzFYRUtyTFZoczFaM1ZadXl6eno1NFBHWGRENHByTUJnOC10ajIxQ3ZwQjBVSWFyeWt4RzlfSllkdkc3M2x2bHk1Q0xjc0NVOV9GekNHN1p0Sm9OSExaMzFtWDFHd204Zkkyc3o1NElEZHpjYm1nODZLeTAxRGx5MnVFTktvSklrYjd6bkNuZnRpTUpmU2NZSEY2RGtKbnlqZ1VBclU?oc=5",
       "source": "Insurance Business",
       "feed": "Google News: Athene",
       "date": "2026-12-16T18:46:58Z",
@@ -2102,54 +2102,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "5af62eb955a1",
-      "title": "Unum Life Insurance closes $3.8 bn long-term care reinsurance deal with Fortitude Re",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR01salZ6ckFTN0lkNWtaRU1sN3lvdkN2ZXBXVU1jUmZuOXR3WDNQNndoeHYzeVVPY1RfbmJ6Y3ZWd3BKYmtjTnZVc2xBTFkwSkwxUnBwd1ZiMC1FXzhYVDU4dHNvWFlSMThBV2o5d19Jb0IxZXNQZVEweGxUV1gweDB3LVp5MXNIbk4wNg?oc=5",
-      "source": "Beinsure",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-04T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "9b8a1f633252",
-      "title": "Reinsurance Group (RGA) Q3 Earnings Preview: What You Should Know Beyond the Headline Estimates",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLV9BcGhSenByNm41Rl8yTHJQcjIzUVBuTC1zYmxFbVp6Rzl5VnRFa19pSXk2Tm0zYWEzOEpJeXNFcmh5THYtWUM4VHhrTm1udm5hRUpsa3JFUHo5LVNaM2pRSC0tT0xQU1BSNHNhSGV2dDdzTmRDcVJBdTFDLVNObEpRU2g4NzBiRUFKWUpDYzBBTndkWDluOFQzNkx2anM?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-04T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "01803da886b6",
-      "title": "Fortitude Re and Unum\u2019s $3.8bn LTC deal closes",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlEtMnB2OXBsbUtzY2JXWWsyeTNGX3c3T2E2Ml9xWGRKZG4xWDMxUjRaQnpOd1d0Y2VyS3hFc3lkSkhnU0IxX0JLRDlaR2dZT1RHVFNjLXZQN2NMZVVtYTZhOVNnejZia0FkclRvc1QtZHRmbEJYLTNXcU94QjNzcXBYa2JMUXhMQ1Z6dnUwLVluRHVJVklTM09ETEROS0owMkMwN1B1M0g3OEFPbEdIeFp3?oc=5",
-      "source": "Royal Gazette | Bermuda",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-04T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "01968f667bc1",
-      "title": "Reinsurance Group of America (RGA) reports Q3: everything you need to know ahead of earnings",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2lQNjhXMVZ3TjhJTDZRU2RkUkpsM0dIcy1RQkNDdG1UTlFhTmZIRWNIU0ZTTmpNYlJ5VVpWa1FrWExnSS02QmYxb2czSE9SRHFhTmpSQTk2dTNxNEFEMzZkUWxUUHdHSjRuMlZBTWE2RmJ5eV9wVTBzeDBMV3c4elpBSjRNZ0wzZVp6TEJ6b2hFd0lHLVNnc0lkdld0a2dCVDFGVDhZYmwzSmkwVnctNVJqNDZtNzk0ZDVWM19sNVJ2MDRBcGdNTFg2UTRZT2dBN0xSOGdRYUR4amR1ekE?oc=5",
-      "source": "StockStory",
-      "feed": "Google News: RGA",
-      "date": "2026-11-04T03:55:10Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

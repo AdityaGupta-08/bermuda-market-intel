@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:33:14Z",
+  "updated": "2026-12-19T09:16:08Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -45,6 +45,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EakFHemZWelM5NlZiTElYUGFTWUFuYkFTcmRmcDdCd3JJTmpOT0ZoMDNjY2VQYl92MjVXR25rOFZGd2ZZcXJaUkpMWmNyMDRQNURvMnVpYV9XamdpcUgzTnRpVUE?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "f5f5589db722",
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "source": "WSJ",
+      "date": "2026-12-17T21:19:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
       "isNew": false
     },
     {
@@ -95,16 +105,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f5f5589db722",
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "source": "WSJ",
-      "date": "2026-12-17T14:34:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
       "isNew": false
     },
     {
@@ -178,6 +178,16 @@
       "isNew": false
     },
     {
+      "id": "2b42f5f68d66",
+      "title": "Insurer Loses on Attempt to Recoup Defense Costs",
+      "source": "Legal 500",
+      "date": "2026-12-16T17:30:19Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXdUZVZlenZzajBGTGNTeVkxT1FGMm5GaG5IUVNUMFd5YXdVaWV5enpfVHQyWW15U2ctSFI1alBKV0MtdDRfZ1ZlbnQ3ejJIaFNzcjNDQTdfRUdYczV4amhzNmphWnhjLXg4Z0JpWHBVdWxQYllEaGJnYjFqYWZEY1pGQjhJd3VwSS1CeWRqVHY5WUNFM0FIQjBULWZsSExmQjk4WVpVTUMyNHZtZGZV?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f8bd140e4a8f",
       "title": "Japan\u2019s Private Credit Sector on Cusp of \u2018Tectonic\u2019 Shift",
       "source": "Bloomberg",
@@ -238,6 +248,16 @@
       "isNew": false
     },
     {
+      "id": "c3429d90655b",
+      "title": "Managers put rated feeders in the spotlight",
+      "source": "Private Funds CFO",
+      "date": "2026-12-15T18:04:01Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXBNVjEydG0wMDh3bnBrNVh0NFFZQXBUYlhoQkN5WUdBM3I2cUZFMGZSVUJRbGREd1czNmllN2hzQ0N1aUp5WnlVaUVBejJQN0VYTVB5SUdmS3lpUTRiZ1Q4T2ItRFlxNDI2S05wV0w3WHVXQ2psc3lYeTBkN2xHWWVn?oc=5",
+      "isNew": false
+    },
+    {
       "id": "066d4c365362",
       "title": "Profit-starved CLO managers experiment with new deal structures",
       "source": "Asset Securitization Report",
@@ -285,26 +305,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3dPTUpuS0JkR3RmUm0wMUNnLTdwZkprNGgwU0plOTZVcFR1QzJubTdlUU85VUVMb29SYjNxYUVLU3pLQmYyNGtDRldUUUhVR1pqZ1FoV29aaFFSM1k4XzZ5Zm4zWnJ1OWZTQVg4QTZJR3VnTFkxLW9OVmpNTlhOdnM1dGJReFBBMEFxWkFOZ1BHd0ZPWDdSOThuVW43dzVvUkFJNnZrTWVDa0JoUk1DQnNVdw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "97a7244049ec",
-      "title": "Sunlife looks to GreenOak to spearhead its asset management growth ambitions",
-      "source": "PEI PERE",
-      "date": "2026-12-14T12:41:30Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUG82UkVab1BPR3lUMU1iSDN1bVhDSjhPaUpJUzRsWHJyRmlXdHRLVkdxdzlRb1FTc2lfX21MNzVhTGVORlBKaENUOTRPM0hEZzY2UzZhaTJMTE9nQUdNX1c2OThxdDBLcHdhcnREUHBKLUp3Yjd5cG9BLTlGQ3ZPR1FPbnJzcGM5bHJHMmpGZFNzS2NuYmk4SHMtOWlFQ3VUYV9Ub0tBQnNROE5fWVExUDdPVlpyaDVacmFWV3JnSQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "d023c7163fe7",
-      "title": "Prior Notice Exclusion Bars Coverage For Securities And Derivative Actions Alleging Substantially Same Accounting Issues As Previously Noticed Short Seller Letter",
-      "source": "Legal 500",
-      "date": "2026-12-14T11:54:35Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPX1JXSTU5cUpQMy0xUjZzcWE2a3hUUmJubl8wUERZejNnMkM3Yi0yUjNqbFExNjFUSEk0S2k3ODJlaUhGblo2MEJXbFhNWU94V2wwazh0dVNvQXVsbWVjdjJDc0UwbGV6bWhvWHE3cDl2YUFFVUJhX24tZlJqQnh4WWlqeEg5SmdjbGl1WklISUpBc1FXQnBOU2hyNTR3SGY2LWVmdlF5WERwUi15QmVMU2NmbnlWcWpkNWNOd0F6U3kzdXlpeVRTQU5XYjJ3Z3Q5eWdsV0p3TlZScXpVQXBqXzRJRkwzWVRTbWgwNGM1WWY0eF9meDREOXp3aHprUDlMamhBWmo3VFdrdFFrbmhzblRQMUJGSkk5aWRidTlPTExYNnNLVGQ4U2Q2QWNxd1Jza3dreURqNE5ObTA0ZUQzbF9uVThVbW8?oc=5",
       "isNew": false
     }
   ]

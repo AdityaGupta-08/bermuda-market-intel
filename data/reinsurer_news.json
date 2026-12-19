@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:04:58Z",
+  "updated": "2026-12-19T19:09:05Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 39,
+      "count": 35,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnRkUW8yTzZDNXhUdy0yZTlMdThuTWZ3Yjd3YWFBaFhKY285cEJBUl9reDJkcEJMal9wSmZkOF92V2hmQ3lQSnk1dXAxcHlma1pKQ3BqeTdXckU0TC1vM3NDUFpDWFBHYk5rMklLSFp4OC11d0V2Nl9XOTEzeXh2TWg1UElLX083TUZONGx2WjJ4NjJnMWhMRlpwT0JGNTlyTTh0VmF1RHZzRHFfU1pGWVhPd1VVcEEtTGFMTU1vTnEwREZUb3pOQkNwM0JkbGvSAdQBQVVfeXFMT3oyelVNUEpFSXlBbXVPNkd0TGFROC1tVk1FVTZGb2U0cV8tQlo1NHpNSE12b3l3RDJMU0hLbjVmMXVlbDhrVUlmcTAxUFpaMFZRZW1zYjM4R2VjUmN1QnNJNHVUNWtUemloUUNsai0tdjZfb0h5ZnpsQ1Jjd2s2VllEa1JZR3pYZ0F4d0JoQkNCanBHZF9iT3E1ZnFTaU55dTBLZTBSOF9lNVBOd1VHWDlwVlJNYVBPdmZpeV9fNW1ES0h5OU5rUnJNQ25ySXFJemFQYzU?oc=5",
       "source": "Security Affairs",
       "feed": "Google News: Athene",
-      "date": "2026-12-16T09:59:42Z",
+      "date": "2026-12-16T10:21:38Z",
       "summary": "",
       "companies": [
         "Athene"

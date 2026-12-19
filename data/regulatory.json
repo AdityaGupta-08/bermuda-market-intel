@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:04:56Z",
+  "updated": "2026-12-19T19:09:03Z",
   "naic": [
     {
       "id": "65b7982bf9b9",
@@ -254,6 +254,16 @@
   ],
   "bma": [
     {
+      "id": "131c25ab5ce1",
+      "title": "Bermuda \u2013 Influential Women In Hamilton: Khiyara Krige",
+      "date": "2026-12-10",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHFyRU1IdVV0SHJ6OU9SWm5ZMXktckRUTEFrd1VUQWlCNlZMcDAyRDhVN1pBSXphVGVCUXBZZDJ4elczYlVqekJ4TlM0NDZxRXFQYXdhTm5lSzlxTVVRV3A5U0RlLUswcVNPTm5pWWR4dVI2amdxaHpwWjJUZS1rd3JUZ1BlaEVKUEdYYXFVcUtfNUgtSEEzbE5rVDFUR2puNGtiRXNEVHo5ZlU?oc=5",
+      "isNew": false
+    },
+    {
       "id": "8c4566e162ab",
       "title": "Bermuda \u2013 Rising Stars: Aleisha Hollis",
       "date": "2026-12-07",
@@ -491,16 +501,6 @@
       "summary": "",
       "source": "JD Supra",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMXZXbE1FbTl5ZzR5ZVA3TURPelZGYTRmZEE3ODZZbXFmVWFZcU9qZGxCbGxzLTNmTUVzMkh6VEJPRll6b0dza2EyaWFZbmQ5SE8xOWVHeUtQVzJfRW9JQ1VoeGtZamxmUnM5QlI3YVB1U085VlQ3bkpMdlE0c19uSlNsempHdw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "56a89c9b1c59",
-      "title": "BMA investment webinar tomorrow",
-      "date": "2026-10-07",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Royal Gazette | Bermuda",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEpJQmF3RC1CeFhrMjFBeDJTNWxCTjRlUXQ1MWFzWDJWUjJLQmg3aF9JQ21Cczc1c2dpZ3VDdGJxZUxZV1Foc1M5VGdoVjdRMmg1RGh4d1BoMm52M1F3aDA1LTJsSDZaOUFHdzZ5VkFoSGZKZGkzOEVLbFZwY0swMGdjd3BJblQ4bHZJZmFiVjlUYUViX2Z3RTZJaFRSUklUUXlnMg?oc=5",
       "isNew": false
     }
   ],

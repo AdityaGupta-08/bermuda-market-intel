@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:04:56Z",
+  "updated": "2026-12-19T19:09:03Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "01ffd724ad6a",
+      "title": "Federal Court Finds No Occurrence For Delivery Of Sour Milk",
+      "source": "Legal 500",
+      "date": "2026-12-19T00:34:42Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzh2U3ZUbENJX3VZOVFnRU5waXozWXVRdFFVMVpHWVlJUFNKdTBSbU1WanVFRG9rMXNZSnFlSkcwN0dodWF2eFozODZBVG5Kc3F0Q2NYQzlYVk0zZ1p2UlZaWnpjVDlMUU5CUW1oS1RVNm1FMm43Qnk3a1JBUWFaZ2RuZGlsT0huWlJrV3JzZVpjVktkcU83Mm8zLVk4dTdmSFRtc0VfWkdKUGdMX2dKTWZ2cnlsVWNQY0ZKZ3ln?oc=5",
+      "isNew": false
+    },
     {
       "id": "41ad6eca888f",
       "title": "New Year, New Scale: Taking Private Capital Further into Emerging Markets",
@@ -295,16 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkR2MmhjZ2cySmRBdFlHdnRYSGtIWVFlYnNNbFBZVWtvSXJGQ094WV9NMk12VUZiREI0SC02aDJXeWluaE5yTmd3MVlQWXNyYzZEM0FlZFVMekRvT3dBWWpwNlp3dWJmMmoxb2ZtVHJxb0liRUtCUjhxc2NDdmx2M0RRWTd0UmZfQ2FFQWUzSzlTT2tLYVdMdEg5MlZCVlRPLW1ZdUhnaTdZZ0F1VDA1UDQ3bDBRRjBBVTJRQ1hWMA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c319440029bb",
-      "title": "Brookfield Asset Management Eyes Record Infrastructure Fund as AI Power Demand Grows",
-      "source": "Nasdaq",
-      "date": "2026-12-14T15:12:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3dPTUpuS0JkR3RmUm0wMUNnLTdwZkprNGgwU0plOTZVcFR1QzJubTdlUU85VUVMb29SYjNxYUVLU3pLQmYyNGtDRldUUUhVR1pqZ1FoV29aaFFSM1k4XzZ5Zm4zWnJ1OWZTQVg4QTZJR3VnTFkxLW9OVmpNTlhOdnM1dGJReFBBMEFxWkFOZ1BHd0ZPWDdSOThuVW43dzVvUkFJNnZrTWVDa0JoUk1DQnNVdw?oc=5",
       "isNew": false
     }
   ]

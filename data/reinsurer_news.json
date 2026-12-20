@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:54:24Z",
+  "updated": "2026-12-20T05:04:21Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 33,
+      "count": 34,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -557,22 +557,22 @@
       ]
     },
     {
-      "id": "9f5518a1badd",
-      "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
-      "source": "Yahoo Finance",
+      "id": "a9940483fcc2",
+      "title": "RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5",
+      "source": "MarketBeat",
       "feed": "Google News: RGA",
-      "date": "2026-12-11T13:35:02Z",
+      "date": "2026-12-11T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
       ]
     },
     {
-      "id": "a9940483fcc2",
-      "title": "RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5",
-      "source": "MarketBeat",
+      "id": "9f5518a1badd",
+      "title": "Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5",
+      "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-12-11T08:00:00Z",
       "summary": "",

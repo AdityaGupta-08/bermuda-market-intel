@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 34 items
-Generated Sun 20 Dec 2026, 01:04 AST
+Generated Sun 20 Dec 2026, 08:21 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 79 items
+- ✅ **Google News (16 of 16 companies)** — 78 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -55,6 +55,7 @@ Generated Sun 20 Dec 2026, 01:04 AST
 ## RGA
 
 - **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
+- **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 - **2026-12-17** — TradingView — [Can RGA's Investment Portfolio Sustain Earnings Momentum?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5)
 - **2026-12-16** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-16** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Raised to "Buy (B+)" at Weiss Ratings](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5)
@@ -63,7 +64,6 @@ Generated Sun 20 Dec 2026, 01:04 AST
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
 - **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
-- **2026-12-11** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 - **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
 - **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
 

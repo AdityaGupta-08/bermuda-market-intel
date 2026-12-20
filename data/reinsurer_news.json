@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:04:21Z",
+  "updated": "2026-12-20T12:21:37Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "error": null
     },
     {
@@ -131,6 +131,18 @@
       "source": "The Globe and Mail",
       "feed": "Google News: RGA",
       "date": "2026-12-18T15:07:08Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "a9940483fcc2",
+      "title": "RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5",
+      "source": "MarketBeat",
+      "feed": "Google News: RGA",
+      "date": "2026-12-18T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -551,18 +563,6 @@
       "source": "Seeking Alpha",
       "feed": "Google News: RGA",
       "date": "2026-12-11T17:55:16Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a9940483fcc2",
-      "title": "RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-12-11T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1979,102 +1979,6 @@
       "source": "Insurance Business",
       "feed": "Google News: Global Atlantic",
       "date": "2026-11-05T16:15:12Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "aa0b806f01ec",
-      "title": "How Investors May Respond To Reinsurance Group Of America Stock Ahead Of Earnings",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWEVVRmpWU3hMbDR4WGVnX3BNa2d0YkZ4bV91ZERzVkR5cWJiRTVyeWZWQmlGWlpOcFNyYWpfWk9KYzBYeHQ5SXdLeVpnMVlzRXlRV0h3LW9seC1IVmltbDVxb1BiQ01jNkJjeFlEcmhmV2oyV2w3akVaX19zTHZ1RHdySlFvY1lLQzNBNzNRUWpKTTdLWDllS3lvNWozVTBJQ1hfUDlvbElrQnBvLV9ybUQ1NVpIZzY5ZmNELXVLYV9scjJoelBvYVltanZFbmFaWkJfMkxXdmd1eUE5d3fSAeMBQVVfeXFMTUlRVEdSa0tHLS1XMWFURGllTEdaNlU0aWJvaGFRREJ0TmJTQklhdG5BeUxNVTdtS2U0bHhZOUpKWWlOc2RCRGYwUzU1eVVlU2pWdEE4MVc0cTFCeFd6Z0M0U0NiRlpiMkw5a054NmQ0UlBaN2ZBdEJHeXBlanFFQ1BERGQ1eFJBd09YLTRHN3JxMFNCX0stQTYwdWh2enVWX2h6NlVxRGRrR1h4SmRBd05jTGhCVllTV0VzQ2Z6cGVGa054bzV0bzhiYlVsZ0RFb1gwSTFyREFGckNyZllybFVPRWc?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T11:35:04Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "0999fef9348c",
-      "title": "Reinsurance Group of America Announces Third Quarter Results",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzE4QjVxRlY2S1NBUDAxM2RHUUlHU0lpNUdFZV9NbGpHd0Fiay02VlVMSndwSXJEU2ZsajJ6cWZKT2NPRWtsak1CdFhyZE15NU10LVhWY1dodE41MG95YTg4NjFEOHdOa0JiSVBKS2hhMzBRbFl3Q0xKVUl0SFhpUnpxZldNWVJ6ckJJLVBFZ3ZuWEVpWVpKaTg3TS1UbnRsUmczTV9aR3UzamxrS1U2cjY3NEF3a21N?oc=5",
-      "source": "Business Wire",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "6ba7f36eb7ea",
-      "title": "Reinsurance Group of America (NYSE:RGA) reports upbeat Q3 2026",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQnhNQWd0THBtQWlyYllGUzlOMUUtMEgzUDRZMWhvNDNmY1V4aXZ1UGhFdEVkV214aGMzRms4SHJHTHAxWnhVaUNTWGh4RUUzWTBTZnBWUUVTbXZGdWszM2E4S3kxTDlvNHJvT1N3UTFXY1E4S0NVR0pRaVlDeWRLWHcyN3hzNzlrTmJPcUlqcVVwM3RJNF9LVGtaUWpKMWp2?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "4ba5c2e484b7",
-      "title": "Reinsurance Group of America (NYSE:RGA) Posts Earnings Results, Beats Estimates By $1.52 EPS",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ3c1SG5weXhQR0diZXlyZUhFUXR6NGtCUFF5d3BWWWg2S0JHREtCYUxwUU9oOW5YaU5mRTVPNEM5c0NuZEdJQWtfeUFSSlNCdmtKb0pWM1N4X2V2OEZiRjV4VHRIa2EyZnZhczVYeUpya093RVRQYUpfa01jOWVtRHhleHhfeGpwNXEyejJON1doTlBOaTgxMmg1c3dhNFM5Tk13OVhtQ1J6MTJHcTdTQ2k3LTNjeHhFcHpfcW9nVGVBWjBwd1A0Nk1yOUNGcTQxaWQ1OE9IY0ZYQ1Y3MWVxM3NjcFg?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "1b02c39215dd",
-      "title": "Reinsurance Group (RGA) Tops Q3 Earnings and Revenue Estimates",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVNSOV9vcG4zei1tUFI1UXotZGMyZzQ2V1J4RnlMYVdPVWhJS2hxTTZ0d0tCdDVGM0QxbDRwbENyaTFoallxRXhFV193RFk1Qk9wS09BeWdNWWZfM21Hd2xUWnRPUnprSklZYndFOUVMWGVhWmZKSVo5TEFQeFUxTW5JUnh4ck1Ca2J5MGJJS1gtaUtyUHJuN0FR?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "c54a2b4ed009",
-      "title": "Reinsurance Group (RGA) Reports Q3 Earnings: What Key Metrics Have to Say",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGcxY2pKRWZjUXdrVHVBdUdDWGdPRFlmdERXSXR6LUp0SDZRSkNQWFNydnBuYkVjTm1MZkw4MW1PeDZmSUhSNmkzdFlnd3VIRFZVb3hoREZlcGMzWDVaTUpWMW4xak01anNsYWI4WjdreDc1aXF5ZXBpN093SDA5WUZMQzFUUVYyYkJZZHhJRUx0aTZfOE5oYUw3MThKdw?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "e9b6c49ea1cf",
-      "title": "RGA's Q3 2026 Earnings: Pension Transfers Fuel a 22% EPS Beat",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1BMZHNZcFdzNFpHMjdJc1pNNTkyV2VmVUdPck95UWthNHZBYnFvZUY2M3FNSGdmUGEzNWhIRkZWbGxWSERiX0FvTmtGdTFuRExjdURONTFJNEk1eHlHUUNEM1kwTTNmWnBudTBNUUNWS1ZyVzNPS2Iwa01nT0J1Y2llbUk3M3VfUTd4dDNGZGZQeUk4ems0Tm9BV0hBODBBS1ZPNU55WQ?oc=5",
-      "source": "24/7 Wall St.",
-      "feed": "Google News: RGA",
-      "date": "2026-11-05T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "dac4ce685a43",
-      "title": "Fortitude Re closes $3.8bn Unum deal, cuts carrier\u2019s LTC reserves by 40%",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWWtJMVBNRkNJaVFpOWVrVVVrcDFodDExWl9lYmlER2F1TVVNdG1wSTZSQ2dUbkhOcUxsTm1xcVNYd0lyeVBVei0yOVJud2hRSWZCRjVtNlhKNTViSWU2ZThhRmVrbjc3N0tVVVRDYUVaZTZMNzZldERWcXlZdVFMNGI0TU8waksxaG9ndDlPdEZhckFxMUtSUzJGWVhzYTdwbXg3X1UxZ2MzazdCaDBOTFlXd2YzTk1aUi1TWThaZzI5U0E1QkpkRWpwVXYwbVk?oc=5",
-      "source": "Insurance Business",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-05T08:00:00Z",
       "summary": "",
       "companies": [
         "Fortitude Re"

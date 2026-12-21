@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:26:56Z",
+  "updated": "2026-12-21T10:40:08Z",
   "naic": [
     {
       "id": "65b7982bf9b9",
@@ -506,6 +506,16 @@
   ],
   "cayman": [
     {
+      "id": "ee7b653849ed",
+      "title": "CIMA urges government to set out strategic roadmap for UK businesses",
+      "date": "2026-12-18",
+      "cat": "General",
+      "summary": "",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODVHcnJTMFNVdTF1YkJuNlZBTWxhTVhDdFZqZ1dhMlRUV3ZtaTRxb0h0dUhCZW1Td0RsNWJpYXhfQzUyZEV3VF9ydG5PVUhJZnNCN1dwOGVVVWlsRHZBdWMwcGxReVJRR3RrYTlxMTl2c1p3WHNHSG05WjhuUXpZd2hoRHJnbTh6?oc=5",
+      "isNew": true
+    },
+    {
       "id": "b0b602a88b71",
       "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
       "date": "2026-12-03",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbk9SYWZydW5LQlZxSHFmam9XS3JuVll6MnNucWlDLXliYU1MblhtVHhiSDh0d3RuWkhzVGhCNi04ZkFwMl9iNUIwZmlBX3N5aWpCUkVzSGRGSEQxUlFXRUM2MkdRUmJNVGFRMVZMeVlKTkZzTDdJdGVRVndlcmxxdDc1UjYtRjN3VWh1cWFzNlVnSDllTmNMV0VOMTJLVWx2QTExbUJYaEViZFFscEZwVjRVU1hKQ29HeFdUVms2RFoybjY5Vng0aWdWbWJsSWpjdWhF?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "4c91980eada9",
-      "title": "Appointment Notice - CIMA+ ANNOUNCES THE APPOINTMENT OF DENNIS BURNS AS MARKET LEADER, PORTS AND MARINE",
-      "date": "2026-10-01",
-      "cat": "General",
-      "summary": "",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMEpiSWZxQzlqTjlDX2ZMVUI5d2JudnhxZEc1dkllUW9jLU8yYUEtbnpDSkJzN3h0b3NSZWVqaUhzUHllNHpDdGczTElFSmJOQ0wyeHB0ZUVMdlVVRnJBeFVNd1NoV2ZBTFB3M1lLdUprVVFlWVV1WFBOcGJzbXZ2TF8wRWRBcmlnRXhUT2RaNGZzVmFfeTJKMEFGT0ZUaDh3V0NUNjdNT0ZWa1ppU04w?oc=5",
       "isNew": false
     }
   ]

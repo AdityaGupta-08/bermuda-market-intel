@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:26:59Z",
+  "updated": "2026-12-21T10:40:11Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -22,9 +22,9 @@
     },
     {
       "name": "Google News: Catalina",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Fortitude Re",
@@ -77,13 +77,13 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Somerset Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -95,13 +95,13 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "38bad8d7dd82",
+      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5",
+      "source": "kalkine.ca",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-21T10:03:00Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
     {
       "id": "dcb55effddee",
       "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
@@ -545,6 +557,18 @@
       ]
     },
     {
+      "id": "1d49c04c0fd2",
+      "title": "How Ed Venerable Built Paragon Homes Into a Luxury Empire",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEczc0x3ci10eW9feVJsdXpFS1pWSXJJZmI5RjQ0TmI3YWhVbklCdUtMOEh1Y1BLUml5V2Y2VWhLQW9SbzB4YXJUdi1qV3NuN3l2TkpnT1dNazE0UnJ6ZjY1bUhuZnM1ekoxRldWRHNIanBYckllVFVmbWF0TjN6V2dNcGFtaTNEdVpvZkEwWDV5alp1M1V6cWdIYlMyc3RSem5xei1kYVdYTG9wQkYtclBGemtIdGhIWkhRMUJB?oc=5",
+      "source": "Haute Living",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-12T01:49:55Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
+      ]
+    },
+    {
       "id": "baeded8b95a2",
       "title": "Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5",
@@ -562,7 +586,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5",
       "source": "Seeking Alpha",
       "feed": "Google News: RGA",
-      "date": "2026-12-11T17:55:16Z",
+      "date": "2026-12-11T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1799,66 +1823,6 @@
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-11-06T13:30:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "27e24f108eb2",
-      "title": "Reinsurance Group of America 3Q 2026: Revenue $7.55B, EPS $6.92 \u2014 10-Q Summary",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQckxpSGtidUtBTHY4UTB6Z2Z0U000VjhGSGR3bkFIUWQ1VVNnQVNuNWd4M1E2Q3k0SDFBTk9lYktuRktvMGEwcG85cXJqVHlZZ1Z2U1JLSmNEYXozcnlmS3NSRXVfM2tQY0NDaTNEazdZc0xiWEJLb1lIQkdNVmdoanRyVHFHcWpMWFpua0JCOGkyTDREQU92UEpYUGNYZFlYWkJCMzNfckw2d0tzRjBTSkZ3V1Y0al9HLVlFOVRjVThIQ0E0ZVZ2SUdzeVlZQWM?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a67bbab9b771",
-      "title": "Reinsurance Group of America (NYSE:RGA) - Stock Analysis",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSi1YQndPSF93UEFXbnpfY0tZS3lpdEVKVXNSbFBvbk5IcW5YSV8xOFN2OTNMMU82QW82N0VIT3lvaFc0ZGhkY0FwWllRNzN0b25ES2N3cEdiTXpCcTNjUjZ6dXBIeXplc3BTWEJCUDQ3eF9rOXY0TVpXYWgwVjJYVVdHbDQ3UQ?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "643c651a427d",
-      "title": "RGA Q3 2026 deep dive: robust global underwriting and investment performance drive outperformance",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS1FVQTRJRUVwdDd5S1FKS0xyS0k3NW9qQUhlb0JWVE9XT2VCUHg4XzNub1Q4YjhLTG9KS2hGNU5uNzBtblBOVzRaTUpqTkhOQUVQX2swRGVfd0JmNTNLS3RfTmpST2VUMld2QzhxMDI1WW1jemxCNjBGY29SdzBBbHBudER0STVFV2ZzWFhDRDhlM2djX0JxZjBIYVBPWnVlUFZKUXlta1NxYkRQWVQ5d054dXJQdnQ4bVMwZ1B3QjJDQTFmVFpDQ0psSlpUMURyX244S05rWGxpNWtYVlRIZ0tBaGdfN0hCQTlMM0Z3?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "38367e0470fe",
-      "title": "Fortitude Re Completes $3.8B Unum Deal",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jZTJtTFRQN1VmWGxhazdQQVlybFRtV0xaS3VYbjQ4bWVUTFJITm1ZcC1oa3hnU0pvX0JKNU9ualZ0dGx2eVRkdFBsV2xUM1ZtUzh1bk1TR3JEVE5vTl9DcnI1V2NwdEFCd0dSRUJaMFI0MWpU?oc=5",
-      "source": "Bernews",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-06T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "774a4b529e5c",
-      "title": "Reinsurance Group of America Q3 2026 Earnings Results and Report",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOURfYUtabkhfd1FESXdOZXVOWEs5aHoycHE0X25UZlFQY2NfcUU0amZqOVJmbFphdnBTU1dxdjFfVmhrdDNOMXVwNG5jRVlEeUt4S3k0YTVVNXpLb1B2R0sxZGgzRUdVVW1UNTdTZUplekVCWG5KX0pZSW4xVUgzMjZZSHNvamNjWHNjNGFLR2hmVlNlU1BUVnI0VThGWVZYWFMwVQ?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T07:03:21Z",
       "summary": "",
       "companies": [
         "RGA"

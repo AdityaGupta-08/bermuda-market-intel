@@ -1,12 +1,13 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 34 items
-Generated Sun 20 Dec 2026, 20:26 AST
+Generated Mon 21 Dec 2026, 06:40 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 79 items
+- ✅ **Google News (15 of 16 companies)** — 80 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Catalina** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -45,12 +46,11 @@ Generated Sun 20 Dec 2026, 20:26 AST
 
 - **2026-12-15** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
 - **2026-12-07** — Wisevoter — [Bank of Utah Sues Talcott Over Unpaid Life Insurance Benefits](https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpoMkxiSFRmSDZtbW9KQzhCRzQtSVB1dk14bFM4dFJVODhJdmtVMTUzQXQtb3FpcWVkdGhTc2RqTnFib19meXB3QTZyWkhkQ29HblBQckVObzlGTkw3WE1lWUhsRC1JRTFFbFFPMzBzNFpvbW0tT2JreEEwbHA2V3k0anBzb0F4amdSOWZB?oc=5)
-- **2026-12-07** — InsuranceNewsNet — [Talcott lawsuit: Unpaid $8 million policy despite $13 million in premiums](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDBydmJyLW90Y0hsVWJDQ0VQS0dKOEFILVBoWFVRWlhPVWNTMENjaHVaTlFXUmU2M09FV0hpdXRZanpDcE95UXpZam8xSGxKcl8tcDgzRmhhR2hhNHVDYjBTUVRmZ2RJcURsWkVHYXY2MVlxNVliVk1PX1lwRnlTN2pGQ1g3ODVxbWFPTkh6N0JqMVpLSnc3VXR5MU9pbU1qYTh5UkxrZklaRmh1ZExZ?oc=5)
 
 ## Venerable
 
+- **2026-12-11** — Haute Living — [How Ed Venerable Built Paragon Homes Into a Luxury Empire](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEczc0x3ci10eW9feVJsdXpFS1pWSXJJZmI5RjQ0TmI3YWhVbklCdUtMOEh1Y1BLUml5V2Y2VWhLQW9SbzB4YXJUdi1qV3NuN3l2TkpnT1dNazE0UnJ6ZjY1bUhuZnM1ekoxRldWRHNIanBYckllVFVmbWF0TjN6V2dNcGFtaTNEdVpvZkEwWDV5alp1M1V6cWdIYlMyc3RSem5xei1kYVdYTG9wQkYtclBGemtIdGhIWkhRMUJB?oc=5)
 - **2026-12-07** — Yahoo Finance — [Venerable and Guardian Complete Transition of Assets to Venerable’s Investment Advisory Platform](https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFNcktCd3ZzNW5DNzh1b3g0Q1lTOTBaVjAtZ1h5NDVWQnBGOVJJYXVTNENna1lDSFVMdVlaSkE3M1E3eUowU1dicVZURVp4WXo2OUU5RlhrWVItekVreldlQ1BzQ1c2T09OOFVoelQzMmdkZ1p2Rm1Zdm5wcVhfM3pmdGx5WmhpR2pPbGlRZEtEVUIydEtlUzA5Mm1VZklFcmlPazRMeXluTVJXVkVv?oc=5)
-- **2026-12-07** — citybiz — [Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform](https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5)
 
 ## RGA
 
@@ -67,7 +67,11 @@ Generated Sun 20 Dec 2026, 20:26 AST
 - **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
 - **2026-12-10** — GuruFocus — [Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff](https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5)
 
-_No news in the window: Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Sagicor, Catalina_
+## Sagicor
+
+- **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
+
+_No news in the window: Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
 
 ---
 

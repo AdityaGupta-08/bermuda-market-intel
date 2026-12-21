@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:26:56Z",
+  "updated": "2026-12-21T10:40:08Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "f2c8f12ba956",
+      "title": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
+      "source": "The Dark Side Of The Boom",
+      "date": "2026-12-20T06:30:54Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFTdTdFVFpzMUwzSVJMU3AzWkhhdEJFVkQyOXlIanlXRklXUUJwQVZKVERCMmFtRFhTTl9HTjhaU05oV3Q0MXNKUUcwb0pGM0xSNFlkS1M4Qmh4QnJjUWJOdUpFWlBWMTl4ZDBvdGg1NUcyY3h2b3p0SDFZV1hCY2psOG0xV05wT3dPWGZVYw?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "87fadbfcf1f0",
+      "title": "Will the ECB Raise Interest Rates Again in 2027?",
+      "source": "Morningstar",
+      "date": "2026-12-20T01:28:06Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3g5TmNlQVRXU2luUFdjU0YzdjZsUGVSY3QwWGowYTBXS0treEVsU2VMZlhMRHcxdTZPOEZnYkRkNi1FZjFSMXBKb0hVOFBwLXBNNmNLX0J0ZXE4TlJzX284ZVhHcmNCUFl2a1NRbkZHNjBJM2pKZ0xOQ3BudWRYTGdGdkl3ZXlZVkprWnN3?oc=5",
+      "isNew": false
+    },
     {
       "id": "01ffd724ad6a",
       "title": "Federal Court Finds No Occurrence For Delivery Of Sour Milk",
@@ -55,16 +75,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EakFHemZWelM5NlZiTElYUGFTWUFuYkFTcmRmcDdCd3JJTmpOT0ZoMDNjY2VQYl92MjVXR25rOFZGd2ZZcXJaUkpMWmNyMDRQNURvMnVpYV9XamdpcUgzTnRpVUE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "87fadbfcf1f0",
-      "title": "Will the ECB Raise Interest Rates Again in 2027?",
-      "source": "Morningstar",
-      "date": "2026-12-18T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
       "isNew": false
     },
     {
@@ -295,16 +305,6 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BV2R3ZXVfbWs5V09Qdmt1aG9lMXh6dTZhbWxjRl9udDZ2c2tHcE1sTHFPc0pNcHhQZE01RFNiai03UWFVcVV3ZG5hV0FXUDFQMlJsb1JXczU?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ece3d0d9fd9f",
-      "title": "European AAA CLOs",
-      "source": "UBS",
-      "date": "2026-12-15T00:23:17Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkR2MmhjZ2cySmRBdFlHdnRYSGtIWVFlYnNNbFBZVWtvSXJGQ094WV9NMk12VUZiREI0SC02aDJXeWluaE5yTmd3MVlQWXNyYzZEM0FlZFVMekRvT3dBWWpwNlp3dWJmMmoxb2ZtVHJxb0liRUtCUjhxc2NDdmx2M0RRWTd0UmZfQ2FFQWUzSzlTT2tLYVdMdEg5MlZCVlRPLW1ZdUhnaTdZZ0F1VDA1UDQ3bDBRRjBBVTJRQ1hWMA?oc=5",
       "isNew": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:22:50Z",
+  "updated": "2026-12-21T00:26:56Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,16 +7,6 @@
     "Structured Credit"
   ],
   "items": [
-    {
-      "id": "87fadbfcf1f0",
-      "title": "Will the ECB Raise Interest Rates Again in 2027?",
-      "source": "Morningstar",
-      "date": "2026-12-19T19:44:16Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
-      "isNew": false
-    },
     {
       "id": "01ffd724ad6a",
       "title": "Federal Court Finds No Occurrence For Delivery Of Sour Milk",
@@ -54,7 +44,7 @@
       "date": "2026-12-18T10:48:00Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTZzV3c3czExMjdORTV2VEhCOWdhbFJmQUtmNXBwMmNycW9rei1tdksyMzFseUl0c0xHMXVSNHJ5U1ZsQnJpTVI0aFl3Vy1waXVtbGt3ek5zVDl3MG9rWU5WQ3lCNHVBZEVieEdQUy1ncFdORk1MeTRfNmJnUU9RS1h1Rzk4ZWpIZ3J2YXVNdzhMakNzVV8yVWJQU2VDUHRIT2VZa2VGdw?oc=5",
       "isNew": false
     },
     {
@@ -65,6 +55,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EakFHemZWelM5NlZiTElYUGFTWUFuYkFTcmRmcDdCd3JJTmpOT0ZoMDNjY2VQYl92MjVXR25rOFZGd2ZZcXJaUkpMWmNyMDRQNURvMnVpYV9XamdpcUgzTnRpVUE?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "87fadbfcf1f0",
+      "title": "Will the ECB Raise Interest Rates Again in 2027?",
+      "source": "Morningstar",
+      "date": "2026-12-18T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
       "isNew": false
     },
     {
@@ -168,16 +168,6 @@
       "isNew": false
     },
     {
-      "id": "e42af90c8f25",
-      "title": "ECB Rate Decision: What to Expect on Dec. 17",
-      "source": "Morningstar",
-      "date": "2026-12-17T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
-      "isNew": false
-    },
-    {
       "id": "f9fcddedf275",
       "title": "AI\u2019s $1.5 Trillion Debt Boom Obscures Who Bears The Risk",
       "source": "Forbes",
@@ -210,7 +200,7 @@
     {
       "id": "f8bd140e4a8f",
       "title": "Japan\u2019s Private Credit Sector on Cusp of \u2018Tectonic\u2019 Shift",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-16T12:20:40Z",
       "topic": "Private Credit",
       "summary": "",
@@ -305,6 +295,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BV2R3ZXVfbWs5V09Qdmt1aG9lMXh6dTZhbWxjRl9udDZ2c2tHcE1sTHFPc0pNcHhQZE01RFNiai03UWFVcVV3ZG5hV0FXUDFQMlJsb1JXczU?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ece3d0d9fd9f",
+      "title": "European AAA CLOs",
+      "source": "UBS",
+      "date": "2026-12-15T00:23:17Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkR2MmhjZ2cySmRBdFlHdnRYSGtIWVFlYnNNbFBZVWtvSXJGQ094WV9NMk12VUZiREI0SC02aDJXeWluaE5yTmd3MVlQWXNyYzZEM0FlZFVMekRvT3dBWWpwNlp3dWJmMmoxb2ZtVHJxb0liRUtCUjhxc2NDdmx2M0RRWTd0UmZfQ2FFQWUzSzlTT2tLYVdMdEg5MlZCVlRPLW1ZdUhnaTdZZ0F1VDA1UDQ3bDBRRjBBVTJRQ1hWMA?oc=5",
       "isNew": false
     }
   ]

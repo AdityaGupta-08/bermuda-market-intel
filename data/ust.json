@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "prior_date": "2026-12-17",
+  "date": "2026-12-21",
+  "prior_date": "2026-12-18",
   "source": "US Treasury Daily Par Yield Curve",
   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
   "tenors": [
@@ -19,6 +19,20 @@
   ],
   "yields": [
     4.31,
+    4.45,
+    4.65,
+    4.76,
+    4.86,
+    4.86,
+    4.86,
+    4.93,
+    5.02,
+    5.23,
+    5.44,
+    5.41
+  ],
+  "prior_yields": [
+    4.31,
     4.42,
     4.61,
     4.74,
@@ -30,20 +44,6 @@
     5.195,
     5.41,
     5.37
-  ],
-  "prior_yields": [
-    4.31,
-    4.4,
-    4.6,
-    4.73,
-    4.81,
-    4.81,
-    4.82,
-    4.89,
-    4.99,
-    5.2,
-    5.41,
-    5.38
   ],
   "prior_1m_yields": [
     4.19,
@@ -90,5 +90,5 @@
     4.84
   ],
   "year_ago_date": "2025-12-22",
-  "_fetched": "2026-12-21T10:36:37.024272Z"
+  "_fetched": "2026-12-21T21:03:48.984963Z"
 }

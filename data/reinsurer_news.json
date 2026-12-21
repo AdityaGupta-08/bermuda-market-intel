@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:40:11Z",
+  "updated": "2026-12-21T21:07:16Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,14 +17,14 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "error": null
     },
     {
       "name": "Google News: Catalina",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: Fortitude Re",
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 3,
+      "count": 0,
       "error": null
     },
     {
@@ -113,6 +113,18 @@
   ],
   "items": [
     {
+      "id": "b8e9b0e5996f",
+      "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-21T18:38:14Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "38bad8d7dd82",
       "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5",
@@ -122,6 +134,18 @@
       "summary": "",
       "companies": [
         "Sagicor"
+      ]
+    },
+    {
+      "id": "4149ef50a335",
+      "title": "VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5",
+      "source": "GuruFocus",
+      "feed": "Google News: RGA",
+      "date": "2026-12-21T02:54:22Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -1775,54 +1799,6 @@
       "source": "The Globe and Mail",
       "feed": "Google News: RGA",
       "date": "2026-11-06T22:37:44Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "0cf69b819a96",
-      "title": "Reinsurance Group of America (RGA) Reports Strong Q3 2026 Results Amid Fair Valuation",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlBSTjBaSERwM1V0ZlB1VF9UUXlNWmtlazh6VnhyX2ZISzRUeExDQldpUXlrb0c2YUstZ2pzSXc1ZzNDaWUtbUp3d3Bqdlc1Y25OWkktbk9WT09qcGU3YTlOalFtZVIxV0hTUDExS3JRcWJzb0JzQ1hjeC05Yl9UT21NalZsWGIzZm5wSmxYWkc3clNWTTRCSGRyV3dUZmgwQ3hKU2xlRzc4blViV2hsNlRXSTRyQURyZ2xabWRqNA?oc=5",
-      "source": "GuruFocus",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T18:42:01Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "49fc1a6c644e",
-      "title": "Reinsurance Group of America, I (RGA) Q3 FY2026 earnings call transcript",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS1c5STB1ekJ0YnFCRUduNURiUW4tbFU3VlZabVFiRFY0QnRqbmxKN0JUYVJRckgzQnlyQkoxTjJvLWtobkRQNklXN3dYQlBTaGx5Q1RtWXk3TTJNWUtKMzRKWFRBckJsTkltNjloOGZhTmQxaC11T2ZOSENUUDJ6RTByd0tMbThJS1E?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T15:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "c3029bfe942b",
-      "title": "Reinsurance Group of America (RGA) Maintains Quarterly Dividend at $0.98 Amid Fair Valuation",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXJaRTc5ZmliXzlCUkhQTjBHb1p1dHZOYkFzSVBTUHZub3ZHMmNJN1hVNEtJdjdsTTJpLUdETVhQT1p2ejMwUldoVXRHc3RVbUVrSHA1TDJuOHMtd19fR05JeHdhWV82YUJ0cjNIZUtNRlVCajBTR1Zaa25iRy1qSkhYY0RtUUNTSEZsV3hDR1lHM0thbWpuaEpuRlJuVFhnOG5QTEhvWl91TUJVdHAwVzZLc3g4RXI4X3BaVHg0NE1XQ2NRYXc?oc=5",
-      "source": "GuruFocus",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T14:45:58Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "256fbb02bc81",
-      "title": "Reinsurance Group of America, Incorporated Q3 2026 Earnings Call Summary",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEQtd09nZGZyVzQ5S3JKbzRNYmtKUkd1OEpBVGUtcG9YUXd0RWRzQ1JzVm5mZVFDZzFEdHRRVGFkbFNkTGtscE1MR05qek9vQTRFMEE4MEpMajhIaTlmOERCQlF5VUxEQWdtS05OSEhLUmdjd2RELVlSbFBSRzJoLU1EbHpzWU95YmVCQU4yZlpWc1Fud3RRb2RqR01fdVNRRW9OREVwenkzUQ?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T13:30:00Z",
       "summary": "",
       "companies": [
         "RGA"

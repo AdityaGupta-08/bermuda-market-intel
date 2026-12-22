@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:18:04Z",
+  "updated": "2026-12-22T19:24:04Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,46 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "02879dfe5d1a",
+      "title": "Raising Private Credit From Life Insurers: North America Vs Europe",
+      "source": "Legal 500",
+      "date": "2026-12-22T15:38:52Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNm5JZkIzU185Y0htMzY2TU5ucHhuM0RSYTY3OV9BalctQVc3RzdKYUtWREdFMUUtV284b1NqLUZDb3VKUktGeG40ejZlbE9YNXVHRkk1OFFzdUREZ05zU3B1N2VVY2g4aGsxakVuc01QWHoxcjVkU2JrZThHbXdsZkp0MzNUcG9VM0xvZDZFNlVlSW56aHhXU3dQbFJEVDhtMDBJd18zdTh4UmhsbWRtbWJwYUYyUnFYai10bUxLN0JTQTdXTWRldzBqbDk4YTdtWnJGYQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c5cdabcde3fa",
+      "title": "Surrenderable Retail Annuities Meet Illiquid Private Credit Inside America's Life Insurers",
+      "source": "IndraStra Global",
+      "date": "2026-12-22T13:53:00Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aa2E3UnJCS2RnM0EtZV92VG8tTkVEZ3p1S183MUdpbzNDSUVDeTR3amxSOG43N0xLNk9wZDBpbVhRM1ptUksyeDFGM2hkdUdYUThuanJ3VjhheHRGbVg0R0xSajlvcHl2bFNjNGk3MkQ4QUlsRkhwR0QxY3JuNzg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "d0c9985bd418",
+      "title": "Surrenderable Retail Annuities Meet Illiquid Private Credit Inside America's Life Insurers",
+      "source": "IndraStra Global",
+      "date": "2026-12-22T13:53:00Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aa2E3UnJCS2RnM0EtZV92VG8tTkVEZ3p1S183MUdpbzNDSUVDeTR3amxSOG43N0xLNk9wZDBpbVhRM1ptUksyeDFGM2hkdUdYUThuanJ3VjhheHRGbVg0R0xSajlvcHl2bFNjNGk3MkQ4QUlsRkhwR0QxY3JuNzg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ce6a77e553bd",
+      "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
+      "source": "WSJ",
+      "date": "2026-12-22T10:39:58Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "isNew": false
+    },
     {
       "id": "e28985de51b7",
       "title": "Allianz\u2019s Wimmer Deepens Asset Management Push as Rivals Exit",
@@ -198,6 +238,16 @@
       "isNew": false
     },
     {
+      "id": "5e0c0a2c5b02",
+      "title": "Insurers pile into private credit as 84% plan bigger allocations: survey",
+      "source": "Benefits and Pensions Monitor",
+      "date": "2026-12-17T12:45:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2owdTgtdlZjT29aWGhQcTdQRWt6RjdXRDJncm1yOTEwX3htVnVjUXR6eUdnb0k4R0hSazJ4ZHNkYWtUYWZZd2h0aUwyWHVIMFVUOVFLYWZhZmtIRDg2bmdEc1NJQzRNYzh0TU83VWQtTDBmUnBKTkdCR3JFbEpjVmE5VTY0UGo2MU4tYVhfYXpDTTBjeFNzOXoyVi04YkFkWEhNR0V1RThMLVZINk9VWXVwWjJURUM2eW9sQU1qMk03RVRJb2lXM0NUNzhLNFdydV9pbFVtTnBnb1FJbkE?oc=5",
+      "isNew": false
+    },
+    {
       "id": "cc2b4ce87d4a",
       "title": "Washington Supreme Court Allows Insured To Maintain Procedural Bad Faith Action Against Insurer That Has No Duty To Defend, Settle, Or Indemnify",
       "source": "Legal 500",
@@ -218,6 +268,16 @@
       "isNew": false
     },
     {
+      "id": "5048ba120f2f",
+      "title": "Relief Without Reversal",
+      "source": "Morgan Stanley",
+      "date": "2026-12-17T05:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXRyeGZYdFJVcFlJeWoySFppS3hfU0lQU0FZbnBNck45Y2JRR2ItZGs1dWJQb0s3YVZRdWQ5WFFyUDk1eTV3UE1TeTZMQ3JVcWZZVFFfSW1YcVB4TUdrVmFBS2pLejRJMGlXZkYxTm9fQmlCWE84QmNmNzdzd2lSMUlxT3FraDR0eHY3aDdiYzczYTFSaWsxSjkxNW5PeS1sN2tWREdQOG9WVUpSanV6akVtRE1uQzNiR1JkdEhPVDRVR1RjNGM0?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f9fcddedf275",
       "title": "AI\u2019s $1.5 Trillion Debt Boom Obscures Who Bears The Risk",
       "source": "Forbes",
@@ -225,16 +285,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0YyZkk1ODZrOVVaN2haVXFtYkZmY3pfdG4yelFFRlBFN2dBejRQUEhPRUF0WWtPZ0I1akVxUDZsekdLTm1sZnNETG05SVFHU01ZVEJYTWFoWGd6aUUzd04tcC1vcDhXcS1NeTFMbmVRZXlQdmZqaERTSXJjYTlNVk0yZU5kSXBERlU0U29ZUFBaNVAyVnQ5RUg5aEhJYmpBOXVRcEk3TGFUNThNSmFHTGRkVGItQkllQ2F3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ce6a77e553bd",
-      "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
-      "source": "WSJ",
-      "date": "2026-12-16T21:26:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
       "isNew": false
     },
     {
@@ -255,56 +305,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDUtVHZRdmpEeENpTGRWRUV5T0JJbUYyMmhZTjhNUUtpWkZmRk50YUNfMVlZaVJfU3dLT2ViNDR6bjFsbV9xaURtazhQZ3N0UWNvVkI3N211ZWRLVEZVMVZQYTMwYkNzUEQ2VUFHTGNIalVscVMySXhsUjlxV2thTkh5eWdjZmx2eW5VUGI0YU4ya1IxaHhxU2tKUW1pbTZ6a2EzVXpTOW9xTDZxMWo4?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e48a1114cf14",
-      "title": "Get paid to wait: Why income matters again",
-      "source": "Invesco",
-      "date": "2026-12-16T10:56:30Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlBMaVZNZFY1cWxHSTM5LVpvTHJUODZIX1lxTEdZWGV3RDF5MkJOb0V4Z1lmcGw5SWowS0xQNlZRdGRpQTlSZE9XSmZpQ3Jaemx1UTdBakFMOEh1aE1HcVRaczlHYmZsbmpPMHVhdjU5U05mWU5udWNJWERJbkFCTjZwdEFOejJTTXRhMXh1ZjdwNzlmVEducGRR?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ba0ba19ef25b",
-      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
-      "source": "Reuters",
-      "date": "2026-12-16T10:10:35Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "08c2a51014ae",
-      "title": "An Uncompromising Insurer: What Is A Policyholder To Do? (Video)",
-      "source": "Legal 500",
-      "date": "2026-12-16T09:58:56Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT20tSmx3MUEzOEZPd0JaYnlDcEZjZ2xzeFRYQUxDZDZka3FsQkR5UGJiak5GWWVlY2hxcmcxbXAwenZuWGNyWGJQRW5sNVEtZHBuNnEtVUo0bU9XX0dGckZuN1RSNlpQME5TRzNQdk1HY2xvU1lyWnlnY1p0RDdreExKdjR0bWNuN1BOYnpaVGtKS0w3WGRjcE5fYzFJVm13ZFUwTFVzLWN2TnNKSmxjcms2eGFoOG9ieGVta21tYw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c07c07137665",
-      "title": "Zurich Insurance Group hires global head of real estate",
-      "source": "PEI PERE",
-      "date": "2026-12-16T08:00:03Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakU1TURvRUVkemJWSDR4Nzd6Q2w0ejVxTnRVT0VnRUhMc2J5VTBnX2NkYjEwcGNzZGpDTUhibG5pbG5oTTlvYkFOWGNWZ1pod0VsZm02WlRrRGZJWHk2RUdmYktDZ2FUaFAwcF9mUTYtUXRNaFNicnhMaVZYS0VlTzlBaFZYa2VTM3ByVndKS0tCeWx3X3huaDBQaTBxTjNmelgw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "2feedb114f97",
-      "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-      "source": "WSJ",
-      "date": "2026-12-15T21:09:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
       "isNew": false
     }
   ]

@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 32 items
-Generated Tue 22 Dec 2026, 06:18 AST
+Bermuda life & annuity watchlist — last 14 days — 33 items
+Generated Tue 22 Dec 2026, 15:24 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 91 items
+- ✅ **Google News (16 of 16 companies)** — 76 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -36,6 +36,7 @@ Generated Tue 22 Dec 2026, 06:18 AST
 
 - **2026-12-14** — Royal Gazette | Bermuda — [BZS reaps $100,000 Fortitude Re donation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5)
 - **2026-12-14** — Business Wire — [Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdy1qVUNCSHR2RE9GY21QbGJtSE1HMlFJV0N5Y2ZYV0E5WWZIdnZrbGlHd2t5T1VMSDdZQkxiSExJaHlERmhZLTNyMUtUeGRsb1FocTZudEMxbGkwNG1WNE1KdmQzNlBvTFhOSklWczE3Q2cyZWszcVo5NWotZHU5VHNGcmRXa2ozLUQ0VWFqX2gxQkR3dGZTTUFGbU5vWkpQaS1FeDdRdVZ0THU2RFcwOXJrcDJSX2JRdkRKYXJTelNtaXc4LVJaVXdIa2dqS2F2d1R6dlloeXJ5V0NrTlpMNWVadm5tQ183OHNj?oc=5)
+- **2026-12-14** — Bernews — [Fortitude Re Donates $100,000 To BZS](https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdmRDb1pPQkhzX3FkSjNSVldYZjdJVGxIRTBDOVA4blA4Ql9QVzE1akhNUmFkRUE4VGE5X09xN3Vya0NxUXMyazkyaWliZ2ZIUEVtdWFSV2VnVHNSZmdVTmMyX0o1M004UDUwQQ?oc=5)
 
 ## Prismic Re
 
@@ -51,6 +52,8 @@ Generated Tue 22 Dec 2026, 06:18 AST
 
 ## RGA
 
+- **2026-12-22** — TradingView — [Reinsurance Group of America, Incorporated Market Cap – NYSE:RGA](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5)
+- **2026-12-22** — Yahoo Finance — [Should Value Investors Buy Reinsurance Group of America (RGA) Stock?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQclZSMUM0SzdFanlWM3o0dGNlX0RUZzhpdTI2eURnUy0yZlVpRG9qbnB6cUt6a0RmdFMzblJ4N2trbHdhNVhOMEU2dzlobjIzY3V3MHBBWUhFSF9PVzV4eUJrU2hEWUtOdWRfeVJNOFVBc3YwVWZIU09Vdk5FOEUzZlBVMWhFSTlNaldrdmIzZWlNNGp3V1ptRFRNdWpUbnR1X3hhQg?oc=5)
 - **2026-12-20** — GuruFocus — [VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5)
 - **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
 - **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
@@ -61,8 +64,6 @@ Generated Tue 22 Dec 2026, 06:18 AST
 - **2026-12-15** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5)
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
-- **2026-12-11** — Seeking Alpha — [Reinsurance Group of America: Chance To Own A Specific And Critical Insurance Niche (RGA)](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnpKeS1CS3NlaXZIYlVBU216TlloX250RTVLYkFBdXJlSDE3cVZDU2ZPOHpwcnBuOEVlSnZtWV9EWnc4VU1TSlRZVXUwYnpKRGpNT1NBWWs2dEtySVRydlNmWlRHRVFGTk9RVU9Fb2R2aDVhRlY3bXBVd1RuX3V5bFMtU3VzQ3YtemY5UFA5SUZ5WFhQbkNjaXd2bVI5RVo2cFdRUEMwME1uQllna1lmS00wSUo0bC03Sjl3NGk1ZHo?oc=5)
-- **2026-12-11** — Yahoo Finance — [Here's Why Reinsurance Group (RGA) is Poised for a Turnaround After Losing 8.6% in 4 Weeks](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcG5RMnVFTEJDMUJMdUJKaTlSUDg3a3VzM2xaT0xSY3YtS240R0c1S2dmNTZjcGg3R1hZTmluZ2dneV9MYmZKNGV3ZlNqaVBNT3BLQnhzR2R0X2ZaQV9sOF9fYV9fR1d4VFZWci1SYnFKa3g1RFQxM1BLSE41ZWJUZG9YQ00zVmotNzdkTjdLV0lkMjZtZ2VjbjE2UXI?oc=5)
 
 ## Sagicor
 

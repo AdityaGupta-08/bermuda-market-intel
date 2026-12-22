@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:18:06Z",
+  "updated": "2026-12-22T19:24:06Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 52,
+      "count": 34,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 12,
+      "count": 14,
       "error": null
     },
     {
@@ -112,6 +112,30 @@
     }
   ],
   "items": [
+    {
+      "id": "1d9ea6588fc9",
+      "title": "Reinsurance Group of America, Incorporated Market Cap \u2013 NYSE:RGA",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5",
+      "source": "TradingView",
+      "feed": "Google News: RGA",
+      "date": "2026-12-22T16:35:30Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "502bb76b019e",
+      "title": "Should Value Investors Buy Reinsurance Group of America (RGA) Stock?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclZSMUM0SzdFanlWM3o0dGNlX0RUZzhpdTI2eURnUy0yZlVpRG9qbnB6cUt6a0RmdFMzblJ4N2trbHdhNVhOMEU2dzlobjIzY3V3MHBBWUhFSF9PVzV4eUJrU2hEWUtOdWRfeVJNOFVBc3YwVWZIU09Vdk5FOEUzZlBVMWhFSTlNaldrdmIzZWlNNGp3V1ptRFRNdWpUbnR1X3hhQg?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-22T13:40:04Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
     {
       "id": "b8e9b0e5996f",
       "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
@@ -653,6 +677,18 @@
       ]
     },
     {
+      "id": "c67d475ec297",
+      "title": "Athene Says Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T16:18:04Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "63d0ebfa67aa",
       "title": "Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdy1qVUNCSHR2RE9GY21QbGJtSE1HMlFJV0N5Y2ZYV0E5WWZIdnZrbGlHd2t5T1VMSDdZQkxiSExJaHlERmhZLTNyMUtUeGRsb1FocTZudEMxbGkwNG1WNE1KdmQzNlBvTFhOSklWczE3Q2cyZWszcVo5NWotZHU5VHNGcmRXa2ozLUQ0VWFqX2gxQkR3dGZTTUFGbU5vWkpQaS1FeDdRdVZ0THU2RFcwOXJrcDJSX2JRdkRKYXJTelNtaXc4LVJaVXdIa2dqS2F2d1R6dlloeXJ5V0NrTlpMNWVadm5tQ183OHNj?oc=5",
@@ -674,6 +710,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "1f05a7566d3a",
+      "title": "Fortitude Re Donates $100,000 To BZS",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdmRDb1pPQkhzX3FkSjNSVldYZjdJVGxIRTBDOVA4blA4Ql9QVzE1akhNUmFkRUE4VGE5X09xN3Vya0NxUXMyazkyaWliZ2ZIUEVtdWFSV2VnVHNSZmdVTmMyX0o1M004UDUwQQ?oc=5",
+      "source": "Bernews",
+      "feed": "Google News: Fortitude Re",
+      "date": "2026-12-14T14:40:42Z",
+      "summary": "",
+      "companies": [
+        "Fortitude Re"
       ]
     },
     {
@@ -763,8 +811,8 @@
     {
       "id": "5f446adc7658",
       "title": "Athene\u2019s online logins go offline for customers and financial professionals",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnpJdkQxR1Brb25EbElKYURhV3VjOXR5ck1LZHFreFNESnQxTjBKZzA5TGVfbWpFbDJLSjZ1a0YxV2NNZGtXcXM0RmplNlo1ZlRwakI5QklQU3ZIUkxzN19FZEVlUFNpZGFnUl9KSUJzRlZJMVNwNWJPVk90WmRnTjJ0T3Boelk5TFdmOGludHlUc0YtZmxnX3NkZXZKRlpaT0FBendhV0VyN1lOVnfSAbMBQVVfeXFMTlBBMHNFSE1iYkhjWmxkckZkYUJlNHZfSHR6eHdTVTB2VnlnMzFzUm10ZGlXcjExUU1DMnhYcU9QNVEtRmdRVXZKRnNpckFNMUpidHNJbmZXWTJWWGszRXFPbXRqY3A4MUxTR3BMbVdBcUwwb2FFX1ZQa2h2Z0NZbG5XY0pPQmVBcGI0b2FhYk53dVdtbnZ0NmpzQjg0WFdzOGotNm1vdjJnQWtXTmxHM3pqZnM?oc=5",
-      "source": "WHO13.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5",
+      "source": "Yahoo Finance",
       "feed": "Google News: Athene",
       "date": "2026-12-11T08:00:00Z",
       "summary": "",
@@ -1871,18 +1919,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-11-07T20:28:40Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "c758a026209d",
-      "title": "Reinsurance Group of America, Incorporated $RGA Stock Purchased by Sumitomo Mitsui Trust Group Inc.",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYUgtZ20xeXBxc2o4Um1Sa3lpcV9HcHVTQWRodkpVMFQ0RnB3aHV2N0dPU0NiZUM4TFV5cDdiOXE1NDctcUhIdmo3TlRXRGNsZGdCWGg0c3VmY25oNnpRTVdSVGRscEltM1pzellzdFBoVEpuaUpuRi00X3k0Z0NTX2YyUnROQzI5MkkyRmhIMjdBaUhudXZhWlZLSTR4VnhNckpveEdxTUNvN1U0Nm8tTk1la3I5T2U3VE5ZSU5lQjQtNmZEZ0FnS29qRWRCNk1FblNiRVBtNmZmMG1EYnJMZlpaOEw5NmxsLUhyZDFn?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-07T16:11:52Z",
       "summary": "",
       "companies": [
         "RGA"

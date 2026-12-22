@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:18:04Z",
+  "updated": "2026-12-22T19:24:04Z",
   "naic": [
     {
       "id": "4ac87ab9c68f",
@@ -516,6 +516,16 @@
       "isNew": true
     },
     {
+      "id": "aa21d4d78147",
+      "title": "Walkers Contributes To AIMA Guide On CIMA\u2019s New AML And Sanctions Rules",
+      "date": "2026-12-09",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnl6ZkZXbUQwZDFTS1lWMWltVTBDSmtkSEluNGFqQ2lXUGpEbTlLQXM5NmhsZUdxSE1zSnBNenZxYnA0Z3l1cUFYTF8wYTgxckJhdTBTU2xqT3RtQXJuamhNUlg0S1ZLOHlXSTl5SEpqaWt0b05yeUtLa29jTFdGOENzRzNYeFZKMk5raldIc0cyR1hLdE5nZEVZUTZWXzlMNmFyZ1NJeDA1S1BrM0F6UG9LcDhyNmtCTEdvNE5IckdvSkFZX1QyODZLSXJfQm5wUDRMYXh1bmhMcUU?oc=5",
+      "isNew": false
+    },
+    {
       "id": "b0b602a88b71",
       "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
       "date": "2026-12-03",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Cayman Compass",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWZjbnpQU052ZXFyRG5tUVYzYlJZVkVTQngyZU5wS2xfNlQyZU9nNDl6a0s5VUxvdnJXdFh6bzVHUHdpTDJZZ0o3d1N6akJYSkZsdVNtUlpvLVRTSVhKNGJsenhvVkhEUVFucnNKak1YS1NYZkM2dC0xeWNYUXpVTks3NEZNQQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "17bacf138aa1",
-      "title": "The Cayman Islands Makes Its Mark At The NAIC 2026 Summer National Meeting",
-      "date": "2026-10-02",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbk9SYWZydW5LQlZxSHFmam9XS3JuVll6MnNucWlDLXliYU1MblhtVHhiSDh0d3RuWkhzVGhCNi04ZkFwMl9iNUIwZmlBX3N5aWpCUkVzSGRGSEQxUlFXRUM2MkdRUmJNVGFRMVZMeVlKTkZzTDdJdGVRVndlcmxxdDc1UjYtRjN3VWh1cWFzNlVnSDllTmNMV0VOMTJLVWx2QTExbUJYaEViZFFscEZwVjRVU1hKQ29HeFdUVms2RFoybjY5Vng0aWdWbWJsSWpjdWhF?oc=5",
       "isNew": false
     }
   ]

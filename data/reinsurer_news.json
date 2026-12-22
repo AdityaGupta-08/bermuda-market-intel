@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:07:16Z",
+  "updated": "2026-12-22T02:43:33Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 33,
+      "count": 35,
       "error": null
     },
     {
@@ -1775,30 +1775,6 @@
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-11-07T05:12:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "595ebbf5114c",
-      "title": "Barclays Maintains Reinsurance Group of America(RGA.US) With Buy Rating, Raises Target Price to $301",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGt1QjJNUmRvQkY4ZWdCMk5pQms1Q0tmdzZxM2ZFLWJ5QXNXSFZLWVR5UW1XbVFNTS1sbC01MnhyLXNjWVI1WFpYS3c3alljYlpBTmt6dEFLLVMtZFg3S3JwRlBuc0JOZjMtQTlqQXk1WDdDSmMzMWd0Z0hsaXIxV1RtLWMzV2NNVC1nRXlmQ0FJS2xBOVRhOHpSRThnUEcyWEFKWjlXdVNuYVNCT2JST1dQaw?oc=5",
-      "source": "Moomoo",
-      "feed": "Google News: RGA",
-      "date": "2026-11-07T01:32:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "25ed5e7b3443",
-      "title": "Reinsurance Group (RGA) Q3 2026 Earnings Call Transcript",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmF4akFESXpXT0RiSm5ybkdqcG1pQmVVVmZ6WTR5MHlaYTVVNlhhZmVZOEszdGpNdGdmMHNFcjBoelczZEo3MXNYRTZjV0JLNW5DMlAyd3F6V0xGT3JMS010Y19TMWRzQ2xwZzVVdVRkYkxJSkxEdjBNT1dwN0MyZm1iR1RaYTdYSnNIdGMwWUdHMVBYVTdkME5jMFdPQ2twQUY4emk1a0FxUC13UWlhSTVoV0VpTjNPN2loLWpfcndOZGpDMzZsRi10YjN6UQ?oc=5",
-      "source": "The Globe and Mail",
-      "feed": "Google News: RGA",
-      "date": "2026-11-06T22:37:44Z",
       "summary": "",
       "companies": [
         "RGA"

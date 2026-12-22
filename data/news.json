@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:43:31Z",
+  "updated": "2026-12-22T10:18:04Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "e28985de51b7",
+      "title": "Allianz\u2019s Wimmer Deepens Asset Management Push as Rivals Exit",
+      "source": "Bloomberg.com",
+      "date": "2026-12-22T05:45:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1BENmJQWWlSSzhHbENGUi0zc0xZZmhyWkFfWnp6eHFsS2ZkX3h0WTkwRkFaQ0Y5dk50cXd3WUQyYVhGT0R3VDVMbVRrdUlmcWVKVFFTYVBIaEhWR2dtVWpxLXhEZUF5dmFJRVQ1amtoUDgwTmNraTRkSzZnMjFOUmFHV1NYZVY4cHJPazg3LVNSU18x?oc=5",
+      "isNew": false
+    },
     {
       "id": "f2c8f12ba956",
       "title": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
@@ -23,6 +33,16 @@
       "source": "DLA Piper",
       "date": "2026-12-19T06:46:57Z",
       "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFhvNG10YWMtbWhzRFBPQUMxWV94NXY5OVpCM090SlMydVNqNnZ5eHpMTlNuTGtqU0dQbVltRU1XSFl0RkVMVUozNzBTYlRIZ3Z0V2N3aFlnWG8xT2JhOUhFeUhPXzZMRkdOemItblBHMHMwbU0wNjYweG1nMEV4NGEzR21qbEVQeXdfRFBtV1FpTFdfU0RvRTQzakJNbjZC?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "a963f604449a",
+      "title": "NAIC 2026 year-in-review and 2027 preview: CLOs, ABS, and fund-linked investments",
+      "source": "DLA Piper",
+      "date": "2026-12-19T06:46:57Z",
+      "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFhvNG10YWMtbWhzRFBPQUMxWV94NXY5OVpCM090SlMydVNqNnZ5eHpMTlNuTGtqU0dQbVltRU1XSFl0RkVMVUozNzBTYlRIZ3Z0V2N3aFlnWG8xT2JhOUhFeUhPXzZMRkdOemItblBHMHMwbU0wNjYweG1nMEV4NGEzR21qbEVQeXdfRFBtV1FpTFdfU0RvRTQzakJNbjZC?oc=5",
       "isNew": false
@@ -48,6 +68,16 @@
       "isNew": false
     },
     {
+      "id": "baa3352d0e64",
+      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
+      "source": "www.stonex.com",
+      "date": "2026-12-18T17:08:17Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQllkYldHb0pzcktBMWNmOUxFTE1QTFZmZlk4SVNQQ0kwT0JNWVh4OUk1UFpxUGpZNGdkX083MF9iNWttcFdFZ3MwTUdrMTZHWm94MXlmVkFUOXJZdWx1ZjNjRXdqcVo0YWFwWWtFeXl3RHlDWG1iU24yOEdTNVlQUEFZTFQ0SXBnVUVGTmNHUVlNdmlPZ3hVRmJoR3Rfemt5SER6d3llNHhvb3c?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f80c775fdef4",
       "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
       "source": "Substack",
@@ -55,16 +85,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "baa3352d0e64",
-      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
-      "source": "www.stonex.com",
-      "date": "2026-12-18T10:48:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
       "isNew": false
     },
     {
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "c3429d90655b",
-      "title": "Managers put rated feeders in the spotlight",
-      "source": "Private Funds CFO",
-      "date": "2026-12-15T18:04:01Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXBNVjEydG0wMDh3bnBrNVh0NFFZQXBUYlhoQkN5WUdBM3I2cUZFMGZSVUJRbGREd1czNmllN2hzQ0N1aUp5WnlVaUVBejJQN0VYTVB5SUdmS3lpUTRiZ1Q4T2ItRFlxNDI2S05wV0w3WHVXQ2psc3lYeTBkN2xHWWVn?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "066d4c365362",
-      "title": "Profit-starved CLO managers experiment with new deal structures",
-      "source": "Asset Securitization Report",
-      "date": "2026-12-15T15:15:25Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0JyZWJjWHF1cDZINW5FR3lxU3FjNEJJd21qMGJHTUVHNTJFT2VyTmRuWDVXWGxPdnRsanpBSTBiZElDaHJVejNTeFhVM0xJS1U5TnU1MkFNT09wdW5vRk1WR2N1LURxTHZtUFVHNGtXVGxReGxoc2ZrUHJQYnlzSWpMdzI1WG5LeURNLWRzZjRFaXkxS21qVGlMNzQydWNYMFhyWWdaYXFINlZxTmwwS2hEb1l2Vnc?oc=5",
       "isNew": false
     }
   ]

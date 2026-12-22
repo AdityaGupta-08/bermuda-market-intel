@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:43:33Z",
+  "updated": "2026-12-22T10:18:06Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 35,
+      "count": 52,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
@@ -146,6 +146,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "0873a5e24b23",
+      "title": "Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: Athene",
+      "date": "2026-12-18T21:00:02Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -209,6 +221,18 @@
       ]
     },
     {
+      "id": "e7b1d18e247d",
+      "title": "AI cyberattacks hit Allstate, MetLife And Athene, disrupting insurance operations",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnkzaWdEQnptZktaTDBHelpiZHdxN3kxbC1OQ0xRV2NJdTBHZGNhMHRKTkpabktKUmNmOW9pcDZIVlJiWmZmNmhzaEJMTWhCUFNuaTBvSHV4RS1BX0NyUDBGOGZLUGwtTE9abm5NRmJ3cW54eGQ0cEd3aFpHblZTUUktZ0llMF9aVmFUbWU5UTdqcDZmWTdIVUZaSm9PazM4dGkyRUdOWWE1dWU3aHFPWG5aOVY5YUJBWkR1WnlkWmQ?oc=5",
+      "source": "https://internationalfinance.com/",
+      "feed": "Google News: Athene",
+      "date": "2026-12-17T17:20:08Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "b7be5a0947ad",
       "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5",
@@ -227,6 +251,18 @@
       "source": "plansponsor",
       "feed": "Google News: Athene",
       "date": "2026-12-16T23:15:58Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "145b1fb684bf",
+      "title": "'Substantial number' of customers hit in cyberattack, Athene says",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekpZTlhrck5XekVPM3pjY0JqOF9Nbl9NZUZ5dHVWeFFmUl9KZXphQmQxdnVNX2Y0blV3d3RjT09zX0hkWFBpM0VzSmlkaHFKNEJLQXlOZlF1cGc5a1BkamJKQnNfcEFyVGxWd2dPbEtTRmh5cHZWakVyWnFjMktLSzFYWVZEWUJVdEp6NkM1OUhWSDN2UnFZU2lneHpNYlNuZUt1bFl0MlFTbUJTalo3LV9oT2tEemRKVC02aGZ5azZxSFY4SGpYNXZB?oc=5",
+      "source": "The Des Moines Register",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T20:27:00Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -263,6 +299,18 @@
       "source": "Gridinsoft",
       "feed": "Google News: Athene",
       "date": "2026-12-16T18:10:25Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "27d2d89f2959",
+      "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1AzVlg5VEZiSVJEelJFX0ljQVdRLXdRVnZ4VjRPdTlGb1JFV3BscER2Q01ud0xEN2lvYmE5UVJOa3kydFkwLUxVNWU3SjgzSWZESDFnS1pLZ1BpdWx0TTlyYkxYdk10TU56QlRxS1JndXJQYm1EWlNfSGVLWVhQZFEtVmdJRlpBLWlxdXRJX0RxZEcwVGNFSVh2Wmc5Zw?oc=5",
+      "source": "Cybersecurity Dive",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T17:54:29Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -341,6 +389,18 @@
       ]
     },
     {
+      "id": "07ca4c0daa95",
+      "title": "Athene is operational following cybersecurity incident",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWdKWG9zTDRydi05OVpwbWNJMTdtWmN2NF9rcVg1bXQzZXR3SGR6b0JxVWl1Z1ptNnlXU0dDYnVza1FFa0xUN3lRNW1YZjdsTlRLX212UnlEbVJKSVpzT0NPMGo5R0xjSjBtZXVQRDJRNnRmNloyV3NkeEVkcXd6V1JsSjRqd1hKR2k1ZG00Yw?oc=5",
+      "source": "Business Record",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T22:14:44Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "faff07af9878",
       "title": "Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here\u2019s How to Protect Your Accounts",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5",
@@ -389,6 +449,18 @@
       ]
     },
     {
+      "id": "da40c2b5b813",
+      "title": "Apollo's Athene Hit by Massive Data Breach Months After Michael Burry Warned of Its AI Bets Through Retirement Business",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3BYeThDWUlPb2dYRkVibjkxQlREbmdZZE9pbHVSTXN6aEpYVkZSRmgwbFpsQU1sVTlnR0NzX1Q3RFBnR3hKeTlQVnpkNjdKekpSbEEtcS1zN1JyQ0ZVSkNDUVNCY3RsX1l5M1NmS0FNdnVfbEJ0U29neXo5cVJSeXdPQWM0UkFTSEg5bDFKOXh0YUE?oc=5",
+      "source": "International Business Times UK",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T12:26:19Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "1afa5ded1043",
       "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5",
@@ -398,6 +470,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "d24e77869f2f",
+      "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9odnRSWkxkOHUyNjJ2eE9NMG4wdzZUbFE2WEZuQVFhQ1doRlBpanl5Y3Q1SDBZbXNjNVcxaTcyMF9TUUp6Z3ltSlNoamZhakZQOFE2eHlKaGE0cVFhZFdxUms3eWU0VWRnRXI1dUdNR0RtTWs?oc=5",
+      "source": "Claims Journal",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T06:00:10Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -461,6 +545,18 @@
       ]
     },
     {
+      "id": "057e5c9d5512",
+      "title": "Athene reports data exposure after unauthorized access",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXpEdUNkVlU2Nnc5ejJxdnc0ZzJjS0swdk9JbUpGQzJEb3BJN1NYN1dZU3hPWm51SVhtNl9vN0ZaVTBLS0hFaGhZS1Jmd05UOVdjOXBoRjZPQkpxTXRBMThpZGtBNHlOODNmMy1JRGJFZXRoU0gtSVZMSEZkSUxnYWNXWFJXX3ZNbENMNkpNWjI5UQ?oc=5",
+      "source": "Briefs Finance",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T21:16:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "abe2e113a4eb",
       "title": "Apollo-owned Athene discloses cyberattack that exposed personal data",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5",
@@ -479,6 +575,18 @@
       "source": "Reuters",
       "feed": "Google News: Athene",
       "date": "2026-12-14T21:03:56Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "26ce78963046",
+      "title": "Athene (Apollo Global Management) Data Breach",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenVWb08wNkxoclNoQm9NSUl4R3dEejRYSThDQW1WbkdTLXU4OW9takNGdlR5dXFua25xOVZYMEpjOXFPeXJIYkRSZlNGQ01LeWl0X3lnck1PZUdFUWhKcXFRVVhib2JEOWk2cmc3U3F5WDBiR1pUbGY1TFlZd1ZxT3hLUQ?oc=5",
+      "source": "Federman & Sherwood",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T20:46:02Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -521,24 +629,24 @@
       ]
     },
     {
-      "id": "49c3356e148e",
-      "title": "Apollo\u2019s Athene Data Breach Exposes \u201cSubstantial\u201d Number of Individuals as Hackers Hit Another Financial Giant",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXpVbk50VlhfRDBJYV9yQUczeWNXaFEtUzY1Vk91ckplME05ZU03OEVWeXVwSGlQam8wZUFhTE1EbmNGOUVzRC1TbnBTU01lSUtDYWZBVmhrZGdHdXVnc1hjNDhXV2EzS20taTB2U0lQMDkycFZtQTY4RmljcVZBeGg5X1NPNXRqS0ZWT3NMOHNtTGpGeHJNTjFHaFZBd1pqWUJiemMtVkdFYm9MSDI5dmhZaWk1TmdkSjc0Wm1aMkcybmhDUWdLOXFR?oc=5",
-      "source": "USA Herald",
+      "id": "77d1c4f8830c",
+      "title": "Local insurance company Athene takes systems offline due to 'unauthorized activity'",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcEtud2dHQ1Y2NGRsUlBITld4SlZlaG1PMWJuREt3MExab3ZFMUJEbUlib3dVcXI3dlV4N2ZrdkRmNkRFY0dYZi03TUJLYU54eElBcXRDQmtNd05uVXRfZm9aVmEwOWZYT1hJd1pScHpKT0s1THZqTWgybVFadGQ0SFpYdUo5THVUMk5nOTdyay1qblRtXzBHQmFSaG1EeFg1ZDR2dUtnMmtCWk1fdG11cUFpU0ZoN3NrdldBN0hheEd5N0ZLVnFhaVNJakFINmNKeE96Y252cm1MdDg5aHBoTXBKV2hDeUJRMDFHSVVNbW5UbVp6?oc=5",
+      "source": "weareiowa.com",
       "feed": "Google News: Athene",
-      "date": "2026-12-14T17:25:03Z",
+      "date": "2026-12-14T17:44:00Z",
       "summary": "",
       "companies": [
         "Athene"
       ]
     },
     {
-      "id": "d24e77869f2f",
-      "title": "Athene Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg.com",
+      "id": "49c3356e148e",
+      "title": "Apollo\u2019s Athene Data Breach Exposes \u201cSubstantial\u201d Number of Individuals as Hackers Hit Another Financial Giant",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXpVbk50VlhfRDBJYV9yQUczeWNXaFEtUzY1Vk91ckplME05ZU03OEVWeXVwSGlQam8wZUFhTE1EbmNGOUVzRC1TbnBTU01lSUtDYWZBVmhrZGdHdXVnc1hjNDhXV2EzS20taTB2U0lQMDkycFZtQTY4RmljcVZBeGg5X1NPNXRqS0ZWT3NMOHNtTGpGeHJNTjFHaFZBd1pqWUJiemMtVkdFYm9MSDI5dmhZaWk1TmdkSjc0Wm1aMkcybmhDUWdLOXFR?oc=5",
+      "source": "USA Herald",
       "feed": "Google News: Athene",
-      "date": "2026-12-14T16:18:04Z",
+      "date": "2026-12-14T17:25:03Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -569,6 +677,18 @@
       ]
     },
     {
+      "id": "86d51e7f8785",
+      "title": "Apollo Global\u2019s Athene Says Customer Data Accessed in Hack",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblgzYWNENU5nWDI3Ykh3b2hFbDhkQzlsTmVleF9QcEI5bFhKaklpV2xiRTRzU2IxQ0xoY2RjSktUa3FlUHVBX0pPRGt3cnRkX09ZeDBGYTRLOGVvcmpJOXBvQWw3Z00tUEhpUmppTi05UkRLNXdjeUg2NUpueTMtQUpCWWY5ejVadVU4TGthNVZ2YzFJZnlTcmxn?oc=5",
+      "source": "WSJ",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "d66472ea089a",
       "title": "Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5",
@@ -578,6 +698,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "9d3466ff176f",
+      "title": "Athene Logins Go Dark in West Des Moines, Days After Principal Financial Hack",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWIwdHRYTnVBRGYxTFBFdHB5c3h6X0M2c3l0TWNzQm43Nk0tbUNKUnpERTU3dDM0RTNQcEhITEVfb0ktNGs4eVJ2WmwwcVBsWGI5QlFRSkNvbVZQZlRmeDI5U2R2a1VENG9FaVlJaXU4VTJ5QjV1ck1SaUZoSk5TNjhZdXItQjFObzFnNUFGb1UxWUNnaXprQjEyYUxDR0Z1T25mN2JGb0VMZw?oc=5",
+      "source": "Hoodline",
+      "feed": "Google News: Athene",
+      "date": "2026-12-12T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -631,8 +763,8 @@
     {
       "id": "5f446adc7658",
       "title": "Athene\u2019s online logins go offline for customers and financial professionals",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdi1BNUl6Yk91UFd2NGtSM29NbnV4YU8xOTdSQXplSk1UeEROak5mTS1GdjhZMVlmU0g4U212LU5McjItRkRkdndwbG9taDlMMFNCX1IySlpGbWV0MnpQSnRuOGw3RHAtY1ZJQ3NpWjM4TVYycEoybWVKSW9hbDhKLUZha0NnNjFrYmVTcGpkYlYxbEJvUlFIdjZmcmhKT2drSnpfNUh3?oc=5",
-      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnpJdkQxR1Brb25EbElKYURhV3VjOXR5ck1LZHFreFNESnQxTjBKZzA5TGVfbWpFbDJLSjZ1a0YxV2NNZGtXcXM0RmplNlo1ZlRwakI5QklQU3ZIUkxzN19FZEVlUFNpZGFnUl9KSUJzRlZJMVNwNWJPVk90WmRnTjJ0T3Boelk5TFdmOGludHlUc0YtZmxnX3NkZXZKRlpaT0FBendhV0VyN1lOVnfSAbMBQVVfeXFMTlBBMHNFSE1iYkhjWmxkckZkYUJlNHZfSHR6eHdTVTB2VnlnMzFzUm10ZGlXcjExUU1DMnhYcU9QNVEtRmdRVXZKRnNpckFNMUpidHNJbmZXWTJWWGszRXFPbXRqY3A4MUxTR3BMbVdBcUwwb2FFX1ZQa2h2Z0NZbG5XY0pPQmVBcGI0b2FhYk53dVdtbnZ0NmpzQjg0WFdzOGotNm1vdjJnQWtXTmxHM3pqZnM?oc=5",
+      "source": "WHO13.com",
       "feed": "Google News: Athene",
       "date": "2026-12-11T08:00:00Z",
       "summary": "",
@@ -653,18 +785,6 @@
       ]
     },
     {
-      "id": "d38dc63b9732",
-      "title": "Athene\u2019s Dangerous Bet on Apollo\u2019s AMAPS",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iaFBiMS1HRS1wQzJwU0Qwdkdwb1p4ZVlZNXV4QkVTNkpxSjBHX1FUczVDSkRaN2VLNS1MOFJXWUEwbnBPMFhURGFDM3dnRzRnMmMtRV9jc3NOcjVZVmJpNDczc0hqRkpSVWhuNkFhRWtFamZzQ3c?oc=5",
-      "source": "Substack",
-      "feed": "Google News: Athene",
-      "date": "2026-12-10T20:53:17Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "00c472b7d819",
       "title": "Reinsurance Group of America (RGA) Stock Is Down 4.5% Today in Broad Market Selloff",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmxCa2hnajIzeTJOUHZWcmZvdkFMNXVMZmoyYjkwSDJRWHRBWGluUU5Ub1NjeHBzcjkwRUg5QnNJOVB6bFF1OW95bklLaGJ3XzlUX3R4T0llcDJDMFpoNXdtaElpdnJtQ0lRMTBPdkVfU2c1d05xR2FGR1U1eVh0Q3hTZlRwdnNRNHhza0NrZVBSX3UxWTRIWjVwdldkek12NnBaUDRPV1FmUkNJaWZsdTNiWTFCSXFIdUE?oc=5",
@@ -674,6 +794,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "d38dc63b9732",
+      "title": "Athene\u2019s Dangerous Bet on Apollo\u2019s AMAPS",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iaFBiMS1HRS1wQzJwU0Qwdkdwb1p4ZVlZNXV4QkVTNkpxSjBHX1FUczVDSkRaN2VLNS1MOFJXWUEwbnBPMFhURGFDM3dnRzRnMmMtRV9jc3NOcjVZVmJpNDczc0hqRkpSVWhuNkFhRWtFamZzQ3c?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-10T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -1751,30 +1883,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-11-07T16:11:52Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "8579da0def88",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Seasonal returns chart",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2clFSQVdRR21oSmVLb2lwT1JZNV9KOHYtZWZUSlJTckpmMTBqa3JfSmQwSmlRaUJORjBQMmRhcUhXS0lpWXZNR2d2OGNLc20wQ1hHWUx3VXFiN3dUR2UyNg?oc=5",
-      "source": "Yahoo Finance Australia",
-      "feed": "Google News: RGA",
-      "date": "2026-11-07T07:08:35Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "39178b70e70e",
-      "title": "Reinsurance Group of America Inc (RGA) Q3 2026 Earnings Call Highlights: Strong ROE and $736 ...",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjRUenZWYzJObkJfM1E2bGVLczJQMkN6Qm5IakdsVm9jcU5RVC1MYWdGUU9pQ1E4ZWdiX2ZIWi15Q3RGVXhLZkRiRmkzVUljNTQ2Tk5FVnhBekhyWjM5c09McFhyQml3TjdKLWpjSEoyR19KTDVITmtORTFaa1BGSlg2M0ZVLU44M0RlNkFTVUtTTXhCQmE3dUx1LUU1bkE?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-07T05:12:00Z",
       "summary": "",
       "companies": [
         "RGA"

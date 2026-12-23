@@ -19,9 +19,9 @@
     null,
     2.9669,
     null,
+    3.0899,
     null,
     null,
-    3.4774,
     null,
     null
   ],
@@ -30,9 +30,9 @@
     null,
     2.9468,
     null,
+    3.0664,
     null,
     null,
-    3.4586,
     null,
     null
   ],
@@ -41,9 +41,9 @@
     null,
     3.0378,
     null,
+    3.1653,
     null,
     null,
-    3.5208,
     null,
     null
   ],
@@ -53,9 +53,9 @@
     null,
     3.2803,
     null,
+    3.3964,
     null,
     null,
-    3.6994,
     null,
     null
   ],
@@ -65,13 +65,13 @@
     null,
     2.2312,
     null,
+    2.6824,
     null,
     null,
-    3.2782,
     null,
     null
   ],
   "year_ago_date": "2025-12-23",
   "note": "EUR AAA govt curve proxy. Actual EIOPA RFR includes UFR extrapolation.",
-  "_fetched": "2026-12-23T01:26:57.859727Z"
+  "_fetched": "2026-12-23T10:03:17.943484Z"
 }

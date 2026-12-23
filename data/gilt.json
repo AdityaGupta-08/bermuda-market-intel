@@ -15,15 +15,15 @@
     "30Y"
   ],
   "yields": [
-    4.3225,
-    4.6667,
-    4.6878,
-    4.6881,
-    4.8433,
-    5.0404,
-    5.3243,
-    5.514,
-    5.571
+    4.33,
+    4.68,
+    4.7,
+    4.69,
+    4.85,
+    5.05,
+    5.285,
+    5.52,
+    5.57
   ],
   "prior_yields": [
     4.33,
@@ -37,15 +37,15 @@
     5.56
   ],
   "prior_1m_yields": [
-    4.588,
-    4.891,
-    4.906,
-    4.908,
-    5.043,
-    5.202,
+    4.573,
+    4.87,
+    4.878,
+    4.866,
+    5.022,
+    5.198,
     null,
-    5.623,
-    5.673
+    5.614,
+    5.654
   ],
   "prior_1m_date": "",
   "prior_3m_yields": [
@@ -61,15 +61,15 @@
   ],
   "prior_3m_date": "2026-09-23",
   "year_ago_yields": [
-    3.769,
-    3.738,
-    3.802,
-    3.979,
-    4.121,
-    4.511,
+    3.636,
+    3.726,
+    3.785,
+    3.969,
+    4.117,
+    4.509,
     null,
-    5.145,
-    5.253
+    5.147,
+    5.224
   ],
   "year_ago_date": "",
   "derived": {
@@ -78,9 +78,11 @@
     "prior_3m": "own history",
     "year_ago": "TE year delta reconstruction"
   },
-  "interpolated": [],
+  "interpolated": [
+    "15Y"
+  ],
   "cached": [],
   "held": {},
   "note": "Official BoE daily archive first; then market scrapes; then local history / cache.",
-  "_fetched": "2026-12-23T01:24:53.090190Z"
+  "_fetched": "2026-12-23T10:01:18.029774Z"
 }

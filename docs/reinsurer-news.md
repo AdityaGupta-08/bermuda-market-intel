@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 33 items
-Generated Tue 22 Dec 2026, 21:28 AST
+Bermuda life & annuity watchlist — last 14 days — 35 items
+Generated Wed 23 Dec 2026, 06:04 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 74 items
+- ✅ **Google News (16 of 16 companies)** — 70 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -38,6 +38,11 @@ Generated Tue 22 Dec 2026, 21:28 AST
 - **2026-12-14** — Business Wire — [Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdy1qVUNCSHR2RE9GY21QbGJtSE1HMlFJV0N5Y2ZYV0E5WWZIdnZrbGlHd2t5T1VMSDdZQkxiSExJaHlERmhZLTNyMUtUeGRsb1FocTZudEMxbGkwNG1WNE1KdmQzNlBvTFhOSklWczE3Q2cyZWszcVo5NWotZHU5VHNGcmRXa2ozLUQ0VWFqX2gxQkR3dGZTTUFGbU5vWkpQaS1FeDdRdVZ0THU2RFcwOXJrcDJSX2JRdkRKYXJTelNtaXc4LVJaVXdIa2dqS2F2d1R6dlloeXJ5V0NrTlpMNWVadm5tQ183OHNj?oc=5)
 - **2026-12-14** — Bernews — [Fortitude Re Donates $100,000 To BZS](https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdmRDb1pPQkhzX3FkSjNSVldYZjdJVGxIRTBDOVA4blA4Ql9QVzE1akhNUmFkRUE4VGE5X09xN3Vya0NxUXMyazkyaWliZ2ZIUEVtdWFSV2VnVHNSZmdVTmMyX0o1M004UDUwQQ?oc=5)
 
+## Monument Re
+
+- **2026-12-23** — Reinsurance News — [Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5)
+- **2026-12-23** — Business Wire — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5)
+
 ## Prismic Re
 
 - **2026-12-10** — Yahoo Finance — [AM Best Affirms Credit Ratings of Prismic Life Reinsurance, Ltd. and Prismic Life Reinsurance International, Ltd.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEtMWFRtc3JHVU5WU2VGZG5DM3BpZnEyb3BDLU04SEhDQk41cWlJRVlieU44WnF2Qk56bkNES090Q3JhTFNSeDRvU2lTREk2RnNTMnBuZV9qaG9sa1pIalVLd2xNalFnUENUSUIzSmpwVHJyRWRpQ2VFZXVqSnJ0S3UtemtZYXpUVV9MRmtwQ1I2ZEZfZUE?oc=5)
@@ -58,10 +63,10 @@ Generated Tue 22 Dec 2026, 21:28 AST
 - **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
 - **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 - **2026-12-17** — TradingView — [Can RGA's Investment Portfolio Sustain Earnings Momentum?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5)
+- **2026-12-16** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxOSFBPcHhMQ2Y1dFZXZFRZaGRKMEZFdWVfS3d2anVOaTZoWU1rNnJjUjRGN19XU1pkMGloZVQtQXJrcWVlTWx4bzYxVVNoUVdOblRmRGRuU282bjAyTExmX2gzUHIwWHNSc1F3UFZEbnJKakFWOWhMaEY1YTJxTG5oR09CSkdINmN1cURkQTc?oc=5)
 - **2026-12-16** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-16** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Raised to "Buy (B+)" at Weiss Ratings](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5)
 - **2026-12-16** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) options chain](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWNSbGlxY2dzYkVTUjQ3aEdHYkVUeDkyZWM4LWZCXzZDMFdMcG1NbTlLckNYZ1I3b0lqbkc0MlNEWVFOZlZnMDVVLTduSXJ2SlItVzJhU29JTGF6U18xUTkxVTZVclpFcWNFalF1M1hpU0ZFaXlVVGN4ZXhuT0cwc0loQkhZSkFyRmE3MkN6amU?oc=5)
-- **2026-12-15** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5)
 - **2026-12-12** — Seeking Alpha — [Reinsurance Group of America: Cheap On Paper, Less Attractive In Practice (Rating Downgrade)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2NRQ29Eejh0d3E5RXJhVkRkOFlUZ25OaXhNcVR5RVNmb2czcHJ1d1JlM2NaQzQyVnNTTGRUMnNKOFNWVDhlWEUwLUFwNzZvMTN3UGdEanhfTjlqTkcwMVpIa0NKdHh2TENucGdmLWZJMURfb1A0QVJiRDY2dVd4bDhQa29UVWtUaWpzaE1Ta0pTQ0NUZUxUaDdSLXh2WVJab3V6M1c4SzBBV0JwS0I4VUl3?oc=5)
 - **2026-12-11** — GuruFocus — [Is Reinsurance Group of America Inc (RGA) a Bargain After 3.2% Drop? GF Value Says Undervalued](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnNrRzhYTDZXUHhGc0FwbkpnaDhPaGpBYy05UjJrTlYxTE5nNmJQUnJRMnRPMDJzS3RHYmFXaGkyT05GSnVhYS16TGFRUzdEWjRKVExPdGpOOXVwQS1sQm8xWERUaEZsZmx4YmEwWXhtVHpwVFUzak5ZMEdUM2czbkRXTlg5MEdVQ21DNm8tMDVpQ2RmbDZHZkxWdVB0a1hWVC1oWWNTV1VpekhUWkUwZDFSMzZKdFI2UVRCRkFPaFd3UDlKZ040?oc=5)
 
@@ -69,7 +74,7 @@ Generated Tue 22 Dec 2026, 21:28 AST
 
 - **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
 
-_No news in the window: Resolution Re, Monument Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
+_No news in the window: Resolution Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:28:17Z",
+  "updated": "2026-12-23T10:04:32Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "3d0c970a0284",
+      "title": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards",
+      "source": "Insurance Journal",
+      "date": "2026-12-23T06:07:41Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3UDZfQW5QMXpWTE1GZDRENlN4VkNlNHZ2MEhzdUNkZ0dGekhzZzBsQVRDemlWdkpiWGd3RlItRkR6TktBcURfbzRYTmlGQWdXMk1xbEs0ZkF3aXV1WUtWZXB6ZWM0OTFNanR0WEZPd2cyamZBS0hBZmwwb3Rjdw?oc=5",
+      "isNew": false
+    },
     {
       "id": "02879dfe5d1a",
       "title": "Raising Private Credit From Life Insurers: North America Vs Europe",
@@ -118,16 +128,6 @@
       "isNew": false
     },
     {
-      "id": "baa3352d0e64",
-      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
-      "source": "www.stonex.com",
-      "date": "2026-12-18T17:08:17Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQllkYldHb0pzcktBMWNmOUxFTE1QTFZmZlk4SVNQQ0kwT0JNWVh4OUk1UFpxUGpZNGdkX083MF9iNWttcFdFZ3MwTUdrMTZHWm94MXlmVkFUOXJZdWx1ZjNjRXdqcVo0YWFwWWtFeXl3RHlDWG1iU24yOEdTNVlQUEFZTFQ0SXBnVUVGTmNHUVlNdmlPZ3hVRmJoR3Rfemt5SER6d3llNHhvb3c?oc=5",
-      "isNew": false
-    },
-    {
       "id": "f80c775fdef4",
       "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
       "source": "Substack",
@@ -135,6 +135,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "baa3352d0e64",
+      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
+      "source": "www.stonex.com",
+      "date": "2026-12-18T13:59:34Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTZzV3c3czExMjdORTV2VEhCOWdhbFJmQUtmNXBwMmNycW9rei1tdksyMzFseUl0c0xHMXVSNHJ5U1ZsQnJpTVI0aFl3Vy1waXVtbGt3ek5zVDl3MG9rWU5WQ3lCNHVBZEVieEdQUy1ncFdORk1MeTRfNmJnUU9RS1h1Rzk4ZWpIZ3J2YXVNdzhMakNzVV8yVWJQU2VDUHRIT2VZa2VGdw?oc=5",
       "isNew": false
     },
     {
@@ -154,7 +164,17 @@
       "date": "2026-12-18T08:00:00Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3g5TmNlQVRXU2luUFdjU0YzdjZsUGVSY3QwWGowYTBXS0treEVsU2VMZlhMRHcxdTZPOEZnYkRkNi1FZjFSMXBKb0hVOFBwLXBNNmNLX0J0ZXE4TlJzX284ZVhHcmNCUFl2a1NRbkZHNjBJM2pKZ0xOQ3BudWRYTGdGdkl3ZXlZVkprWnN3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "9782e184fd39",
+      "title": "Weiss Asset Management LP Makes New $481,000 Investment in Sweetgreen, Inc. $SG",
+      "source": "InsuranceNewsNet",
+      "date": "2026-12-18T07:08:10Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDAwSnpvcDlTeHFGUV9oRGhFMXNKcTNRS2Jxc0JDSkxKakk1STFOeW5MTVJrOUxPRVZpWUVNMXRfMUNEQjRPZUlNZjhpV2FvcVlWLVlnenZMMFVwbEN1bTVFeDd2WF9lWHEyWWZHSWVnZnJMQjduNHZhR3RZazhVbnhEN01xUktuVTRRVXp0MlVMMWFJUEhGdzI2NHR1WW9BS096NkpiWFdYYkJfQ0xUazF3?oc=5",
       "isNew": false
     },
     {
@@ -278,33 +298,13 @@
       "isNew": false
     },
     {
-      "id": "5048ba120f2f",
-      "title": "Relief Without Reversal",
-      "source": "Morgan Stanley",
-      "date": "2026-12-17T05:00:00Z",
-      "topic": "Rates & Macro",
+      "id": "2888339f9f28",
+      "title": "Teachers Insurance and Annuity Association of America/TIAA-CREF Investment Management, LLC/Nuveen Asset Management, LLC Report 1.11% Prologis Interest",
+      "source": "The Globe and Mail",
+      "date": "2026-12-17T07:53:58Z",
+      "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXRyeGZYdFJVcFlJeWoySFppS3hfU0lQU0FZbnBNck45Y2JRR2ItZGs1dWJQb0s3YVZRdWQ5WFFyUDk1eTV3UE1TeTZMQ3JVcWZZVFFfSW1YcVB4TUdrVmFBS2pLejRJMGlXZkYxTm9fQmlCWE84QmNmNzdzd2lSMUlxT3FraDR0eHY3aDdiYzczYTFSaWsxSjkxNW5PeS1sN2tWREdQOG9WVUpSanV6akVtRE1uQzNiR1JkdEhPVDRVR1RjNGM0?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f9fcddedf275",
-      "title": "AI\u2019s $1.5 Trillion Debt Boom Obscures Who Bears The Risk",
-      "source": "Forbes",
-      "date": "2026-12-17T00:23:24Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0YyZkk1ODZrOVVaN2haVXFtYkZmY3pfdG4yelFFRlBFN2dBejRQUEhPRUF0WWtPZ0I1akVxUDZsekdLTm1sZnNETG05SVFHU01ZVEJYTWFoWGd6aUUzd04tcC1vcDhXcS1NeTFMbmVRZXlQdmZqaERTSXJjYTlNVk0yZU5kSXBERlU0U29ZUFBaNVAyVnQ5RUg5aEhJYmpBOXVRcEk3TGFUNThNSmFHTGRkVGItQkllQ2F3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "2b42f5f68d66",
-      "title": "Insurer Loses on Attempt to Recoup Defense Costs",
-      "source": "Legal 500",
-      "date": "2026-12-16T17:30:19Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXdUZVZlenZzajBGTGNTeVkxT1FGMm5GaG5IUVNUMFd5YXdVaWV5enpfVHQyWW15U2ctSFI1alBKV0MtdDRfZ1ZlbnQ3ejJIaFNzcjNDQTdfRUdYczV4amhzNmphWnhjLXg4Z0JpWHBVdWxQYllEaGJnYjFqYWZEY1pGQjhJd3VwSS1CeWRqVHY5WUNFM0FIQjBULWZsSExmQjk4WVpVTUMyNHZtZGZV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN2FrZjMwS2hSY192NG9DRXN4cGtJMWwtRm1tOHJpejU3X0JRdkdjV19UbHIzbkd2aDZxQXZoV252SjNDbnRXbFQ5Mlh1cTBOenB1d1hUVmJ6SlFPcklOM1p6alE0cHZwY25WcDNhSVBoN0ZMYXdjZ3JBVlVFZkdBNEIxMWlHSUtsSFdPcWZFdkpzWVk1SDNFMUFFSjVtWW4wNlM2RjVyRzlMVnNlR1QzRlZqdVFic0FzVVg5UFVVMzdfQ25HbXZsZWtEczlpYWVyR3Zzd2k1SkkybVA4WnFNSUx5T3hSVHhCZUhNLTZXM1dXOEdKakFyeF9VVFZhaWY4TVNFcjFWVG5LdmhhWjdBZEhEelVtVDRXNjNMeWFZLTNBd3AtaGwxZnF3UUVjYmk3WjljRm84UW9QcnBhbE9UQkROcUxHUTg4SXVfWg?oc=5",
       "isNew": false
     }
   ]

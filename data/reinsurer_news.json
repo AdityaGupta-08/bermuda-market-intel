@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:28:20Z",
+  "updated": "2026-12-23T10:04:35Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 33,
+      "count": 29,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -112,6 +112,30 @@
     }
   ],
   "items": [
+    {
+      "id": "4a88b0007401",
+      "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
+      "source": "Reinsurance News",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T10:01:00Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
+    {
+      "id": "6b8bb3542320",
+      "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5",
+      "source": "Business Wire",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T09:15:00Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
     {
       "id": "1d9ea6588fc9",
       "title": "Reinsurance Group of America, Incorporated Market Cap \u2013 NYSE:RGA",
@@ -278,6 +302,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "1afa5ded1043",
+      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWxOSFBPcHhMQ2Y1dFZXZFRZaGRKMEZFdWVfS3d2anVOaTZoWU1rNnJjUjRGN19XU1pkMGloZVQtQXJrcWVlTWx4bzYxVVNoUVdOblRmRGRuU282bjAyTExmX2gzUHIwWHNSc1F3UFZEbnJKakFWOWhMaEY1YTJxTG5oR09CSkdINmN1cURkQTc?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: RGA",
+      "date": "2026-12-16T23:05:23Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -482,18 +518,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "1afa5ded1043",
-      "title": "Reinsurance Group of America, I (RGA) Stock Forecasts",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3B0eEswbjNrc0w5aTNRNFYxMlBMNDdLNHUzbkxFazR0OW83ZHFUZW9yYmRfLXk4RFZzRDN1c3RidzUtNHlsV3VJS0I3emd2WW9FYk9QamNHVVVPeDdrUHFlU2lmUTVZUDlUVHAzR3NqMjJ5cXhzbzdoNlZMVHIybXhLNkJCTnhGaXQ3b3k5WQ?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-12-15T07:59:26Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -1895,18 +1919,6 @@
       "source": "The Globe and Mail",
       "feed": "Google News: RGA",
       "date": "2026-11-08T13:40:07Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "6917ae3a5363",
-      "title": "Is Earnings Beat Altering The Investment Case For Reinsurance Group Of America Stock (RGA)?",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmQwRktQelNseGFLZUlkdFNaajdkeWFZcHAxNHFEUGlhWFVzVVZaN2tCcktoN09xUFN4SEtrY1N1aXpic19TM2dCM0V3d2pZMV9MZ3Q3OTJUWkZyc3RtOFdkc1JpZjJkQVJiX0FTQVVFZzY0MmlKLXVKZjhnaUdQeDRNMlE4aUNhVUhaNHBEZi13UW1XcDFJZm0yQlVnNnlRenFCSVBR?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-08T06:12:00Z",
       "summary": "",
       "companies": [
         "RGA"

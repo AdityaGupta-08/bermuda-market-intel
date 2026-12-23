@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:04:35Z",
+  "updated": "2026-12-23T19:03:15Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 3,
+      "count": 6,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -113,12 +113,36 @@
   ],
   "items": [
     {
-      "id": "4a88b0007401",
-      "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
-      "source": "Reinsurance News",
+      "id": "0a674cd7d768",
+      "title": "Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4zSVExdDUteTg5RUdyYnhOZWxwUnl2ODV3UEJ5SnI3VDdJeVljNDA4TVdfTW0yem9yZmpiLWtoNVloSDhfV2Y5bGtQVlpUcmp0bWpZc0k1WVZkY24wM1N1bkc0RHVNUE9CQUdUZ2ZBV2F5eXE2OUU5anlzdUMxOFlKWE5SWkFEX2taVV9LZ0taS0ZzejhiSTRjMmJIdUVZZXNCMERFZk4?oc=5",
+      "source": "Money Talks News",
+      "feed": "Google News: Athene",
+      "date": "2026-12-23T13:30:47Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "9e1f6acb2d38",
+      "title": "Sixth Street seals majority stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1U5cWRzMDhpOW1DaWgzOUI2bGtsSjFjUmFTZUkwN0N2czdRQVMxdFZkSF85WWtobVJzNEk3ZWljOGtHR1NaNkxoejFnaXJ2eTNVNEs1aTNuSWU1dURnZjlqb3RVSmd0VmRzck1SS2w0REtya1h4OVlJTjJqWFRJTE84dGtid2ZhdVZTT28xT3MwX0hORlBxZGd0c29hYWM?oc=5",
+      "source": "Alternative Credit Investor",
       "feed": "Google News: Monument Re",
-      "date": "2026-12-23T10:01:00Z",
+      "date": "2026-12-23T12:30:30Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
+    {
+      "id": "e4999e7d3670",
+      "title": "Sixth Street completes acquisition of majority stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhb0dqV1J3SWloR01oeEQwTzFmc19SNWZVbzlKcC1IdmNnSDE1dk1vVlhSMk5GNFVqSW4zU1V6Ym0wQTU5Mk5SbXV5Z2hHQm9fVEpwa0pVZHg5cmNUQnljX2FkamxCMnN4THdYQUh6TUdvbVZZT1hYYV83X0Y5N1I1d1duQ1hjYnRkT3BqZFVVTF9wWVJ5cVZpNmhWOWxSUXQ0OGYxbktKNUZuWnotX2VqNng?oc=5",
+      "source": "The Insurer",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T11:23:55Z",
       "summary": "",
       "companies": [
         "Monument Re"
@@ -127,10 +151,22 @@
     {
       "id": "6b8bb3542320",
       "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5",
-      "source": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5",
+      "source": "Sixth Street",
       "feed": "Google News: Monument Re",
-      "date": "2026-12-23T09:15:00Z",
+      "date": "2026-12-23T10:44:30Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
+    {
+      "id": "4a88b0007401",
+      "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
+      "source": "Reinsurance News",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T10:01:47Z",
       "summary": "",
       "companies": [
         "Monument Re"
@@ -461,18 +497,6 @@
       ]
     },
     {
-      "id": "faff07af9878",
-      "title": "Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here\u2019s How to Protect Your Accounts",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5",
-      "source": "All About Cookies",
-      "feed": "Google News: Athene",
-      "date": "2026-12-15T20:44:47Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "66aa930b146a",
       "title": "Apollo Disclosed $1.38 Billion in Equity Awards as Athene Detected Hack",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eGFSempncnRZZFEtMkhacXQ3V2dHT2NXUWhXQ096cWNsM01Jb3V1YVV3VktIcGFwTFMzN1ZYVWtWSC1VRWRLNEdtbTBIWFdVRG1VdWZTbEo?oc=5",
@@ -515,6 +539,18 @@
       "source": "International Business Times UK",
       "feed": "Google News: Athene",
       "date": "2026-12-15T12:26:19Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "faff07af9878",
+      "title": "Athene Hack Leaves 1.2 Million Retirement Savers Exposed. Here\u2019s How to Protect Your Accounts",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQTZHaU1lRVJybVdWeGYxVXFlVGw1aXZVRHdfamNSaF9sc2FVeXAyLXYwTnM0eFlTWl8wTFZ5Yk1MV2tXUUZ6OG84UFAtOEFfVlphazd6Y2gtMlVxa1NZMEpLbENGaEIxS3ExWldvcFNmdU1k?oc=5",
+      "source": "All About Cookies",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T08:00:00Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -665,18 +701,6 @@
       ]
     },
     {
-      "id": "e027bfa3d188",
-      "title": "Athene Data Breach: What the Annuity Company Disclosed",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
-      "source": "openclassactions.com",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T18:05:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "77d1c4f8830c",
       "title": "Local insurance company Athene takes systems offline due to 'unauthorized activity'",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcEtud2dHQ1Y2NGRsUlBITld4SlZlaG1PMWJuREt3MExab3ZFMUJEbUlib3dVcXI3dlV4N2ZrdkRmNkRFY0dYZi03TUJLYU54eElBcXRDQmtNd05uVXRfZm9aVmEwOWZYT1hJd1pScHpKT0s1THZqTWgybVFadGQ0SFpYdUo5THVUMk5nOTdyay1qblRtXzBHQmFSaG1EeFg1ZDR2dUtnMmtCWk1fdG11cUFpU0ZoN3NrdldBN0hheEd5N0ZLVnFhaVNJakFINmNKeE96Y252cm1MdDg5aHBoTXBKV2hDeUJRMDFHSVVNbW5UbVp6?oc=5",
@@ -695,18 +719,6 @@
       "source": "USA Herald",
       "feed": "Google News: Athene",
       "date": "2026-12-14T17:25:03Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "c67d475ec297",
-      "title": "Athene Says Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg.com",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T16:18:04Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -746,6 +758,30 @@
       "summary": "",
       "companies": [
         "Fortitude Re"
+      ]
+    },
+    {
+      "id": "c67d475ec297",
+      "title": "Athene Says Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
+      "source": "Bloomberg",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "e027bfa3d188",
+      "title": "Athene Data Breach: What the Annuity Company Disclosed",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
+      "source": "openclassactions.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -1907,18 +1943,6 @@
       "source": "Simply Wall St",
       "feed": "Google News: RGA",
       "date": "2026-11-09T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "01c279ecfc7e",
-      "title": "Barclays Keeps Their Buy Rating on Reinsurance Group (RGA)",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXItbFMtLUFDcWZtbE9hWkFheWJibG02Zjg2bVhiVld3QVhjSWFicEpITVptTXZtTzNvUEs0TktRQ3NkRWN4R1RvNDcwdnJreGJ1bkhGMnVZQWF4cDZhZGRwYnU4UEdHeDRKaDE5anE1M3p3UHA1OTRBYUJNVTNFZXNzSkpIUEtmUkxITi1ibU5iLUNnVURIb1lCMVd2ZjlaN2NFaUo1bm5qdjhBbk1ib2ZUWkhEMnN0cXlfZXVLMUVHbXlnbVdubmVIa0tTbmlKNW1z?oc=5",
-      "source": "The Globe and Mail",
-      "feed": "Google News: RGA",
-      "date": "2026-11-08T13:40:07Z",
       "summary": "",
       "companies": [
         "RGA"

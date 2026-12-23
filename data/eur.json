@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "prior_date": "2026-12-18",
+  "date": "2026-12-22",
+  "prior_date": "2026-12-21",
   "source": "ECB SDW (EUR AAA Govt \u2014 EIOPA proxy)",
   "url": "https://data.ecb.europa.eu/",
   "tenors": [
@@ -15,63 +15,63 @@
     "30Y"
   ],
   "yields": [
-    null,
-    null,
-    2.9669,
-    null,
-    3.0899,
+    2.9689,
+    3.0003,
     null,
     null,
     null,
-    null
+    null,
+    3.5022,
+    null,
+    3.665
   ],
   "prior_yields": [
-    null,
-    null,
-    2.9468,
-    null,
-    3.0664,
+    2.958,
+    2.9809,
     null,
     null,
     null,
-    null
+    null,
+    3.4774,
+    null,
+    3.6432
   ],
   "prior_1m_yields": [
-    null,
-    null,
-    3.0378,
-    null,
-    3.1653,
+    2.9422,
+    3.0271,
     null,
     null,
     null,
-    null
+    null,
+    3.5208,
+    null,
+    3.6155
   ],
   "prior_1m_date": "2026-11-23",
   "prior_3m_yields": [
-    null,
-    null,
-    3.2803,
-    null,
-    3.3964,
+    3.0217,
+    3.2183,
     null,
     null,
     null,
-    null
+    null,
+    3.6994,
+    null,
+    3.7627
   ],
   "prior_3m_date": "2026-09-23",
   "year_ago_yields": [
-    null,
-    null,
-    2.2312,
-    null,
-    2.6824,
+    2.0215,
+    2.1201,
     null,
     null,
     null,
-    null
+    null,
+    3.2782,
+    null,
+    3.4868
   ],
   "year_ago_date": "2025-12-23",
   "note": "EUR AAA govt curve proxy. Actual EIOPA RFR includes UFR extrapolation.",
-  "_fetched": "2026-12-23T10:03:17.943484Z"
+  "_fetched": "2026-12-23T19:01:44.282404Z"
 }

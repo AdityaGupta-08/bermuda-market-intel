@@ -1,16 +1,17 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 35 items
-Generated Wed 23 Dec 2026, 06:04 AST
+Bermuda life & annuity watchlist — last 14 days — 37 items
+Generated Wed 23 Dec 2026, 15:03 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 70 items
+- ✅ **Google News (16 of 16 companies)** — 71 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
 
+- **2026-12-23** — Money Talks News — [Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4zSVExdDUteTg5RUdyYnhOZWxwUnl2ODV3UEJ5SnI3VDdJeVljNDA4TVdfTW0yem9yZmpiLWtoNVloSDhfV2Y5bGtQVlpUcmp0bWpZc0k1WVZkY24wM1N1bkc0RHVNUE9CQUdUZ2ZBV2F5eXE2OUU5anlzdUMxOFlKWE5SWkFEX2taVV9LZ0taS0ZzejhiSTRjMmJIdUVZZXNCMERFZk4?oc=5)
 - **2026-12-21** — Substack — [AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5)
 - **2026-12-18** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5)
 - **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
@@ -22,7 +23,6 @@ Generated Wed 23 Dec 2026, 06:04 AST
 - **2026-12-16** — Gridinsoft — [Athene Reports Likely Access to Personal Data](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5)
 - **2026-12-16** — Cybersecurity Dive — [Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1AzVlg5VEZiSVJEelJFX0ljQVdRLXdRVnZ4VjRPdTlGb1JFV3BscER2Q01ud0xEN2lvYmE5UVJOa3kydFkwLUxVNWU3SjgzSWZESDFnS1pLZ1BpdWx0TTlyYkxYdk10TU56QlRxS1JndXJQYm1EWlNfSGVLWVhQZFEtVmdJRlpBLWlxdXRJX0RxZEcwVGNFSVh2Wmc5Zw?oc=5)
 - **2026-12-16** — 2-Spyware — [MetLife, Athene and Allstate disclose cyber incidents](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2FtY1JjUW9COHZ5b0JIZXFWZXVmOEpxUjJBZ2x1OWtVZDVhbFRLMGJsUVBhaGtGQjlEUzBDVnkzVWs1TnNnSFR5R2ZZeWZaQXZGZGdReWpQY0VqMVVfdXp6c3hNN2Q0Z2JlbWVNdUl2cG85cXl3Qm9Yc3VUZFlocmhISkplTmZtZ00wTGxkS1VOdw?oc=5)
-- **2026-12-16** — SecurityWeek — [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5)
 
 ## Global Atlantic
 
@@ -40,8 +40,10 @@ Generated Wed 23 Dec 2026, 06:04 AST
 
 ## Monument Re
 
+- **2026-12-23** — Alternative Credit Investor — [Sixth Street seals majority stake in Monument Re](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1U5cWRzMDhpOW1DaWgzOUI2bGtsSjFjUmFTZUkwN0N2czdRQVMxdFZkSF85WWtobVJzNEk3ZWljOGtHR1NaNkxoejFnaXJ2eTNVNEs1aTNuSWU1dURnZjlqb3RVSmd0VmRzck1SS2w0REtya1h4OVlJTjJqWFRJTE84dGtid2ZhdVZTT28xT3MwX0hORlBxZGd0c29hYWM?oc=5)
+- **2026-12-23** — The Insurer — [Sixth Street completes acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhb0dqV1J3SWloR01oeEQwTzFmc19SNWZVbzlKcC1IdmNnSDE1dk1vVlhSMk5GNFVqSW4zU1V6Ym0wQTU5Mk5SbXV5Z2hHQm9fVEpwa0pVZHg5cmNUQnljX2FkamxCMnN4THdYQUh6TUdvbVZZT1hYYV83X0Y5N1I1d1duQ1hjYnRkT3BqZFVVTF9wWVJ5cVZpNmhWOWxSUXQ0OGYxbktKNUZuWnotX2VqNng?oc=5)
+- **2026-12-23** — Sixth Street — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5)
 - **2026-12-23** — Reinsurance News — [Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5)
-- **2026-12-23** — Business Wire — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5)
 
 ## Prismic Re
 

@@ -17,10 +17,10 @@
   "yields": [
     null,
     null,
+    2.9669,
     null,
     null,
     null,
-    3.2558,
     3.4774,
     null,
     null
@@ -28,10 +28,10 @@
   "prior_yields": [
     null,
     null,
+    2.9468,
     null,
     null,
     null,
-    3.2354,
     3.4586,
     null,
     null
@@ -39,10 +39,10 @@
   "prior_1m_yields": [
     null,
     null,
+    3.0378,
     null,
     null,
     null,
-    3.3209,
     3.5208,
     null,
     null
@@ -51,27 +51,27 @@
   "prior_3m_yields": [
     null,
     null,
+    3.2803,
     null,
     null,
     null,
-    3.4527,
-    3.649,
+    3.6994,
     null,
     null
   ],
-  "prior_3m_date": "2026-09-22",
+  "prior_3m_date": "2026-09-23",
   "year_ago_yields": [
     null,
     null,
+    2.2312,
     null,
     null,
     null,
-    2.9967,
-    3.3207,
+    3.2782,
     null,
     null
   ],
-  "year_ago_date": "2025-12-22",
+  "year_ago_date": "2025-12-23",
   "note": "EUR AAA govt curve proxy. Actual EIOPA RFR includes UFR extrapolation.",
-  "_fetched": "2026-12-22T19:22:35.864443Z"
+  "_fetched": "2026-12-23T01:26:57.859727Z"
 }

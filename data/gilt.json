@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "prior_date": "2026-12-21",
+  "date": "2026-12-23",
+  "prior_date": "2026-12-22",
   "source": "Investing.com / TradingEconomics / FRED / cache",
   "url": "https://www.investing.com/rates-bonds/uk-government-bonds",
   "tenors": [
@@ -15,6 +15,17 @@
     "30Y"
   ],
   "yields": [
+    4.3225,
+    4.6667,
+    4.6878,
+    4.6881,
+    4.8433,
+    5.0404,
+    5.3243,
+    5.514,
+    5.571
+  ],
+  "prior_yields": [
     4.33,
     4.67,
     4.68,
@@ -25,51 +36,40 @@
     5.51,
     5.56
   ],
-  "prior_yields": [
-    4.33,
-    4.68,
-    4.67,
-    4.67,
-    4.83,
-    5.03,
-    5.27,
-    5.51,
-    5.56
-  ],
   "prior_1m_yields": [
-    4.598,
+    4.588,
     4.891,
-    4.896,
-    4.898,
+    4.906,
+    4.908,
     5.043,
-    5.201,
+    5.202,
     null,
     5.623,
-    5.662
+    5.673
   ],
   "prior_1m_date": "",
   "prior_3m_yields": [
-    4.55,
-    4.65,
-    4.8,
-    4.83,
-    5.02,
-    5.21,
-    5.44,
-    5.67,
-    5.72
+    4.57,
+    4.68,
+    4.81,
+    4.84,
+    5.04,
+    5.2,
+    5.45,
+    5.7,
+    5.75
   ],
-  "prior_3m_date": "2026-09-22",
+  "prior_3m_date": "2026-09-23",
   "year_ago_yields": [
-    3.779,
+    3.769,
     3.738,
-    3.792,
-    3.969,
+    3.802,
+    3.979,
     4.121,
-    4.51,
+    4.511,
     null,
     5.145,
-    5.243
+    5.253
   ],
   "year_ago_date": "",
   "derived": {
@@ -78,11 +78,9 @@
     "prior_3m": "own history",
     "year_ago": "TE year delta reconstruction"
   },
-  "interpolated": [
-    "15Y"
-  ],
+  "interpolated": [],
   "cached": [],
   "held": {},
   "note": "Official BoE daily archive first; then market scrapes; then local history / cache.",
-  "_fetched": "2026-12-22T19:20:27.337755Z"
+  "_fetched": "2026-12-23T01:24:53.090190Z"
 }

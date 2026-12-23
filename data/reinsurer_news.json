@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:24:06Z",
+  "updated": "2026-12-23T01:28:20Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -718,7 +718,7 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdmRDb1pPQkhzX3FkSjNSVldYZjdJVGxIRTBDOVA4blA4Ql9QVzE1akhNUmFkRUE4VGE5X09xN3Vya0NxUXMyazkyaWliZ2ZIUEVtdWFSV2VnVHNSZmdVTmMyX0o1M004UDUwQQ?oc=5",
       "source": "Bernews",
       "feed": "Google News: Fortitude Re",
-      "date": "2026-12-14T14:40:42Z",
+      "date": "2026-12-14T08:00:00Z",
       "summary": "",
       "companies": [
         "Fortitude Re"
@@ -1907,18 +1907,6 @@
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
       "date": "2026-11-08T06:12:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "4d5ef74d0806",
-      "title": "What Reinsurance Group of America (RGA) Said on Its Q3 Earnings Call",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGlpQi1OMFA5SkpzRHVycV9RODI2MnRkTVFlZ1ZlbFZULWZGT1ROdnZRTnNDUF9la3Azcm5qOUExSExmMHNrZk9abUlLTEhtZDZKNXBIWFk5dlk5WFp4LWVROUx1eldZZVhXYnlqUVNxT0ZPRGV4ZXVUNFhyNVAxQnVhTXBweDJmbGxaZ3Vialpfa1N6d3FCY1ZkMUt5X2JXRmRiZjJkSkcxanppMEpiemZGcVMyeWlRSnFfYllCcU40VTBlYmljSVRWYw?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-07T20:28:40Z",
       "summary": "",
       "companies": [
         "RGA"

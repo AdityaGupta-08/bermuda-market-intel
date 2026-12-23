@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 33 items
-Generated Tue 22 Dec 2026, 15:24 AST
+Generated Tue 22 Dec 2026, 21:28 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 76 items
+- ✅ **Google News (16 of 16 companies)** — 74 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 

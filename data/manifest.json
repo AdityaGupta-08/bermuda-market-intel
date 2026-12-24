@@ -3,7 +3,7 @@
     "ust": "ok",
     "jgb": "ok",
     "gilt": "ok",
-    "eur": "ok",
+    "eur": "error: RuntimeError: ECB: no tenor returned data",
     "india": "ok",
     "credit": "ok",
     "cds": "partial: sovereign cache (2026-11-26)",
@@ -11,8 +11,8 @@
     "bma_rates": "stale: latest workbook 2026-03-31, expected 2026-09-30",
     "commodities": "ok",
     "inflation": "stale: carried forward jp",
-    "myga": "ok"
+    "myga": "stale: no quotes parsed (HTTP 403)"
   },
-  "run": "2026-12-24T10:26:17.759472Z",
-  "_fetched": "2026-12-24T10:26:25.090625Z"
+  "run": "2026-12-24T18:48:26.764381Z",
+  "_fetched": "2026-12-24T18:48:34.023839Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:31:06Z",
+  "updated": "2026-12-24T10:26:37Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 29,
+      "count": 27,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 8,
+      "error": null
     },
     {
       "name": "Google News: Prismic Re",
@@ -64,20 +64,20 @@
     },
     {
       "name": "Google News: RGA",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 13,
+      "error": null
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2,
+      "error": null
     },
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 6,
+      "count": 2,
       "error": null
     },
     {
@@ -88,9 +88,9 @@
     },
     {
       "name": "Google News: Talcott",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "name": "Google News: Venerable",
@@ -100,9 +100,9 @@
     },
     {
       "name": "Google News: Wilton Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 3,
+      "error": null
     },
     {
       "name": "Reinsurance News",
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "3a766db1b597",
+      "title": "Sixth Street completes Monument Re acquisition",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0twanlvdmRkTlFOUXpBem5HVlllazhqU3UyeVRxUTZ6aG82WXlaVFUyQWE5RGpPRmZGaEZRS0dvTE5iY2lwS0dRdl82czgzZTJLWTR1ejdJUUVMQlJMUjFXckh5eE43UE9LYUFxTGIycUU0RWdnUWxJdlJzZ1JVTE1ob2hfdnBJckVSdURSbzZCNktGb3lqbWdJZnhfNDZINkI0cVl1T0F5VlJ5Tm85aEt4TXg?oc=5",
+      "source": "Royal Gazette | Bermuda",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T19:30:00Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
     {
       "id": "0a674cd7d768",
       "title": "Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts",
@@ -221,6 +233,18 @@
       ]
     },
     {
+      "id": "38bad8d7dd82",
+      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5",
+      "source": "kalkine.ca",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-21T10:03:00Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
+    {
       "id": "4149ef50a335",
       "title": "VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5",
@@ -242,18 +266,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "38bad8d7dd82",
-      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of Senior Notes",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0dLdlBrelh0SkFjUDBWUENhT1VpNkxUWmRRNkxfWXNtcnU3Zjd0b05aejJiRkp2SHI5RzNFNGJRTVBiMUhOS2g4dmtmdnF5MEN3NUNXcmVtUzNlaVpTdkRPYklUSDEwNUFfUHBmVHJCV05tWWRfV052RDl0MDFKZW5GRnRXLWJNb0xySjJrZWE2TUFDQ1J6UzFaS3pKWGc?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: Sagicor",
-      "date": "2026-12-18T19:25:12Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     },
     {
@@ -347,6 +359,18 @@
       "source": "TradingView",
       "feed": "Google News: RGA",
       "date": "2026-12-17T14:40:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "45e633d561dd",
+      "title": "TD Cowen Maintains Reinsurance Group of America(RGA.US) With Hold Rating, Raises Target Price to $255",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdm11UXQ0VkRSQmRfdWdudUo0SUxWcmxDTVM2Uy1ZMVdvd3RnYVVxZU01WTNTUC16cVB1RWtuTmk3MjhzeU42eGdEUnNXRkZIUC1kWTdGR1BYZV93dW1LSTVJQUd5bFFDMEVGR3V0UFE2T1Jfb2JtdExINUh5YjdJbmpvemxNaDVCd0dKOUlLUVNXVmltY0RzSFp2VGozZWJBNU5nblNiUVREczQ?oc=5",
+      "source": "Moomoo",
+      "feed": "Google News: RGA",
+      "date": "2026-12-17T12:33:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1943,30 +1967,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-11-10T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "9a001d915dec",
-      "title": "Reinsurance Group of America (NYSE:RGA) Stock Price Expected to Rise, Piper Sandler Analyst Says",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX3RTUlNXVVdVVkpjdnNoemM0VkplVEJmcnNXa2tYMndtMUp2cVYzcVI5d2UzLWwwRjFRMHRLUVJtSlR0X0RmV3diTHJaNkt0UE5rOGtCZ0NvQ0JzR0NkSGNZc19ab0dfVjVDY1dRdXFYQzVMaER1bGtaM25LdGxKb2xwam9oTmw2aWY2UnRoancwSUF3M0gyVDJnMzAzaTNvZHpvN3FzZGJLNVVXSEllSG92NWt5UVFRcTZTRnVWcmhtbUM4T2phVTRaalZlLUZSYzlwSmpUSWRLcnc2Qm1QamxPUnZvZFdJTjFR?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-09T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "c483beaecd26",
-      "title": "Reinsurance Group Of America (RGA) Earnings Put Its Fair Value Narrative Back In Focus",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaDhTYVk3dXoxRWk1NnlMOUJfZjY4WEgxT2QwQUhDZGZZNDljMmJkaGs2ZHFVcVRiRGNrdndkS3JYMlFHRU1hbUNrOFVDeWxKYW1Qa1pnVTlkRGVqRFhWdGx5Q1drNlNtUk03Y2RJcWFIYklXR0JiMGtwdGtFbUpoS2phSl9pREtqc01VZ25KclVPczQ0NjRnb09VMlRmbEFZRVNoTXBYTHJRNjZsN3R0UjBlLUlEc2JuSGtLT1F5NVlQb0pPUzVaMEpXalViaG5Yemt5bzBfUFdWYTZFd1HSAeMBQVVfeXFMT1p2a1YxTU05MnAxVkNPR0tYSTdhdU5zNC1hcDBnd0xSUlRjUjMtZkxVcUJlRThKSlFTRlpObDdfekNjMm1HZGFZS08wa3djMmttcFpIQTdmTHNlb3k3RzhTT2daWjVJV192ZUQ0dnhmLVdYeW5aRXdRQmJKUnR5QkZ3cDNCNndpXzlya2stclhnSmdDNlhWZVlzcW5yVzBLc01xS05fSVp0M0NsYzlYazNCdmdaZEg0YXIxb0tJSlluUmE4WUJWRE5YS3pMVjlPSEJ4RmFJZDluTjNNRGxKUTV5dUU?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-09T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

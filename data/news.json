@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:31:03Z",
+  "updated": "2026-12-24T10:26:35Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "28dad40754e5",
+      "title": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
+      "source": "Nikkei Asia",
+      "date": "2026-12-24T06:16:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUVXVEpmb1JucTNFR1J5cFRIR2UzcEUtdVdfeXljQ1BJV1JXQmw3Q19yYm9WczhRVXltbERLV19nZm5Qbmp5TXBqOFE0TldYdUs4aERTak1keFhhOXV4cWpBRWotN09HQTd2WTlyYk94QVFUb2dndlFSYUowXzBXc2dUUDdPaTRCdXY2NE1KTE5STDJRbXJCYkcwNVRpVEpYNWVyT2xiREdmZnlJOFE?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "c75eca0f2d91",
+      "title": "How central bank communication can affect bond yields amid geopolitical uncertainty",
+      "source": "CEPR",
+      "date": "2026-12-24T00:24:37Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzVCRDZ3UTdla2U5YV9EeVBsUmk3M3Z2QWVlM255cFJlRk1fZUxaZ1JhOHVrc2hYeUxCTEZRQUJLMzQ3VGZWSFBGQ2lPanNoV21NdmtHTFcxSUhjcVR0WnV3WmhxaXBRRjVXdThxeEtHaEFHcVdMVnpqbDBiVTE2ejJjRUE1TGRzX2EtNk9qQlpPcW5NOW8tTWhZTHlXRWx4Q1RiUXA5cEpkZWhwYjlhV0NycU8?oc=5",
+      "isNew": false
+    },
     {
       "id": "6f645240bf28",
       "title": "Prudential Taps PGIM Expertise to Capture Private Credit Growth",
@@ -58,13 +78,13 @@
       "isNew": false
     },
     {
-      "id": "ce6a77e553bd",
-      "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
-      "source": "WSJ",
-      "date": "2026-12-22T10:39:58Z",
-      "topic": "Rates & Macro",
+      "id": "0d0eaae58e14",
+      "title": "Pennsylvania Court Recognizes That A Payment Required By Law Is Not A \"Voluntary Payment\" Requiring The Insurer\u2019s Consent",
+      "source": "Legal 500",
+      "date": "2026-12-22T10:47:26Z",
+      "topic": "Structured Credit",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR2pjTHpaMkpadW5iUGF1Tkhkd2laRnlxNkhGWWV0cnE2LUplYjg0QUtXdkVLRC0tZ0duN3ppQ09lU1VNZDN2V3I3MVN5NEtfTVF0ZGNBMzBNbDNHalV6N1M1VEMzaGZRM0h5NWdFV24ydVdEMmtFTVQ2RXZVdlNyLXNSU2s4YU1sTnpqUWs2a2I0ZEU5RGFfcTYwMEhGcno5UTd1bDJBQTBGVkl3SHNuZXBDT3V4Z21qeFlad2hPd3hkbnRiSV93V3VjQzE3dGJUVlZNb1JDdEVQeElrdWd6Q3VnNTdmb1NBaU5vTVlaUjBTdndLUGtHZ1NRUnphQnhJWE9oa1NEZHJYa01qN0NCUjI0dEVKSkZU?oc=5",
       "isNew": false
     },
     {
@@ -138,6 +158,16 @@
       "isNew": false
     },
     {
+      "id": "d50b2cd1b1dd",
+      "title": "The uncertain nature of the natural rate of interest",
+      "source": "Equitable Growth",
+      "date": "2026-12-18T17:18:42Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlJRR0tDTnRReGRRaWpZa3FGRXNMdzFqUEFyeUpsTVV5RFlmdDA0TF9IRGpVeGgyNTMtSnRZWFJUVFpCMUVFXzJSMnF4NGtIalozMmk3OU1NelluSjl4ZE1Vc1JFQXYtc3NDbzZiVE1Nbmp5N01JTG43bjhXZUIwM1RIdW5uWFhZSmVHaUREUmZaMHZr?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f80c775fdef4",
       "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
       "source": "Substack",
@@ -174,7 +204,7 @@
       "date": "2026-12-18T08:00:00Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJhSGtraE9QTFdQRnlVbjFhX0tMUTlxNXB2czhDUnB5VGUxRl9UbjRPb0o1LWZoc19NR0dxUzJ3WTZoUnZIdUR2OW4zVlhIMXVRYzV2akZUTWxyRGtuN2Zqank3aE5wb19GaEZ3a2ZPaHNMdmFOckcxLXRLOUF0VUJaTzZNbEZaMVZvOHl3?oc=5",
       "isNew": false
     },
     {
@@ -195,6 +225,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOE9vQWJaTS1iQUE5S3NkSU1UVXpGZXJyVXNCLXdvaUYwWnhDNThSc2lfQzlCcWI5T01yRUFwbnlrRWVSRlBteFdtUkduVjI0NXlXaHVfenl0LUI5TE1sdUlJOG9FNnlwSFpJS1NoVUFsMmloTVBXbUxHV3ExSEF5N2h1UzdHOHkxdG9aNENhNEdESUJSb1QxT3BKU1YxcEVaVjRmVTZaaVloemZXaW5WVHZnbGtfTXExRnVTRWkxSQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "84ea5a72196b",
+      "title": "South Carolina Code Does Not Invalidate Notice And Cooperation Clauses",
+      "source": "Legal 500",
+      "date": "2026-12-18T02:59:05Z",
+      "topic": "Structured Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHI1dFRNZXBaQVZ5RUhLWE94ZmpnaGZrMHlRYWU0UzUxSk5nYTFqeHBqZjNzaWUyZmFUWVBtUl9LWjlZYXBYMHNDQnlDQWdjRE5pcGpyUlZDYnE0dmNMczNJNnU4S2txNnpNVEYwSjhIYnlPV0VnMDN5dUNMdVNLSWJYcGthWjNnVUYtQTE4RUEyZXFpYVdVWEJTOHBqTTE0WHAwd093bk1Hc0JQQmQxNEUwVEpYd05NYVE4NTRpNHl2YndIUjFLN2k5QVo?oc=5",
       "isNew": false
     },
     {
@@ -265,46 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVVl6OGZwd3plMzc5cEFEaVBpSUJ1ZHpIcWplUndxclN4V21VSnNJTXItbkZhUTdNX1ctVm1FQnZlRTJtd21tSEhHRVk0UGlCSmVUdk1iZVhsN2RDTWVIVTR3TTFiYnlRZTRnaTJTQ09BQ0FCdkNiN0lablcxZkZidHpzLWxMUndwQ2lVejk4QmxKMVZnbU5DS3dSNmNvM2pGc2RJS1Jyc0pPZkRiMDEwQUlLRG1Ga1FzQWhLR2NLYURvSW1nWjlhOUFRUnZfZGZpRmRwX2tuWmJhTlJEUVpPU0dyQ3RRWlJ1b3VGQ1dqV3Z0ZE4ycUdLTzBTQzAwbVRjZy1nNVdFX2NWSUlUeVN3Um5DNGpUMDJSdHhveVR3?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "5c1be1a903d8",
-      "title": "VIEW ECB raises rates for third time this year",
-      "source": "Reuters",
-      "date": "2026-12-17T13:42:03Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "5e0c0a2c5b02",
-      "title": "Insurers pile into private credit as 84% plan bigger allocations: survey",
-      "source": "Benefits and Pensions Monitor",
-      "date": "2026-12-17T12:45:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2owdTgtdlZjT29aWGhQcTdQRWt6RjdXRDJncm1yOTEwX3htVnVjUXR6eUdnb0k4R0hSazJ4ZHNkYWtUYWZZd2h0aUwyWHVIMFVUOVFLYWZhZmtIRDg2bmdEc1NJQzRNYzh0TU83VWQtTDBmUnBKTkdCR3JFbEpjVmE5VTY0UGo2MU4tYVhfYXpDTTBjeFNzOXoyVi04YkFkWEhNR0V1RThMLVZINk9VWXVwWjJURUM2eW9sQU1qMk03RVRJb2lXM0NUNzhLNFdydV9pbFVtTnBnb1FJbkE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "cc2b4ce87d4a",
-      "title": "Washington Supreme Court Allows Insured To Maintain Procedural Bad Faith Action Against Insurer That Has No Duty To Defend, Settle, Or Indemnify",
-      "source": "Legal 500",
-      "date": "2026-12-17T12:05:07Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNazNndVZmU0s0VnVnQlpTSXR1clFXeXkyWllEbkZyNlIxY0ZmRnp0YTA4d1ROXzU0ZEhKLWJjT0VlZ0RMT0FnMS1oVWE0VjlvUHhfYWtNY29XbjFvTGdBeHg4SzBiWHpKcTRLTU1SWHJ3TGJHNC04SmFpaVdYWnI1UTB3Ni1DM0p2V2dqazVQakhCNWp2QWhFVFBrc1Q1MUZUN29UaktiTVFsaUJ6Um5TWU01NzE4SC02a0tZMmN5dzdNX2N2Wm9WOFlWTU43N3VyS095emRXZldoY0lfZUtZaWRUYzgzbDAweVVZQkVmcGFPcVUwNHBRejJkZGNrTGFHNTFKSktrLU1RUlB0YkI2U0E1SWRtbGVLY2p6bFRCT1dtbnpvT3F4X0NDenM?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "ead95614d099",
-      "title": "DOES REGULATION ENCOURAGE BANK LENDING TO PRIVATE CREDIT?",
-      "source": "InsuranceNewsNet",
-      "date": "2026-12-17T10:11:48Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDA4T0l3TFBHb1FTM19oTURVSmFvbXBMYWZJQnE4bVZCZzJ3OHR6TnFScWNMM2t6Rml2Q1ZEWXRuT3FEb2NQd005eDN2NVVFYVFzR3pyVFhKeDZQa2ttajFlWS1uZWlxOFpKUGN4S1BjaFVLR3BsQmJwUkNjajhldXczT1VCVGF0ZUppV3RoM1lBMG5KRXpnVXlB?oc=5",
       "isNew": false
     }
   ]

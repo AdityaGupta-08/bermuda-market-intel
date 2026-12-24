@@ -1,12 +1,17 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 37 items
-Generated Wed 23 Dec 2026, 15:03 AST
+Bermuda life & annuity watchlist — last 14 days — 39 items
+Generated Wed 23 Dec 2026, 21:31 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 71 items
+- ✅ **Google News (11 of 16 companies)** — 49 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: RGA** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: Resolution Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: Talcott** — failed: HTTPError: HTTP Error 429: Too Many Requests
+- ❌ **Google News: Wilton Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -74,7 +79,9 @@ Generated Wed 23 Dec 2026, 15:03 AST
 
 ## Sagicor
 
-- **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
+- **2026-12-22** — TradingView — [Sagicor Financial Co. Ltd. Class A Market Cap – TSX:SFC](https://news.google.com/rss/articles/CBMidEFVX3lxTE1lTmZjSUt0U1l6RmhwTWw3WVVwWHVaa0wxTFBKTU1UbnhwOFlDLTk4bVc1Y0NaSE5KUHpydnUxeU5OM1NIMVhnQkRfZlpRUXR0WWhrYWttWEZZdHFzS3llTkNBNUNBN3NlOVZnT2ZrWHRjVVRM?oc=5)
+- **2026-12-18** — Yahoo Finance — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of Senior Notes](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0dLdlBrelh0SkFjUDBWUENhT1VpNkxUWmRRNkxfWXNtcnU3Zjd0b05aejJiRkp2SHI5RzNFNGJRTVBiMUhOS2g4dmtmdnF5MEN3NUNXcmVtUzNlaVpTdkRPYklUSDEwNUFfUHBmVHJCV05tWWRfV052RDl0MDFKZW5GRnRXLWJNb0xySjJrZWE2TUFDQ1J6UzFaS3pKWGc?oc=5)
+- **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
 _No news in the window: Resolution Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
 

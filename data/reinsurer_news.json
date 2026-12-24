@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:03:15Z",
+  "updated": "2026-12-24T01:31:06Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": true,
-      "count": 6,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Prismic Re",
@@ -64,20 +64,20 @@
     },
     {
       "name": "Google News: RGA",
-      "ok": true,
-      "count": 13,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": true,
-      "count": 2,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 2,
+      "count": 6,
       "error": null
     },
     {
@@ -88,9 +88,9 @@
     },
     {
       "name": "Google News: Talcott",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Venerable",
@@ -100,9 +100,9 @@
     },
     {
       "name": "Google News: Wilton Re",
-      "ok": true,
-      "count": 2,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Reinsurance News",
@@ -173,6 +173,18 @@
       ]
     },
     {
+      "id": "24fbf1ced6d0",
+      "title": "Sagicor Financial Co. Ltd. Class A Market Cap \u2013 TSX:SFC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lTmZjSUt0U1l6RmhwTWw3WVVwWHVaa0wxTFBKTU1UbnhwOFlDLTk4bVc1Y0NaSE5KUHpydnUxeU5OM1NIMVhnQkRfZlpRUXR0WWhrYWttWEZZdHFzS3llTkNBNUNBN3NlOVZnT2ZrWHRjVVRM?oc=5",
+      "source": "TradingView",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-23T01:30:39Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
+    {
       "id": "1d9ea6588fc9",
       "title": "Reinsurance Group of America, Incorporated Market Cap \u2013 NYSE:RGA",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5",
@@ -209,18 +221,6 @@
       ]
     },
     {
-      "id": "38bad8d7dd82",
-      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5",
-      "source": "kalkine.ca",
-      "feed": "Google News: Sagicor",
-      "date": "2026-12-21T10:03:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
       "id": "4149ef50a335",
       "title": "VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5",
@@ -242,6 +242,30 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "38bad8d7dd82",
+      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of Senior Notes",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0dLdlBrelh0SkFjUDBWUENhT1VpNkxUWmRRNkxfWXNtcnU3Zjd0b05aejJiRkp2SHI5RzNFNGJRTVBiMUhOS2g4dmtmdnF5MEN3NUNXcmVtUzNlaVpTdkRPYklUSDEwNUFfUHBmVHJCV05tWWRfV052RDl0MDFKZW5GRnRXLWJNb0xySjJrZWE2TUFDQ1J6UzFaS3pKWGc?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-18T19:25:12Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
+      ]
+    },
+    {
+      "id": "2a3288c88f9f",
+      "title": "Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Sagicor",
+      "date": "2026-12-18T19:24:00Z",
+      "summary": "",
+      "companies": [
+        "Sagicor"
       ]
     },
     {
@@ -485,18 +509,6 @@
       ]
     },
     {
-      "id": "07ca4c0daa95",
-      "title": "Athene is operational following cybersecurity incident",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWdKWG9zTDRydi05OVpwbWNJMTdtWmN2NF9rcVg1bXQzZXR3SGR6b0JxVWl1Z1ptNnlXU0dDYnVza1FFa0xUN3lRNW1YZjdsTlRLX212UnlEbVJKSVpzT0NPMGo5R0xjSjBtZXVQRDJRNnRmNloyV3NkeEVkcXd6V1JsSjRqd1hKR2k1ZG00Yw?oc=5",
-      "source": "Business Record",
-      "feed": "Google News: Athene",
-      "date": "2026-12-15T22:14:44Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "66aa930b146a",
       "title": "Apollo Disclosed $1.38 Billion in Equity Awards as Athene Detected Hack",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40eGFSempncnRZZFEtMkhacXQ3V2dHT2NXUWhXQ096cWNsM01Jb3V1YVV3VktIcGFwTFMzN1ZYVWtWSC1VRWRLNEdtbTBIWFdVRG1VdWZTbEo?oc=5",
@@ -539,6 +551,18 @@
       "source": "International Business Times UK",
       "feed": "Google News: Athene",
       "date": "2026-12-15T12:26:19Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "07ca4c0daa95",
+      "title": "Athene is operational following cybersecurity incident",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWdKWG9zTDRydi05OVpwbWNJMTdtWmN2NF9rcVg1bXQzZXR3SGR6b0JxVWl1Z1ptNnlXU0dDYnVza1FFa0xUN3lRNW1YZjdsTlRLX212UnlEbVJKSVpzT0NPMGo5R0xjSjBtZXVQRDJRNnRmNloyV3NkeEVkcXd6V1JsSjRqd1hKR2k1ZG00Yw?oc=5",
+      "source": "Business Record",
+      "feed": "Google News: Athene",
+      "date": "2026-12-15T08:00:00Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -653,18 +677,6 @@
       ]
     },
     {
-      "id": "ede6eab3398b",
-      "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
-      "source": "Reuters",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T21:03:56Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "26ce78963046",
       "title": "Athene (Apollo Global Management) Data Breach",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenVWb08wNkxoclNoQm9NSUl4R3dEejRYSThDQW1WbkdTLXU4OW9takNGdlR5dXFua25xOVZYMEpjOXFPeXJIYkRSZlNGQ01LeWl0X3lnck1PZUdFUWhKcXFRVVhib2JEOWk2cmc3U3F5WDBiR1pUbGY1TFlZd1ZxT3hLUQ?oc=5",
@@ -683,18 +695,6 @@
       "source": "MarketWatch",
       "feed": "Google News: Athene",
       "date": "2026-12-14T20:25:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "f39aea9ea50a",
-      "title": "Athene says cyberattack may involve personal information of \u2018substantial number\u2019 of people",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFp1dVhrc1lYUDVvMlVHQkdlWWRQNjZlRFpDYU40c0trTk5HYW9PX3FrZjB2VWotRXdtN3R1dVlWZlAtcmk5WjJwdTUyV1JWSVk0VndoNkZXTl9hcDg0QXBxZFhuNlRXREpvMTlmbHJnSVdMbVFtaHZvdHlCSFpGbzFPbVA0dEt5WGxabVVLNzRFZm8?oc=5",
-      "source": "Yahoo",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T18:15:54Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -761,10 +761,22 @@
       ]
     },
     {
+      "id": "f39aea9ea50a",
+      "title": "Athene says cyberattack may involve personal information of \u2018substantial number\u2019 of people",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFp1dVhrc1lYUDVvMlVHQkdlWWRQNjZlRFpDYU40c0trTk5HYW9PX3FrZjB2VWotRXdtN3R1dVlWZlAtcmk5WjJwdTUyV1JWSVk0VndoNkZXTl9hcDg0QXBxZFhuNlRXREpvMTlmbHJnSVdMbVFtaHZvdHlCSFpGbzFPbVA0dEt5WGxabVVLNzRFZm8?oc=5",
+      "source": "Yahoo",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "c67d475ec297",
       "title": "Athene Says Cyberattack Hit \u2018Substantial Number\u2019 of Individuals",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVplWTl4cDZTSFpYRGU4OXNyLXh1el84VW0tWEJUdkI0RUxNaXdCcDBZWUZ2WUNaN3BBMnBXdkN5WU4taVAxVG8zalM3TmhaZXF6Z2EySWhDczduekFLNUxXZUk4bi1XUk1aYUVYZFFTSW10djJpYTlqOG9lLWdTWldLU0NtOVpvc0U0XzFKdmU0dlJjODdsNjZrUEVzTzhoWGd3bEFURHVrVU55bzBHMXZn?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "feed": "Google News: Athene",
       "date": "2026-12-14T08:00:00Z",
       "summary": "",
@@ -777,6 +789,18 @@
       "title": "Athene Data Breach: What the Annuity Company Disclosed",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
       "source": "openclassactions.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "ede6eab3398b",
+      "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
+      "source": "Reuters",
       "feed": "Google News: Athene",
       "date": "2026-12-14T08:00:00Z",
       "summary": "",

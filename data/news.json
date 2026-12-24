@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:03:13Z",
+  "updated": "2026-12-24T01:31:03Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "6f645240bf28",
+      "title": "Prudential Taps PGIM Expertise to Capture Private Credit Growth",
+      "source": "Nasdaq",
+      "date": "2026-12-23T15:23:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWm5XeDYzYkZidUR1QTJqb1hxWFpVS0pydzJfRmY4ZDhCOGlLMVN6MVNnZlFVcTVDMm5YaV90MkNqVU5rRFd6bV9JT2RNcHlFSEp1UU1saGhIZmhCVUtMdVFXY2V2VDZxMk1kTllSS3pVcmM1dGh5dTY1V1pKa1hEaWxzNDRIaFAwV3BETFMtOXNJem1WdzFN?oc=5",
+      "isNew": false
+    },
     {
       "id": "3d0c970a0284",
       "title": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards",
@@ -295,16 +305,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDA4T0l3TFBHb1FTM19oTURVSmFvbXBMYWZJQnE4bVZCZzJ3OHR6TnFScWNMM2t6Rml2Q1ZEWXRuT3FEb2NQd005eDN2NVVFYVFzR3pyVFhKeDZQa2ttajFlWS1uZWlxOFpKUGN4S1BjaFVLR3BsQmJwUkNjajhldXczT1VCVGF0ZUppV3RoM1lBMG5KRXpnVXlB?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "2888339f9f28",
-      "title": "Teachers Insurance and Annuity Association of America/TIAA-CREF Investment Management, LLC/Nuveen Asset Management, LLC Report 1.11% Prologis Interest",
-      "source": "The Globe and Mail",
-      "date": "2026-12-17T07:53:58Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN2FrZjMwS2hSY192NG9DRXN4cGtJMWwtRm1tOHJpejU3X0JRdkdjV19UbHIzbkd2aDZxQXZoV252SjNDbnRXbFQ5Mlh1cTBOenB1d1hUVmJ6SlFPcklOM1p6alE0cHZwY25WcDNhSVBoN0ZMYXdjZ3JBVlVFZkdBNEIxMWlHSUtsSFdPcWZFdkpzWVk1SDNFMUFFSjVtWW4wNlM2RjVyRzlMVnNlR1QzRlZqdVFic0FzVVg5UFVVMzdfQ25HbXZsZWtEczlpYWVyR3Zzd2k1SkkybVA4WnFNSUx5T3hSVHhCZUhNLTZXM1dXOEdKakFyeF9VVFZhaWY4TVNFcjFWVG5LdmhhWjdBZEhEelVtVDRXNjNMeWFZLTNBd3AtaGwxZnF3UUVjYmk3WjljRm84UW9QcnBhbE9UQkROcUxHUTg4SXVfWg?oc=5",
       "isNew": false
     }
   ]

@@ -23,7 +23,7 @@
     5.04,
     5.275,
     5.51,
-    5.57
+    5.56
   ],
   "prior_yields": [
     4.2748,
@@ -45,7 +45,7 @@
     5.14,
     null,
     5.579,
-    5.631
+    5.622
   ],
   "prior_1m_date": "",
   "prior_3m_yields": [
@@ -69,7 +69,7 @@
     4.508,
     null,
     5.12,
-    5.224
+    5.226
   ],
   "year_ago_date": "",
   "derived": {
@@ -84,5 +84,5 @@
   "cached": [],
   "held": {},
   "note": "Official BoE daily archive first; then market scrapes; then local history / cache.",
-  "_fetched": "2026-12-25T10:34:59.447701Z"
+  "_fetched": "2026-12-25T18:43:41.231180Z"
 }

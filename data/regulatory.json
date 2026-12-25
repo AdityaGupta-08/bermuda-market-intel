@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:37:03Z",
+  "updated": "2026-12-25T18:46:20Z",
   "naic": [
     {
       "id": "4ac87ab9c68f",
@@ -506,6 +506,16 @@
   ],
   "cayman": [
     {
+      "id": "15368dcc13e7",
+      "title": "New CIMA Rule And Statement Of Guidance On Reinsurance Arrangements",
+      "date": "2026-12-23",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOTNRdWVublU1RGRtV0s5UUFNakI5UGNVV29lN2c1bUpyc043cmhYTmtaOTFMNm54UjBTTC1HaWNON3E4djhWTXBGcDVkcG5EaGN1ak8ya25MbU9sUHZJVHMzVGtneXFYbjRmd0g4TVNjUkJOM3RSczRJTnpHVWFZWGljMlpQQi12ZE9TRkRaNzFocjJQbzVsSDRic2ZPS1dWRWctUUdBeWczc2J5TTJVVXVjVzRmbXhNZTNCa0M5S1pMMUJCd2l4UTBR?oc=5",
+      "isNew": true
+    },
+    {
       "id": "ee7b653849ed",
       "title": "CIMA urges government to set out strategic roadmap for UK businesses",
       "date": "2026-12-18",
@@ -593,16 +603,6 @@
       "summary": "",
       "source": "Global Advisory Experts",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXZGbDFWSlZJdENnXzlYd3B6UU5nRGhrb2puQXJkRlF6ZzZ4RDJ1M1l5VWJSWm9HNEZGWWpDUE9uVVV1S21rN25QSWxTRDYzc3ZWMlRmenkzbzU4LVRSZUlJcWx3UmJKaEdzMkktM1hUbS1VZlFybE1JcWNMUjhFRUFqMmRSeHd3Yzg4dU9mLWI5SllwRG5GQm1oZlFFYXRn?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "15368dcc13e7",
-      "title": "New CIMA Rule And Statement Of Guidance On Reinsurance Arrangements",
-      "date": "2026-11-17",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOTNRdWVublU1RGRtV0s5UUFNakI5UGNVV29lN2c1bUpyc043cmhYTmtaOTFMNm54UjBTTC1HaWNON3E4djhWTXBGcDVkcG5EaGN1ak8ya25MbU9sUHZJVHMzVGtneXFYbjRmd0g4TVNjUkJOM3RSczRJTnpHVWFZWGljMlpQQi12ZE9TRkRaNzFocjJQbzVsSDRic2ZPS1dWRWctUUdBeWczc2J5TTJVVXVjVzRmbXhNZTNCa0M5S1pMMUJCd2l4UTBR?oc=5",
       "isNew": false
     },
     {

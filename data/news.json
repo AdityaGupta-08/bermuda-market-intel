@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:37:03Z",
+  "updated": "2026-12-25T18:46:20Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -8,6 +8,16 @@
   ],
   "items": [
     {
+      "id": "b5d71775c04a",
+      "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "source": "Bloomberg.com",
+      "date": "2026-12-25T11:06:16Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5",
+      "isNew": false
+    },
+    {
       "id": "2feedb114f97",
       "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
       "source": "WSJ",
@@ -15,6 +25,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "8a6de0684822",
+      "title": "FUNDVIEW India's top pension fund shifts investment strategy as bond yields turn attractive",
+      "source": "Reuters",
+      "date": "2026-12-24T14:58:21Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHUxMU5HV1RYX0loNGpSTHhZS3JLNlpReWNyclFfTmpVVWNIcDU3VkZhSFNmRGJZOVdwcHRvRVlOUl9zSXprbThPODVpelZycmR0VF8tZWFWMDBNQ0ZDV0dUUlAwVnBJZHhFN2dwMEZjamw0bXZvZ2hwbmNBV3ZKdW9IR3I1aHV4bDBJaGVDMkxVME56R2xyZDMxR3Q1M1N0dDg2M2tuNmlBbzJzWXd4NEtmN3h3TXk1aWViZmFlQ0UxV0E?oc=5",
       "isNew": false
     },
     {
@@ -208,16 +228,6 @@
       "isNew": false
     },
     {
-      "id": "baa3352d0e64",
-      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
-      "source": "www.stonex.com",
-      "date": "2026-12-18T13:59:34Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTZzV3c3czExMjdORTV2VEhCOWdhbFJmQUtmNXBwMmNycW9rei1tdksyMzFseUl0c0xHMXVSNHJ5U1ZsQnJpTVI0aFl3Vy1waXVtbGt3ek5zVDl3MG9rWU5WQ3lCNHVBZEVieEdQUy1ncFdORk1MeTRfNmJnUU9RS1h1Rzk4ZWpIZ3J2YXVNdzhMakNzVV8yVWJQU2VDUHRIT2VZa2VGdw?oc=5",
-      "isNew": false
-    },
-    {
       "id": "843974ba94ff",
       "title": "ECB Raises Key Interest Rate",
       "source": "InsuranceNewsNet",
@@ -225,6 +235,16 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZm9QanNBY0RWVDBRaGRfeG9WMTUyR2ozbmVLck5lcmtqOGM2TWhmMmotZ0hHODU0Z0NoNzdKTm92dkEycjhfekFtVHZHeEZ0R0JsMFdiT1pUQl9xY2wwenZVU1ZobGREei12cE5EQldXTTJu?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "baa3352d0e64",
+      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
+      "source": "www.stonex.com",
+      "date": "2026-12-18T12:01:56Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
       "isNew": false
     },
     {
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "fd337dd63c26",
-      "title": "ECB Raises Rates; Boosted Inflation Forecast Strengthens Case for Further Hikes",
-      "source": "Morningstar",
-      "date": "2026-12-17T19:37:16Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURCR1FLQlg5RUJpbTVxSnVrZTlZTWVYaDRna042LUozSmFwdzBLeko4a3pRZm02Tl94cjRlUFZKME05NXQxV25oQ1F0a1d0R2VITDlQUTVuNVRYRy04dXk0V3hpcG9RYVhPQ2tza25DT1JwOF8zeTEydVFxUWE4bDdGQm12RVc5UDIzY0p1TE9XMnlMQ04xNU9KVmh5blY0QTdGNnR1alpjb0NteklYQ1VUUURHQjkwWmNF?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "3f4e5054dea3",
-      "title": "Prompt Payment of An Appraisal Award Bars Bad Faith Per Austin U.S. District Court, Although Some Acts By An Insurer May Leave The Door Open Per Galveston U.S. District Court",
-      "source": "Legal 500",
-      "date": "2026-12-17T18:09:32Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNT1ZlUnV5Z2hVSkJ5VVd1S0lVX2g5dzBPdGhYMzFDQnQ4S1k2RVNyZ2t5bElHb3k4cVhJaXhxdEpGNUdRUHgzQ05sUzJOajZtbTNXQU0tV3V3bHZsakNhMnlCbUliaG55SV9YbHJ5bXdKQUdPUjBLN19vdXJjbGkzUlQ2azY3YmtwWHBEVk11cW1iMldWMkR2UFpTRS1aMjNYek9RYUJLRE1UTEE0ZnRNZnBlN3Y4ODZxUl9LZFFUQ29ORnpWM3lqcWNVX19RNUV1QnJ6V2s1OFlYbmVJSnBsbUk1YnFxcU5HLThadnFpRnk3ajVjY3pkaDl1akx1Y2JHdEJ6YmkxODFGN3FvVm1zbFpvdUFOdjVWYUJrVGZYaGtHWV9uSmRmWXFNV2QyRFJucjFqMnhSel9pcGxDNEw0anVrRTZ3MkNkNzFfa1Z5N2k?oc=5",
       "isNew": false
     }
   ]

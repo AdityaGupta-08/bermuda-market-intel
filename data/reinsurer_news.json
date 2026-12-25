@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:37:05Z",
+  "updated": "2026-12-25T18:46:22Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -70,9 +70,9 @@
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2,
+      "error": null
     },
     {
       "name": "Google News: Sagicor",
@@ -89,14 +89,14 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "name": "Google News: Venerable",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: Wilton Re",
@@ -497,18 +497,6 @@
       ]
     },
     {
-      "id": "ad0a38b55719",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5",
-      "source": "SecurityWeek",
-      "feed": "Google News: Athene",
-      "date": "2026-12-16T11:31:30Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "98dfc3ca1fc2",
       "title": "Reinsurance Group of America (NYSE:RGA) Raised to \"Buy (B+)\" at Weiss Ratings",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5",
@@ -542,6 +530,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "ad0a38b55719",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5",
+      "source": "SecurityWeek",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -737,18 +737,6 @@
       ]
     },
     {
-      "id": "afc2a2c458f4",
-      "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2N2TkNuaEJRQWpMR2dGNFk2b1ZxcGFhbE9FNEhCcWgzVHFwRXA4a094SXl1bGVHdFpvd3oxcnNjMTFJNm9TS3FpNE9aQUhWZTlOYlNQQjdzelhaNFJRcnhYWWZxc3Q5bHpfWnNVZDFNbzFVRXBHYWQ4bzI5cldFVGpzUE9sUjVJYUN4LWpvWWZodTBYOVFOaHVRZ195YWxic3BreUZkdWN5TWxiWW9ZZS0yT2ZZZDBaRHYyOVhwMF9zZjFoT2tvaWRuSG01ZGdmQzdHRGRmMnQ1dVJpOUUw?oc=5",
-      "source": "MarketWatch",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T20:25:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "77d1c4f8830c",
       "title": "Local insurance company Athene takes systems offline due to 'unauthorized activity'",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcEtud2dHQ1Y2NGRsUlBITld4SlZlaG1PMWJuREt3MExab3ZFMUJEbUlib3dVcXI3dlV4N2ZrdkRmNkRFY0dYZi03TUJLYU54eElBcXRDQmtNd05uVXRfZm9aVmEwOWZYT1hJd1pScHpKT0s1THZqTWgybVFadGQ0SFpYdUo5THVUMk5nOTdyay1qblRtXzBHQmFSaG1EeFg1ZDR2dUtnMmtCWk1fdG11cUFpU0ZoN3NrdldBN0hheEd5N0ZLVnFhaVNJakFINmNKeE96Y252cm1MdDg5aHBoTXBKV2hDeUJRMDFHSVVNbW5UbVp6?oc=5",
@@ -791,6 +779,18 @@
       "source": "The Economic Times",
       "feed": "Google News: Athene",
       "date": "2026-12-14T14:52:38Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "afc2a2c458f4",
+      "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2N2TkNuaEJRQWpMR2dGNFk2b1ZxcGFhbE9FNEhCcWgzVHFwRXA4a094SXl1bGVHdFpvd3oxcnNjMTFJNm9TS3FpNE9aQUhWZTlOYlNQQjdzelhaNFJRcnhYWWZxc3Q5bHpfWnNVZDFNbzFVRXBHYWQ4bzI5cldFVGpzUE9sUjVJYUN4LWpvWWZodTBYOVFOaHVRZ195YWxic3BreUZkdWN5TWxiWW9ZZS0yT2ZZZDBaRHYyOVhwMF9zZjFoT2tvaWRuSG01ZGdmQzdHRGRmMnQ1dVJpOUUw?oc=5",
+      "source": "MarketWatch",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -1967,30 +1967,6 @@
       "source": "Seeking Alpha",
       "feed": "Google News: RGA",
       "date": "2026-11-10T23:14:37Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "cefc671bd195",
-      "title": "Piper Sandler Maintains Reinsurance Group of America(RGA.US) With Buy Rating, Raises Target Price to $300",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1Zfc0xzWFk0M0pCNkJZdGtyaW10VDBJaVRNdV9kRlUtR0JDdjVaQmlUdUxHNk5pUXFQbHU4cEJId1JhejNZVUhNWlV1dXJmZkdseU5lS2oxaTlHQzM5c0ZSbFFrOTkwcG9XQjdtS2lMRU1KN1Z5bG51Xy1QNGQzb3VtUHRvZDVZd0FteUtLRkdlTjlBNUlpWVVaUUZoM0lRN2Vnb0VTSFZUNlRadDBEMw?oc=5",
-      "source": "Moomoo",
-      "feed": "Google News: RGA",
-      "date": "2026-11-10T18:33:48Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "88344599b23f",
-      "title": "Reinsurance Group of America, Incorporated $RGA Stock Acquired by Leuthold Group LLC",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVmd2eVJ3bk8wdDBIM2Y0Um5TTHRFeGJzSmZkb3JLQlBLVEhVY3NxTkRTNFFWcEVRTTd4bGFIbXppMmF1eVBFVUFEZ2NQSzMyMXNBYlAwRGduZ1Rwc1pwMjBhcTlETm0wb0FtMTFybnMxWERqVkFpeVJyVnY3VDN0bUJrR3hrRk4yQnNZQU9YcWZpNWFIR1RiMHJ4S1hnMkhXUE8xUkJTalc0bFNIc2NzemFfd05rQnRraTNrUHVkOGFFc09od1MtNFIyaTUtejhnNVlwX2NtWmZEWGs?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-10T10:51:59Z",
       "summary": "",
       "companies": [
         "RGA"

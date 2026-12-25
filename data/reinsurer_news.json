@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:26:08Z",
+  "updated": "2026-12-25T10:37:05Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 25,
+      "count": 23,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "name": "Google News: Prismic Re",
@@ -65,14 +65,14 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 14,
+      "count": 11,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": true,
-      "count": 2,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Sagicor",
@@ -94,14 +94,14 @@
     },
     {
       "name": "Google News: Venerable",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -197,24 +197,24 @@
       ]
     },
     {
-      "id": "6b8bb3542320",
-      "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5",
-      "source": "Sixth Street",
-      "feed": "Google News: Monument Re",
-      "date": "2026-12-23T10:44:30Z",
-      "summary": "",
-      "companies": [
-        "Monument Re"
-      ]
-    },
-    {
       "id": "4a88b0007401",
       "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
       "source": "Reinsurance News",
       "feed": "Google News: Monument Re",
       "date": "2026-12-23T10:01:47Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
+    {
+      "id": "6b8bb3542320",
+      "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5",
+      "source": "Business Wire",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-23T09:15:00Z",
       "summary": "",
       "companies": [
         "Monument Re"
@@ -461,18 +461,6 @@
       ]
     },
     {
-      "id": "3f3664dbbba4",
-      "title": "Athene Reports Likely Access to Personal Data",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5",
-      "source": "Gridinsoft",
-      "feed": "Google News: Athene",
-      "date": "2026-12-16T18:10:25Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "27d2d89f2959",
       "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1AzVlg5VEZiSVJEelJFX0ljQVdRLXdRVnZ4VjRPdTlGb1JFV3BscER2Q01ud0xEN2lvYmE5UVJOa3kydFkwLUxVNWU3SjgzSWZESDFnS1pLZ1BpdWx0TTlyYkxYdk10TU56QlRxS1JndXJQYm1EWlNfSGVLWVhQZFEtVmdJRlpBLWlxdXRJX0RxZEcwVGNFSVh2Wmc5Zw?oc=5",
@@ -554,6 +542,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "3f3664dbbba4",
+      "title": "Athene Reports Likely Access to Personal Data",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fX2lLeVZoX1hmRDhKMHlEd2JRR1UxLUcybUJ3cmJLTlY3TVZVbzN3aFB0VkxwX0RYNGxSMDNMTTFqQUJBRk13dnpqZ0RHaUQ0Nkd5SmlfOW5yY3M?oc=5",
+      "source": "Gridinsoft",
+      "feed": "Google News: Athene",
+      "date": "2026-12-16T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -1991,18 +1991,6 @@
       "source": "MarketBeat",
       "feed": "Google News: RGA",
       "date": "2026-11-10T10:51:59Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a5d26abaf08b",
-      "title": "Reinsurance Group of America (NYSE:RGA) Reaches New 1-Year High After Analyst Upgrade",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ0RiM29LdEx4OVNoWjhxNHh4OVkxOXA1RWRNbUlQRFdQV1UxUktLS2hsRGZHUDN3SDVzWU1Takp6MGdsXzBmeEJEaEc3cXhsbUFkdVptZ2hDTUJqWHB0SlM1b29oX2tTY3hWcEZPT3dDb0ZEZnpBa3V1LUZab19BWEZXN0NBaDd2em5KblFnd29ETVVUV090X0lKbWt1TS1NdjNqZ2s1R3dfdkVXZldwOFNzMXhQa1diNnFhS0ZfUWRhemJ5TVhXMHlrUjdqbFk1QkszbTJqWHJxSjQ?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-10T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

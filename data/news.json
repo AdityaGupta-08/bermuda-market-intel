@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:48:43Z",
+  "updated": "2026-12-25T01:26:05Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "2feedb114f97",
+      "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+      "source": "WSJ",
+      "date": "2026-12-24T21:58:46Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+      "isNew": false
+    },
     {
       "id": "63dca6dcdc99",
       "title": "Japan Post Insurance to Boost Stake in Daiwa Asset Management to 35% in Expanded Alliance",
@@ -295,16 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNT1ZlUnV5Z2hVSkJ5VVd1S0lVX2g5dzBPdGhYMzFDQnQ4S1k2RVNyZ2t5bElHb3k4cVhJaXhxdEpGNUdRUHgzQ05sUzJOajZtbTNXQU0tV3V3bHZsakNhMnlCbUliaG55SV9YbHJ5bXdKQUdPUjBLN19vdXJjbGkzUlQ2azY3YmtwWHBEVk11cW1iMldWMkR2UFpTRS1aMjNYek9RYUJLRE1UTEE0ZnRNZnBlN3Y4ODZxUl9LZFFUQ29ORnpWM3lqcWNVX19RNUV1QnJ6V2s1OFlYbmVJSnBsbUk1YnFxcU5HLThadnFpRnk3ajVjY3pkaDl1akx1Y2JHdEJ6YmkxODFGN3FvVm1zbFpvdUFOdjVWYUJrVGZYaGtHWV9uSmRmWXFNV2QyRFJucjFqMnhSel9pcGxDNEw0anVrRTZ3MkNkNzFfa1Z5N2k?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "246c30afa3ab",
-      "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
-      "source": "Reuters",
-      "date": "2026-12-17T17:12:52Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
       "isNew": false
     }
   ]

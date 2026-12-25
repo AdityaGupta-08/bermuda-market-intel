@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "Investing.com / TradingEconomics / FRED / cache",
   "url": "https://www.investing.com/rates-bonds/india-government-bonds",
   "tenors": [
@@ -14,6 +14,17 @@
     "30Y"
   ],
   "yields": [
+    6.8,
+    6.83,
+    6.91,
+    7.14,
+    7.22,
+    7.25,
+    7.37,
+    7.49,
+    7.73
+  ],
+  "prior_yields": [
     6.768,
     6.752,
     6.908,
@@ -24,49 +35,38 @@
     7.524,
     7.73
   ],
-  "prior_yields": [
-    6.77,
-    6.83,
-    6.91,
-    7.14,
-    7.23,
-    7.26,
-    7.3725,
-    7.485,
-    7.71
-  ],
-  "prior_date": "2026-12-23",
+  "prior_date": "2026-12-24",
   "prior_1m_yields": [
     6.564,
-    6.806,
+    6.818,
     6.834,
-    7.066,
-    7.149,
+    7.073,
     7.16,
-    7.34,
-    7.46,
+    7.175,
+    7.315,
+    7.45,
     7.705
   ],
   "prior_1m_date": "",
   "prior_3m_yields": [
-    5.77,
-    6.36,
-    6.65,
-    6.76,
-    7.06,
-    7.03,
-    7.175,
-    7.32,
-    7.61
+    5.73,
+    6.43,
+    6.63,
+    6.83,
+    7.14,
+    7.11,
+    7.2425,
+    7.375,
+    7.64
   ],
-  "prior_3m_date": "2026-09-24",
+  "prior_3m_date": "2026-09-25",
   "year_ago_yields": [
     5.732,
-    5.796,
+    5.808,
     6.052,
-    6.347,
-    6.575,
-    6.581,
+    6.354,
+    6.586,
+    6.596,
     null,
     null,
     7.29
@@ -79,10 +79,11 @@
     "year_ago": "TE year delta reconstruction"
   },
   "interpolated": [
+    "15Y",
     "20Y"
   ],
   "cached": [],
   "held": {},
   "note": "FBIL latest first, then Investing/TE/FRED, then local history / cache. India 3M curve is exact once local history accumulates.",
-  "_fetched": "2026-12-24T18:47:29.243714Z"
+  "_fetched": "2026-12-25T01:24:45.793315Z"
 }

@@ -1,12 +1,13 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 41 items
-Generated Thu 24 Dec 2026, 14:48 AST
+Bermuda life & annuity watchlist — last 14 days — 40 items
+Generated Thu 24 Dec 2026, 21:26 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 72 items
+- ✅ **Google News (15 of 16 companies)** — 64 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -46,10 +47,6 @@ Generated Thu 24 Dec 2026, 14:48 AST
 - **2026-12-23** — Sixth Street — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5)
 - **2026-12-23** — Reinsurance News — [Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5)
 
-## Prismic Re
-
-- **2026-12-10** — Yahoo Finance — [AM Best Affirms Credit Ratings of Prismic Life Reinsurance, Ltd. and Prismic Life Reinsurance International, Ltd.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEtMWFRtc3JHVU5WU2VGZG5DM3BpZnEyb3BDLU04SEhDQk41cWlJRVlieU44WnF2Qk56bkNES090Q3JhTFNSeDRvU2lTREk2RnNTMnBuZV9qaG9sa1pIalVLd2xNalFnUENUSUIzSmpwVHJyRWRpQ2VFZXVqSnJ0S3UtemtZYXpUVV9MRmtwQ1I2ZEZfZUE?oc=5)
-
 ## Talcott
 
 - **2026-12-15** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
@@ -60,6 +57,7 @@ Generated Thu 24 Dec 2026, 14:48 AST
 
 ## RGA
 
+- **2026-12-23** — GuruFocus — [MEX:RGA FCF Margin %: 17.56% — Near Median](https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q3FITXl0dUFtQ3pla2g1bGZ6a2dMSjRzM3JIc1Y4RG0yeUlfSjlneE9PVUV3YjM2d3I4NjA0OVFwRlFHV01wVzFQcEEzbHFrNkdKZHh6d1owWENmYWc?oc=5)
 - **2026-12-23** — GuruFocus — [Reinsurance Group of America Inc Stock Warning Signs | MEX:RGA](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdEk0VnlMNEFCVFFLVjFnTzF3amdPNFhNVTRoRzI2R1dDdXFkcWR0TzlkRGthZmJFajRGUlRWSGRXeXpsTkNiS0RNYVF4TmYyeFlVZGJQUHdSR3gxMFhOMjI5d2FKVXZMR0ZjWmNEaw?oc=5)
 - **2026-12-23** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUozSGNvcGJMendNdW9kem1kSEpxZ19jbDVoMHJXdXNkMXFOY05lX3JzT1VySUJtZGEwQ3pnSVJwaDh5M0R1WGdLWmRPbDhFNU9ZZHRxdVlKa3N0YmZZWlRBYXBPX20wOGgtV3B4ZEhwX0djRG5VMzY1YU1LOC0xOUFwLWhtM3Z5c3c2WDhmMlk?oc=5)
 - **2026-12-22** — TradingView — [Reinsurance Group of America, Incorporated Market Cap – NYSE:RGA](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5)
@@ -71,7 +69,6 @@ Generated Thu 24 Dec 2026, 14:48 AST
 - **2026-12-17** — Moomoo — [TD Cowen Maintains Reinsurance Group of America(RGA.US) With Hold Rating, Raises Target Price to $255](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdm11UXQ0VkRSQmRfdWdudUo0SUxWcmxDTVM2Uy1ZMVdvd3RnYVVxZU01WTNTUC16cVB1RWtuTmk3MjhzeU42eGdEUnNXRkZIUC1kWTdGR1BYZV93dW1LSTVJQUd5bFFDMEVGR3V0UFE2T1Jfb2JtdExINUh5YjdJbmpvemxNaDVCd0dKOUlLUVNXVmltY0RzSFp2VGozZWJBNU5nblNiUVREczQ?oc=5)
 - **2026-12-16** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-16** — MarketBeat — [Reinsurance Group of America (NYSE:RGA) Raised to "Buy (B+)" at Weiss Ratings](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmpINzN2RHVvNTBPeG5HYTQwS0ZiWDVab2prYUV4QU1hSWZDTGtRbl9OOEdzS0hzbGYwczFQVGRjNTBCQ1JnTldNalRtN3BLcnVWQTNLSnN1RVRzUGhZcDFjdlA1Rl8yb0lWbC02SzdJYkxMQTVVVUhhSS1FLTAxYy1OeFNEbTRKdDJMMTI2N09MVGNZbjZVSnYyV1I0WU9QREFDd1lER1lqWnJRZTRZeE05Mkg3VUlIZ3ZZeWNoRXlZSTI4NTU1UXNWR0E?oc=5)
-- **2026-12-16** — Yahoo Finance UK — [Reinsurance Group of America, Incorporated (RGA) options chain](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWNSbGlxY2dzYkVTUjQ3aEdHYkVUeDkyZWM4LWZCXzZDMFdMcG1NbTlLckNYZ1I3b0lqbkc0MlNEWVFOZlZnMDVVLTduSXJ2SlItVzJhU29JTGF6U18xUTkxVTZVclpFcWNFalF1M1hpU0ZFaXlVVGN4ZXhuT0cwc0loQkhZSkFyRmE3MkN6amU?oc=5)
 
 ## Sagicor
 
@@ -80,7 +77,7 @@ Generated Thu 24 Dec 2026, 14:48 AST
 - **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
 - **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
-_No news in the window: Resolution Re, Somerset Re, Martello Re, Aspida, Kuvare, Catalina_
+_No news in the window: Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare, Catalina_
 
 ---
 

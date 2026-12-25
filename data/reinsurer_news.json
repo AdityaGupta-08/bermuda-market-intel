@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:48:45Z",
+  "updated": "2026-12-25T01:26:08Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": true,
-      "count": 8,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Prismic Re",
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -122,6 +122,18 @@
       "summary": "",
       "companies": [
         "Sagicor"
+      ]
+    },
+    {
+      "id": "646811469166",
+      "title": "MEX:RGA FCF Margin %: 17.56% \u2014 Near Median",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q3FITXl0dUFtQ3pla2g1bGZ6a2dMSjRzM3JIc1Y4RG0yeUlfSjlneE9PVUV3YjM2d3I4NjA0OVFwRlFHV01wVzFQcEEzbHFrNkdKZHh6d1owWENmYWc?oc=5",
+      "source": "GuruFocus",
+      "feed": "Google News: RGA",
+      "date": "2026-12-24T01:54:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -677,18 +689,6 @@
       ]
     },
     {
-      "id": "ca97d7325855",
-      "title": "Athene says cyber incident may have exposed personal information",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZzlHUzk2ZGtJRkwwSWxzV0JqMGFWQ1ZQb2VGaWhNR3dDems1bGJJNjYzTzRzdGpFN0gzcklEd2VBTGgxTEswQjFSQ3VkT0Q5eWFoYWRINWkyTldvODF6LVFwdzVtRm5CRnNPVHl0N3h1TmdJWDVxUXdMZVU?oc=5",
-      "source": "DysruptionHub",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T23:15:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "da9c50070c88",
       "title": "BZS reaps $100,000 Fortitude Re donation",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5",
@@ -813,6 +813,18 @@
       "title": "Athene says cyberattack may involve personal information of \u2018substantial number\u2019 of people",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFp1dVhrc1lYUDVvMlVHQkdlWWRQNjZlRFpDYU40c0trTk5HYW9PX3FrZjB2VWotRXdtN3R1dVlWZlAtcmk5WjJwdTUyV1JWSVk0VndoNkZXTl9hcDg0QXBxZFhuNlRXREpvMTlmbHJnSVdMbVFtaHZvdHlCSFpGbzFPbVA0dEt5WGxabVVLNzRFZm8?oc=5",
       "source": "Yahoo",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "ca97d7325855",
+      "title": "Athene says cyber incident may have exposed personal information",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZzlHUzk2ZGtJRkwwSWxzV0JqMGFWQ1ZQb2VGaWhNR3dDems1bGJJNjYzTzRzdGpFN0gzcklEd2VBTGgxTEswQjFSQ3VkT0Q5eWFoYWRINWkyTldvODF6LVFwdzVtRm5CRnNPVHl0N3h1TmdJWDVxUXdMZVU?oc=5",
+      "source": "DysruptionHub",
       "feed": "Google News: Athene",
       "date": "2026-12-14T08:00:00Z",
       "summary": "",

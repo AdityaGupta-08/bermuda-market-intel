@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "state": "FL",
   "premium": 100000,
   "source": "My Annuity Store rate marketplace (AnnuityRateWatch data)",
   "url": "https://myannuitystore.com/annuity-rates/marketplace/",
   "status": "ok",
-  "ust_date": "2026-12-22",
+  "ust_date": "2026-12-24",
   "terms": [
     3,
     5,
@@ -35,18 +35,18 @@
           "ust_pct": 4.86
         },
         "7": {
-          "median_bp": 88.0,
-          "top_quartile_bp": 101.8,
-          "best_bp": 113.0,
+          "median_bp": 87.0,
+          "top_quartile_bp": 100.8,
+          "best_bp": 112.0,
           "n": 18,
-          "ust_pct": 4.92
+          "ust_pct": 4.93
         },
         "10": {
-          "median_bp": 63.0,
-          "top_quartile_bp": 78.0,
-          "best_bp": 123.0,
+          "median_bp": 61.0,
+          "top_quartile_bp": 76.0,
+          "best_bp": 121.0,
           "n": 9,
-          "ust_pct": 5.02
+          "ust_pct": 5.04
         }
       }
     },
@@ -54,32 +54,32 @@
       "label": "A-",
       "terms": {
         "3": {
-          "median_bp": 72.5,
+          "median_bp": 70.0,
           "top_quartile_bp": 80.0,
           "best_bp": 115.0,
-          "n": 16,
+          "n": 14,
           "ust_pct": 4.85
         },
         "5": {
-          "median_bp": 99.0,
-          "top_quartile_bp": 109.5,
+          "median_bp": 94.0,
+          "top_quartile_bp": 104.9,
           "best_bp": 139.0,
-          "n": 15,
+          "n": 13,
           "ust_pct": 4.86
         },
         "7": {
-          "median_bp": 93.0,
-          "top_quartile_bp": 106.3,
-          "best_bp": 138.0,
-          "n": 14,
-          "ust_pct": 4.92
+          "median_bp": 92.0,
+          "top_quartile_bp": 102.0,
+          "best_bp": 137.0,
+          "n": 12,
+          "ust_pct": 4.93
         },
         "10": {
-          "median_bp": 93.0,
-          "top_quartile_bp": 98.0,
-          "best_bp": 123.0,
-          "n": 6,
-          "ust_pct": 5.02
+          "median_bp": 78.5,
+          "top_quartile_bp": 102.2,
+          "best_bp": 121.0,
+          "n": 4,
+          "ust_pct": 5.04
         }
       }
     },
@@ -101,18 +101,18 @@
           "ust_pct": 4.86
         },
         "7": {
-          "median_bp": 65.5,
-          "top_quartile_bp": 83.0,
-          "best_bp": 103.0,
+          "median_bp": 64.5,
+          "top_quartile_bp": 82.0,
+          "best_bp": 102.0,
           "n": 10,
-          "ust_pct": 4.92
+          "ust_pct": 4.93
         },
         "10": {
-          "median_bp": 28.0,
-          "top_quartile_bp": 50.5,
-          "best_bp": 73.0,
+          "median_bp": 26.0,
+          "top_quartile_bp": 48.5,
+          "best_bp": 71.0,
           "n": 2,
-          "ust_pct": 5.02
+          "ust_pct": 5.04
         }
       }
     },
@@ -120,32 +120,32 @@
       "label": "B++ / B+",
       "terms": {
         "3": {
-          "median_bp": 55.0,
-          "top_quartile_bp": 70.0,
+          "median_bp": 65.0,
+          "top_quartile_bp": 76.3,
           "best_bp": 125.0,
-          "n": 10,
+          "n": 12,
           "ust_pct": 4.85
         },
         "5": {
-          "median_bp": 94.0,
-          "top_quartile_bp": 102.7,
+          "median_bp": 96.5,
+          "top_quartile_bp": 111.5,
           "best_bp": 164.0,
-          "n": 12,
+          "n": 14,
           "ust_pct": 4.86
         },
         "7": {
-          "median_bp": 85.5,
-          "top_quartile_bp": 93.0,
-          "best_bp": 158.0,
-          "n": 10,
-          "ust_pct": 4.92
+          "median_bp": 92.0,
+          "top_quartile_bp": 99.5,
+          "best_bp": 157.0,
+          "n": 12,
+          "ust_pct": 4.93
         },
         "10": {
-          "median_bp": 88.0,
-          "top_quartile_bp": 95.5,
-          "best_bp": 133.0,
-          "n": 6,
-          "ust_pct": 5.02
+          "median_bp": 86.0,
+          "top_quartile_bp": 96.0,
+          "best_bp": 131.0,
+          "n": 8,
+          "ust_pct": 5.04
         }
       }
     }
@@ -166,19 +166,19 @@
       "ust_pct": 4.86
     },
     "7": {
-      "median_bp": 85.8,
-      "top_quartile_bp": 98.8,
-      "best_bp": 158.0,
+      "median_bp": 84.8,
+      "top_quartile_bp": 97.8,
+      "best_bp": 157.0,
       "n": 52,
-      "ust_pct": 4.92
+      "ust_pct": 4.93
     },
     "10": {
-      "median_bp": 73.0,
-      "top_quartile_bp": 93.0,
-      "best_bp": 133.0,
+      "median_bp": 71.0,
+      "top_quartile_bp": 91.0,
+      "best_bp": 131.0,
       "n": 23,
-      "ust_pct": 5.02
+      "ust_pct": 5.04
     }
   },
-  "_fetched": "2026-12-23T19:02:55.226013Z"
+  "_fetched": "2026-12-25T01:25:46.049690Z"
 }

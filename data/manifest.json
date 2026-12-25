@@ -11,8 +11,8 @@
     "bma_rates": "stale: latest workbook 2026-03-31, expected 2026-09-30",
     "commodities": "ok",
     "inflation": "stale: carried forward jp",
-    "myga": "stale: no quotes parsed (HTTP 403)"
+    "myga": "ok"
   },
-  "run": "2026-12-24T18:48:26.764381Z",
-  "_fetched": "2026-12-24T18:48:34.023839Z"
+  "run": "2026-12-25T01:25:46.050811Z",
+  "_fetched": "2026-12-25T01:25:53.499330Z"
 }

@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 44 items
-Generated Sat 26 Dec 2026, 13:43 AST
+Generated Sat 26 Dec 2026, 17:52 AST
 
 ## Feed status
 

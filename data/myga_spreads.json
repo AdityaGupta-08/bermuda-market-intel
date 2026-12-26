@@ -12,8 +12,8 @@
     7,
     10
   ],
-  "quote_count": 190,
-  "product_count": 375,
+  "quote_count": 188,
+  "product_count": 373,
   "market_count": 612,
   "note": "Derived statistics only. Each carrier's best MYGA rate per term for a $100,000 deposit in FL (simple-interest rates converted to compound), less the matched-maturity Treasury, aggregated by AM Best bucket. No carrier names or individual quotes are stored or published.",
   "buckets": {
@@ -22,9 +22,9 @@
       "terms": {
         "3": {
           "median_bp": 60.0,
-          "top_quartile_bp": 68.8,
+          "top_quartile_bp": 70.0,
           "best_bp": 90.0,
-          "n": 18,
+          "n": 17,
           "ust_pct": 4.85
         },
         "5": {
@@ -43,9 +43,9 @@
         },
         "10": {
           "median_bp": 61.0,
-          "top_quartile_bp": 76.0,
+          "top_quartile_bp": 77.2,
           "best_bp": 121.0,
-          "n": 9,
+          "n": 8,
           "ust_pct": 5.04
         }
       }
@@ -153,9 +153,9 @@
   "overall": {
     "3": {
       "median_bp": 60.0,
-      "top_quartile_bp": 73.8,
+      "top_quartile_bp": 75.0,
       "best_bp": 125.0,
-      "n": 54,
+      "n": 53,
       "ust_pct": 4.85
     },
     "5": {
@@ -173,12 +173,12 @@
       "ust_pct": 4.93
     },
     "10": {
-      "median_bp": 71.0,
-      "top_quartile_bp": 91.0,
+      "median_bp": 73.5,
+      "top_quartile_bp": 93.5,
       "best_bp": 131.0,
-      "n": 23,
+      "n": 22,
       "ust_pct": 5.04
     }
   },
-  "_fetched": "2026-12-26T01:13:19.630286Z"
+  "_fetched": "2026-12-26T21:52:20.151629Z"
 }

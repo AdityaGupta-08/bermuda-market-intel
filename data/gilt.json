@@ -15,15 +15,15 @@
     "30Y"
   ],
   "yields": [
-    4.2748,
-    4.6556,
-    4.685,
-    4.6813,
-    4.8367,
-    5.036,
-    5.3166,
+    4.27,
+    4.66,
+    4.69,
+    4.68,
+    4.84,
+    5.04,
+    5.275,
     5.51,
-    5.555
+    5.56
   ],
   "prior_yields": [
     4.27,
@@ -78,9 +78,11 @@
     "prior_3m": "own history",
     "year_ago": "TE year delta reconstruction"
   },
-  "interpolated": [],
+  "interpolated": [
+    "15Y"
+  ],
   "cached": [],
   "held": {},
   "note": "Official BoE daily archive first; then market scrapes; then local history / cache.",
-  "_fetched": "2026-12-26T17:40:51.653066Z"
+  "_fetched": "2026-12-26T21:50:52.647934Z"
 }

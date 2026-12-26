@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:46:22Z",
+  "updated": "2026-12-26T01:13:39Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 23,
+      "count": 22,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -1958,18 +1958,6 @@
       "summary": "",
       "companies": [
         "Fortitude Re"
-      ]
-    },
-    {
-      "id": "aa2aaacd3212",
-      "title": "Reinsurance Group of America, Incorporated 2026 Q3 - Results - Earnings Call Presentation",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTElNMzdKRVFQRHBMZmtWenBUOVdHY21fSVJteEMwQnM5TlB6SHpWdFVXbENHcjhidzJ4Wl8yMnBSQ3hSSVlnNkQ0VTFDeWZFb1hrVk9PYlV3aGRUeDhHNVE2djEyTnZFT2dLU0hIa21XZlhrUmVwZk41Y2w1bEI5UVJEc0ZBakNYalgzeG0wWW01WnJTdF9CcFlSbHpOX2JsaUI1QmV6R3RYOTNrTmd0cXpmRmtiNm1CMzB5NmlBV0hHZE0?oc=5",
-      "source": "Seeking Alpha",
-      "feed": "Google News: RGA",
-      "date": "2026-11-10T23:14:37Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

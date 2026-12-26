@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 40 items
-Generated Fri 25 Dec 2026, 21:13 AST
+Bermuda life & annuity watchlist — last 14 days — 42 items
+Generated Sat 26 Dec 2026, 06:02 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 66 items
+- ✅ **Google News (16 of 16 companies)** — 70 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -52,7 +52,9 @@ Generated Fri 25 Dec 2026, 21:13 AST
 
 ## Venerable
 
-- **2026-12-11** — Haute Living — [How Ed Venerable Built Paragon Homes Into a Luxury Empire](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEczc0x3ci10eW9feVJsdXpFS1pWSXJJZmI5RjQ0TmI3YWhVbklCdUtMOEh1Y1BLUml5V2Y2VWhLQW9SbzB4YXJUdi1qV3NuN3l2TkpnT1dNazE0UnJ6ZjY1bUhuZnM1ekoxRldWRHNIanBYckllVFVmbWF0TjN6V2dNcGFtaTNEdVpvZkEwWDV5alp1M1V6cWdIYlMyc3RSem5xei1kYVdYTG9wQkYtclBGemtIdGhIWkhRMUJB?oc=5)
+- **2026-12-25** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable Emerging Markets Equity Fund (VVDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RFdRdUwzVjdIa0dTR0QzckdGaWlJMy13cGJPYXJrZnpiZzFNNnhwUlRLYmFUMFdjVkxmdWV5NDJVaE5KejczbWd1YTVWdDhyOVN1TUpkMVVfa05pYlRRY0k2SQ?oc=5)
+- **2026-12-23** — Yahoo Finance — [VVLVX Interactive Stock Chart | Venerable Variable Insurance Trust - Venerable Large Cap Index Fund Stock](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XdVpQRjNNQWFoemZoWDJBNEJvTU9BeU4xMVpjcU1UMjY2ejU5WUhUVDBmenI2Rzg4RU1mU3JkQVM0alBFUWdoeDc2MFhEbGM?oc=5)
+- **2026-12-18** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable World Appreciation Allocation Fund (VEDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUEdrUVNMNy1vOHJ5a3I1NmRpZWllZC01MVRUNTliZFVDNEFkTUkzeDlPcGltcGRWcjF0UDVMRWotanJIX3czRHZQZmZEVUFrUXpqaVhMSWVBZ1pvWHBVY2ZzRQ?oc=5)
 
 ## RGA
 

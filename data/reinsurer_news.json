@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:13:39Z",
+  "updated": "2026-12-26T10:02:56Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 0,
+      "count": 5,
       "error": null
     },
     {
@@ -113,6 +113,18 @@
   ],
   "items": [
     {
+      "id": "4e9c1234a708",
+      "title": "Venerable Variable Insurance Trust - Venerable Emerging Markets Equity Fund (VVDVX) Seasonal returns chart",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RFdRdUwzVjdIa0dTR0QzckdGaWlJMy13cGJPYXJrZnpiZzFNNnhwUlRLYmFUMFdjVkxmdWV5NDJVaE5KejczbWd1YTVWdDhyOVN1TUpkMVVfa05pYlRRY0k2SQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-25T23:14:17Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
+      ]
+    },
+    {
       "id": "dacd4e130df5",
       "title": "Bond Out, Loan In: Sagicor Financial (TSX:SFC) Retires Senior Notes Ahead of Schedule",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjUxNFJjU1FoNWlYUGVEbHpDT1VhcGxOUl85SW04YjU0NEd2dW1BWG42VDdtSWI4YmhpRG9mSGJTaG4tTHN1ZUtKd2plUTdFQzhZdlBOZENqNE9xVHNxTzkwYkdoWjVDSFFvVDBSZ20wTktrblJsdVJRTGstZFVpRWNRbmlKd1JYUkhLTzdOREw3SG5hbVlIaEN5QU9heVlmUnNVeWNVTFVkLU56Q1V0TE1XTHg?oc=5",
@@ -122,6 +134,18 @@
       "summary": "",
       "companies": [
         "Sagicor"
+      ]
+    },
+    {
+      "id": "21e569f9687b",
+      "title": "VVLVX Interactive Stock Chart | Venerable Variable Insurance Trust - Venerable Large Cap Index Fund Stock",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XdVpQRjNNQWFoemZoWDJBNEJvTU9BeU4xMVpjcU1UMjY2ejU5WUhUVDBmenI2Rzg4RU1mU3JkQVM0alBFUWdoeDc2MFhEbGM?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-24T02:22:52Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
       ]
     },
     {
@@ -302,6 +326,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "016e6d32dd26",
+      "title": "Venerable Variable Insurance Trust - Venerable World Appreciation Allocation Fund (VEDVX) Seasonal returns chart",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUEdrUVNMNy1vOHJ5a3I1NmRpZWllZC01MVRUNTliZFVDNEFkTUkzeDlPcGltcGRWcjF0UDVMRWotanJIX3czRHZQZmZEVUFrUXpqaVhMSWVBZ1pvWHBVY2ZzRQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed": "Google News: Venerable",
+      "date": "2026-12-18T23:50:37Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
       ]
     },
     {
@@ -677,18 +713,6 @@
       ]
     },
     {
-      "id": "9fa97eedf9d8",
-      "title": "Athene, Apollo's annuity giant, discloses data breach affecting unspecified number of customers",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xyU1BsN0QzN1dCQmkzcjRVa1VVcXdYcjQxNk5IcE02N1BPUHpWX1g2RzZXajVnSF9oUWljXzVTd2xNMU5aT2dxUFNDSWRVZ0FKbnlBQzNsdkFpV1kwMUo0UG9ZZ3JDNVltLXdLenV1UDFSaEtSZ3F3THpQR1lySVhfVjNfRmplTjRqZ1VZWUtYQWU0bkVmVVpVVVpOVmt6VHdn?oc=5",
-      "source": "CEO Economy",
-      "feed": "Google News: Athene",
-      "date": "2026-12-15T01:23:30Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "da9c50070c88",
       "title": "BZS reaps $100,000 Fortitude Re donation",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5",
@@ -707,18 +731,6 @@
       "source": "Briefs Finance",
       "feed": "Google News: Athene",
       "date": "2026-12-14T21:16:00Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "abe2e113a4eb",
-      "title": "Apollo-owned Athene discloses cyberattack that exposed personal data",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5",
-      "source": "MLQ.ai",
-      "feed": "Google News: Athene",
-      "date": "2026-12-14T21:12:38Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -809,6 +821,18 @@
       ]
     },
     {
+      "id": "9fa97eedf9d8",
+      "title": "Athene, Apollo's annuity giant, discloses data breach affecting unspecified number of customers",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xyU1BsN0QzN1dCQmkzcjRVa1VVcXdYcjQxNk5IcE02N1BPUHpWX1g2RzZXajVnSF9oUWljXzVTd2xNMU5aT2dxUFNDSWRVZ0FKbnlBQzNsdkFpV1kwMUo0UG9ZZ3JDNVltLXdLenV1UDFSaEtSZ3F3THpQR1lySVhfVjNfRmplTjRqZ1VZWUtYQWU0bkVmVVpVVVpOVmt6VHdn?oc=5",
+      "source": "CEO Economy",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "f39aea9ea50a",
       "title": "Athene says cyberattack may involve personal information of \u2018substantial number\u2019 of people",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFp1dVhrc1lYUDVvMlVHQkdlWWRQNjZlRFpDYU40c0trTk5HYW9PX3FrZjB2VWotRXdtN3R1dVlWZlAtcmk5WjJwdTUyV1JWSVk0VndoNkZXTl9hcDg0QXBxZFhuNlRXREpvMTlmbHJnSVdMbVFtaHZvdHlCSFpGbzFPbVA0dEt5WGxabVVLNzRFZm8?oc=5",
@@ -849,6 +873,18 @@
       "title": "Athene Data Breach: What the Annuity Company Disclosed",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlODBLTmp2eWs2dk9TdjVjNDhLY2JHcU9WWlRQeUdMRDJaUjZxT3hBYjRwbzYwakFFSmQ2ZVFNbDdSc2FJSHBkNzYxRi1ZMG9OVFYtRVdqR2wzSW9yXzRSUFJ5dDhNT2lDTU1FLVdKWXJ5RkdkazUxWUhR?oc=5",
       "source": "openclassactions.com",
+      "feed": "Google News: Athene",
+      "date": "2026-12-14T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "abe2e113a4eb",
+      "title": "Apollo-owned Athene discloses cyberattack that exposed personal data",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUENEVTZ2UlEzNzYwT3ZFcHRqMFNlVzgybmFxdmM1Y0pQVTB6OFRUWV9EeVdGZjQyNW1rcGFGRmRIOTJtWXZGZzBOLVRkMHRmNDJ2ZEdfb2FMNFFXQ1VfUjBKUDBORG1OSGJQOFNsVThCMTFWd1NSTXl4TWNsTmdZVkJFWmhVMnZaRlE3MFY2VkVTMS0wdUpYajhmTXQybGhmTVpFbnMxNlR6bmM3X1hwMmNHRUtJc3RidU5xNDN3?oc=5",
+      "source": "MLQ.ai",
       "feed": "Google News: Athene",
       "date": "2026-12-14T08:00:00Z",
       "summary": "",

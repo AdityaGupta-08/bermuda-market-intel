@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:02:56Z",
+  "updated": "2026-12-26T17:43:01Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 5,
+      "count": 0,
       "error": null
     },
     {
@@ -112,6 +112,30 @@
     }
   ],
   "items": [
+    {
+      "id": "0e0d0cf9fe14",
+      "title": "Sixth Street Completes Majority Stake Acquisition In Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWVGYzBtSVl4SWZEd1dPbk5zd3d0c2dGMVRkRHFhd3c5UTF2Q1pHMUpCczBaRGNINXQ0UlBKQVVQc3RKNW1oU2dKOTJYclpTZGt4Q21HUkdwQlFHYjJKdXBETzdPaVFlcVIyamhKSnZBMEtqWS1Xci0xWWhieVduR1UxdV9vdXFaS1ZRNg?oc=5",
+      "source": "Pulse 2.0",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-26T14:49:08Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
+    {
+      "id": "429bbd95aad5",
+      "title": "Hannover Re stock: Sixth Street completes Monument Re deal",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObk9tWUhhOEkxWDlBYTI5dS1kS09qU2QtY0VEc2Q3RmZ6N1RqR0RmNm9BRU5wakdWdWphXzQtbFNHTlVqWVpFUzQ1dmhDOEg2WlFaNTQwcU42ZlZYRE9YbktDWWI3MmRUNVAwQ0l3QWEwM19DVDN5enVWZkFGNXloWDhPOVlfM1pvazdOSmZHaE5rRHVWVC1QdENXNFRaR0VxRTJXQ1c4YUpxdklta0ExcnBSN3l0Ym81LVNadA?oc=5",
+      "source": "AD HOC NEWS",
+      "feed": "Google News: Monument Re",
+      "date": "2026-12-26T10:43:46Z",
+      "summary": "",
+      "companies": [
+        "Monument Re"
+      ]
+    },
     {
       "id": "4e9c1234a708",
       "title": "Venerable Variable Insurance Trust - Venerable Emerging Markets Equity Fund (VVDVX) Seasonal returns chart",
@@ -266,6 +290,18 @@
       "summary": "",
       "companies": [
         "Sagicor"
+      ]
+    },
+    {
+      "id": "32a14d4f2706",
+      "title": "Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5",
+      "source": "Stocks Down Under",
+      "feed": "Google News: RGA",
+      "date": "2026-12-22T19:54:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -1337,18 +1373,6 @@
       ]
     },
     {
-      "id": "32a14d4f2706",
-      "title": "Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5",
-      "source": "Stocks Down Under",
-      "feed": "Google News: RGA",
-      "date": "2026-11-27T21:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
       "id": "4c09a46a01e5",
       "title": "Caisse, Ontario Teachers' to exit Catalina Holdings with Apollo buy",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaGVYZnZXUUk4NEZ1d3l1NjBXU1pPUFV4ODRsT0NUQWtPWjB0VVVrZDJPb3dEclhXQkc1NU9YRVhnRFJoWmdvdGhsMHNEWXRkM0Eyd3FxR203dGZtMFhHZQ?oc=5",
@@ -1982,18 +2006,6 @@
       "summary": "",
       "companies": [
         "Sagicor"
-      ]
-    },
-    {
-      "id": "817f055ebe87",
-      "title": "Fortitude Re Completes $3.8 Billion Unum Long Term Care Deal",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5laHlLelZmQTQxV29HR09mN0tJRUExbnd6T3pMbGR2TEZJdElseXV4N2hJbVp5QXNaS1VuZmM3T2xQdzJycUVDemtBc0QwTGZ4dmpqTzBLczFfakt5VXc?oc=5",
-      "source": "\u0987\u09a8\u09cd\u09b8\u09cd\u09af\u09c1\u09b0\u09c7\u09a8\u09cd\u09b8 \u09a8\u09bf\u0989\u099c \u09ac\u09bf\u09a1\u09bf",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-11T10:37:13Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
       ]
     }
   ]

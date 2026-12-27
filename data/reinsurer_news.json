@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:52:40Z",
+  "updated": "2026-12-27T05:49:03Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
@@ -146,6 +146,18 @@
       "summary": "",
       "companies": [
         "Venerable"
+      ]
+    },
+    {
+      "id": "9e0a35ca35eb",
+      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: RGA",
+      "date": "2026-12-24T18:00:02Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -542,18 +554,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "9e0a35ca35eb",
-      "title": "Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News: RGA",
-      "date": "2026-12-16T15:32:45Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     },
     {
@@ -1970,42 +1970,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "57a8cb8ab94b",
-      "title": "Sagicor Financial : Financial Statements (imageSFC Financial Statements Q3 2026)",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3E5V2VDcWpmd21pRklab2ktVmduSlFKRU82SU1uLVA0WDNMeWFmTDQ2Q3dLeHVuY0JYeVVZUWpEempXTzBMcG8xZUZZQ28teEdBcHJkUEFXWW8xN1VpYng5RUdORnN3dU1zc2xUMjk1U2xORmJ3OENRbzhqRWZlajdkbnJoWUh1LW8xSzBRaWZyNFFvQXdsUThlR2VjMFVWZ3YtdUZfWTQyZHBpUDMwc1BVOWhReW1yS0hfcmlmT210UG9yMUlZbA?oc=5",
-      "source": "marketscreener.com",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-11T23:19:05Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "82c67b6e6a8d",
-      "title": "Sagicor Financial : Management Discussion and Analysis (image/SFC MD%26A Q3 2026)",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUFQwdFVpRG45cWZNVy02RENaXzJqR3VKNTdHN0NtRWgwMzZ0MVRBeWlHaEMxdldGZG9yVWdod3Awek4zcUU0OWg0ZDl3YjNMRGRsYlFYV3I2VS1wNDk1cEZ1YjAxSEI1YlFSYUE0aDljSThxSGtfTENTU05IMXYxOGJsX2N1b2tEV2tBMFBqMEVRdDRGSE5xSDZKS0VFZ3VTbVFrVFR5MU5ZdTRUOFRlTGc0TjA0VEdLMG83NjBDRGladTZ5eldtRkxB?oc=5",
-      "source": "www.marketscreener.com",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-11T23:17:05Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "f825ab0ad40b",
-      "title": "Sagicor Financial Reports Third Quarter 2026 Results",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYk1rUmZNd3pqd05MZndrUm1OTDZvY1lNTmRlS2ZWaEJyNlpOelNVTVFBTXdBbWEtMktfODNVWG05akVjRGdpUnNTWERXckI5bnZBRnBfVC1Pd1hfLWJtaTJSR1FxREhqOHFXMzNIcUJIMkxCbm03QUMzZTRXQVNnVWZqVXVMSEZMVFEwZDA4SVotcG1WNHZWT2Y4RTJyck5VSXcyWmJNUmR1S2pZZUNCQl90bw?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-11T23:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     }
   ]

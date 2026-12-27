@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 44 items
-Generated Sat 26 Dec 2026, 17:52 AST
+Generated Sun 27 Dec 2026, 01:49 AST
 
 ## Feed status
 
@@ -60,6 +60,7 @@ Generated Sat 26 Dec 2026, 17:52 AST
 
 ## RGA
 
+- **2026-12-24** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-23** — GuruFocus — [MEX:RGA FCF Margin %: 17.56% — Near Median](https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q3FITXl0dUFtQ3pla2g1bGZ6a2dMSjRzM3JIc1Y4RG0yeUlfSjlneE9PVUV3YjM2d3I4NjA0OVFwRlFHV01wVzFQcEEzbHFrNkdKZHh6d1owWENmYWc?oc=5)
 - **2026-12-23** — GuruFocus — [Reinsurance Group of America Inc Stock Warning Signs | MEX:RGA](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdEk0VnlMNEFCVFFLVjFnTzF3amdPNFhNVTRoRzI2R1dDdXFkcWR0TzlkRGthZmJFajRGUlRWSGRXeXpsTkNiS0RNYVF4TmYyeFlVZGJQUHdSR3gxMFhOMjI5d2FKVXZMR0ZjWmNEaw?oc=5)
 - **2026-12-23** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUozSGNvcGJMendNdW9kem1kSEpxZ19jbDVoMHJXdXNkMXFOY05lX3JzT1VySUJtZGEwQ3pnSVJwaDh5M0R1WGdLWmRPbDhFNU9ZZHRxdVlKa3N0YmZZWlRBYXBPX20wOGgtV3B4ZEhwX0djRG5VMzY1YU1LOC0xOUFwLWhtM3Z5c3c2WDhmMlk?oc=5)
@@ -71,7 +72,6 @@ Generated Sat 26 Dec 2026, 17:52 AST
 - **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 - **2026-12-17** — TradingView — [Can RGA's Investment Portfolio Sustain Earnings Momentum?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5)
 - **2026-12-17** — Moomoo — [TD Cowen Maintains Reinsurance Group of America(RGA.US) With Hold Rating, Raises Target Price to $255](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdm11UXQ0VkRSQmRfdWdudUo0SUxWcmxDTVM2Uy1ZMVdvd3RnYVVxZU01WTNTUC16cVB1RWtuTmk3MjhzeU42eGdEUnNXRkZIUC1kWTdGR1BYZV93dW1LSTVJQUd5bFFDMEVGR3V0UFE2T1Jfb2JtdExINUh5YjdJbmpvemxNaDVCd0dKOUlLUVNXVmltY0RzSFp2VGozZWJBNU5nblNiUVREczQ?oc=5)
-- **2026-12-16** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 
 ## Sagicor
 

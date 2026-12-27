@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:52:35Z",
+  "updated": "2026-12-27T05:49:01Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "1fc3adc121bb",
+      "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
+      "source": "Fortune",
+      "date": "2026-12-26T22:13:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
+      "isNew": false
+    },
     {
       "id": "b5d71775c04a",
       "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
@@ -295,16 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHI1dFRNZXBaQVZ5RUhLWE94ZmpnaGZrMHlRYWU0UzUxSk5nYTFqeHBqZjNzaWUyZmFUWVBtUl9LWjlZYXBYMHNDQnlDQWdjRE5pcGpyUlZDYnE0dmNMczNJNnU4S2txNnpNVEYwSjhIYnlPV0VnMDN5dUNMdVNLSWJYcGthWjNnVUYtQTE4RUEyZXFpYVdVWEJTOHBqTTE0WHAwd093bk1Hc0JQQmQxNEUwVEpYd05NYVE4NTRpNHl2YndIUjFLN2k5QVo?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f5f5589db722",
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "source": "WSJ",
-      "date": "2026-12-17T21:19:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
       "isNew": false
     }
   ]

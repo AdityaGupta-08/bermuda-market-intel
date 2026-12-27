@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:52:35Z",
+  "updated": "2026-12-27T05:49:01Z",
   "naic": [
     {
       "id": "4ac87ab9c68f",
@@ -716,6 +716,16 @@
       "isNew": false
     },
     {
+      "id": "03d00f36763a",
+      "title": "CIMA's Revised Enforcement Manual: Key Takeaways For Boards Of Reinsurers",
+      "date": "2026-10-16",
+      "cat": "Governance",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmhfVzJXZ29jc1ZwWEtocDlPRFdMQ2Q5RFR6YWdjT19lcjVWREJqN3U1RHRoWGdXWGxvZHNNemJsQmhEaE1rWERGSWlQZjJyZ1NZdTNyekdUWTZ2UndhZklQQ2FYcHNMOXdPQmc5NmhYcDdsQVZfclhWMENScDJ0eDdFQW51RWNva25EdHNTVGV4RmJxZVJ6d2VaYnNNSEpBRm9GY0NPUm5PNmMwa3AybFR4VkZ5MHRTZndyazU5VXRYbEZhOGxSLWJGcFM4MEk?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f76375888f43",
       "title": "New CIMA AML Rule and Sanctions Rule: what regulated funds need to consider",
       "date": "2026-10-15",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWg2UUYxY3pnOUZyZ1RoTVhraEItazQ5SVFsdDNzZVlrZlJKdDRHZU9nS2F2dnpVWUJ4blZDNm83UlVhTTZ1M1djYzRNZVZQSlpBa2tQNGtvdzh0cU4yVTktVC0tT25XdTFYeEY0VnRPdzNwTzdWQTd3Zkg5QldiVE8zLXN2MF9qdnJvMWpHX01Vd0I2d0VmaUFtaTQ4ZnhJaDFuWlh5OUxGdElkb2RWbmw2Vy1LcTV3eHdEOFR4RQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "dc304d4b5e76",
-      "title": "CIMA removals hit record high in 2026",
-      "date": "2026-10-03",
-      "cat": "General",
-      "summary": "",
-      "source": "Cayman Compass",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWZjbnpQU052ZXFyRG5tUVYzYlJZVkVTQngyZU5wS2xfNlQyZU9nNDl6a0s5VUxvdnJXdFh6bzVHUHdpTDJZZ0o3d1N6akJYSkZsdVNtUlpvLVRTSVhKNGJsenhvVkhEUVFucnNKak1YS1NYZkM2dC0xeWNYUXpVTks3NEZNQQ?oc=5",
       "isNew": false
     }
   ]

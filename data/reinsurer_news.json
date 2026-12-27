@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:21:28Z",
+  "updated": "2026-12-27T19:50:12Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -64,9 +64,9 @@
     },
     {
       "name": "Google News: RGA",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "name": "Google News: Resolution Re",

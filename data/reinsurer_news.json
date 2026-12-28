@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:50:12Z",
+  "updated": "2026-12-28T01:09:02Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -1922,18 +1922,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "8b4e061c9f9b",
-      "title": "What Explains the Split in Sagicor Financial (TSX:SFC) Quarterly Figures?",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0RTdXpzMzJLbXVBRUJvcGlIemlXQThVRG1zdThZdUpzd0lpa2RkLXNmZTNFaFJQQndJcU00dHlYWHVjS3hpQ0dHRGwyelhYLXJvSzNDaExBZTRBZDY4UTROOTZwakVnbUNQVHYxQUlWcGVuQ2V2cDdQdGVPMDhFLVJpTWZ5a0VkVDFNZm5MUTlNY3NzYVpyODcweUJXTm52M0cwRkdUN2ttdHNrZldnaVNMdFY?oc=5",
-      "source": "Kalkine Media",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-12T20:50:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     }
   ]

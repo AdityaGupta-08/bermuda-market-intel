@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:35:18Z",
+  "updated": "2026-12-28T22:31:25Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 4,
+      "count": 1,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": true,
-      "count": 9,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Prismic Re",
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 5,
+      "count": 7,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -129,7 +129,7 @@
       "title": "Sixth Street Completes Majority Stake Acquisition In Monument Re",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWVGYzBtSVl4SWZEd1dPbk5zd3d0c2dGMVRkRHFhd3c5UTF2Q1pHMUpCczBaRGNINXQ0UlBKQVVQc3RKNW1oU2dKOTJYclpTZGt4Q21HUkdwQlFHYjJKdXBETzdPaVFlcVIyamhKSnZBMEtqWS1Xci0xWWhieVduR1UxdV9vdXFaS1ZRNg?oc=5",
       "source": "Pulse 2.0",
-      "feed": "Google News: Monument Re",
+      "feed": "Google News: Talcott",
       "date": "2026-12-26T14:49:08Z",
       "summary": "",
       "companies": [
@@ -1778,114 +1778,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "9bf0ad5336a7",
-      "title": "CEO Tony Kin Shun Cheng receives 1,727 net shares at Reinsurance Group of America (RGA).",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYkxlSzdDaWVsd0QzMVlqd1k3LVlKbTNFM3pwRm13d1liR0VfSUczaGRVNUtWbVE5QW53WHJnTVQ5Wm1lZGhuRmlYM1NGZmMzR21aLXpHUE5HSkUzREdtMDYxYU9pektKMV9KMjBxWW1LQXV3cEFHOVF5NkNBdzBfU0Z2RXlRMFZrTTdTNUxYaFVDZm9FYlpLSTZVdThKZTNsTTZGQWt0Nmh4VDhBelhWWldWSElBcTJvTE1BaTQzZ0F6ZzQ?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T21:08:53Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "c8438e8b480b",
-      "title": "After 664 shares cover the exercise price, Reinsurance Group of America (RGA) EVP nets 737 shares.",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXhBY1gwTlBnOWtaTi1pd0pYMFV1b3NjYWVjWGlkV3N6VG16MlQ4emd4Zk44SDNKN3R6NHZ0M2tKbDVOeFBDdmJQclpRM3B2NzA3R1o0akxZTDkwMl90S0loSUlrdXhWR1B4SDJQYXl3SEg1bF82bnA4cmN1Z2Vac242SGdBaEVBZ1g4TVFqRnNKbHp4dVRzd2p2bUo4VjdPam1DRkVzeTUxcGdvZ1BDV2xMVi1KVUxfcUh4Ynh6UmtmT0E?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T21:08:28Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "b4ae3ec7e47c",
-      "title": "An adviser exercises stock awards at $129.72 at Reinsurance Group of America (RGA).",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLU1BeWhNNWdSSnZOb3BWTlVTdDVDWkE4ZzVsOHp4SkVOOUljdlJldUxkQTBBdUR6MUU1d3lERThicW9UZXNleEZ4dS05cVMzNHY5VWhJaS1RR3pmME05bjI0a041WGRaVjBQVWktMzJEbExlVzJyemVqTktvTzB2c3BkU1c0ak5adXE3QVBKcnVVbTJhN0o0MGFMUWJ6ZGpyMndjNl81NTVGNWx3UFRJY2RmVkQzWkZ3RVZkekEtMEt3a0U?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T21:07:52Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "32d7d3a81f78",
-      "title": "Athene Holding Ltd. (ATH-PA) Stock Price, News, Quote & History",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcDdZY3lURHgybjVRVEFPWHBsdVpRaHZsMU9lZDdOS2hibHFrY0VJQWNTTXdrdVJHUEtVaWRFam10eDkyem9UWGo5ZzhJMjN2NGhaUQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "feed": "Google News: Athene",
-      "date": "2026-11-13T21:00:02Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
-      "id": "c34c1e41bfc7",
-      "title": "Reinsurance Group of America (RGA) EVP, Global Chief Risk Officer Jonathan Porter Sells 3,852 Shares",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc0ZkMW1pdHNrOEc3clhtWndEZ3c5OEt5d0lNMi1jdDdDaVA5eFp4VmdMMmYxX1ZPb1A1U01HWk1UVFFMd1RIZUZCNVdBcUpmczlwZkJBQzRyYTctellIdVBYNWJaUkpVLVowMlZ5WlZvUmhIMEhuM1BwdlVBM3BUYktROHdkZmxkUUtWWElobWVjUDdjWGtZemM0MFdCYUlwSXNlczBKNjRpeDA1clhJR2UxVGtVRmgxYWFGSnd6c01odGE2OWRPcHVPbS1OdFA5?oc=5",
-      "source": "GuruFocus",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T17:38:11Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "09a3eba98bb9",
-      "title": "After selling 3,852 shares, Reinsurance Group of America (RGA) risk chief holds 11,033.",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa2lVbHMyakNQY1VRa3gwSkpZVkJRbHZsY19ZTS1rQlAxb3NsbEdXUTlXTUF2Wk1JdW41NndqQWtVcjBkNU01dm5zZ3h2WXVqcjRrOGhVZmkzX2cxOC1tTk1fZTdaR1BNQ3NsejVBcXZCMGt0TWF6NjV2c3RNRGtMMk54YXMxTFFGN05OQ0I0S1FGVzQ2LW0tMjZUaU9WNUdXWm9PNzZqWkR2cHRQd3hLLTFkODdwWWRmWm9KTmRTUDB2NHc?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T13:38:42Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "a52ca6357bad",
-      "title": "Sagicor\u2019s Q3 loss masks strong ivari capital position as rates squeeze earnings",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU2pCQTlDYnQzXzh6UGpYMFd4QThJZDFaYXFrbHVMZWh1OE9fb2VIMjJ2SjFYaXp2YnZjQ3lDMzRhRkxJd09kMkhiMVU4eFV5bEp0cU1pOUZzRXQ4SS1BVHA1NUFwOXByZy1uRjNzc2JGR2xnMUt2UFNpa3RyRVpPd0YzT1JlM2Y0OGtaLUNjTWVRODFiR1Y0eWVFWEx0LUdabHdhNm1kbkhfMVdhWnluQTRGTUpmVjdON2ZVOHJERVpHWENDcWNCVzFRZ0JjQ25yTElLS1pPX1ppaFh1M0lrWnNCTjQ?oc=5",
-      "source": "Insurance Business",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-13T13:26:15Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "a161c1ea7ca2",
-      "title": "What is DOWLING & PARTN's Estimate for RGA FY2027 Earnings?",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOG1BX3gyT19pSXNBT2ZVWlUtVUpQNjRuYjhST2I2MFUxeGhTVHU4RHVQTmlseUpjNFFLUFVwTGE1LTdnQjlId1dxUmdiSy1xZ2doZjdQZWJoaThnZl9KWjNpOHhDYXc3NHMyQ3BlQ0VDYTBEaDR3V3EtZG1rVklmV2pDWnp6S0N6NTZiOVZJUXY2OElXVG9pTlNrRHFXY2Q2TkF6MVh4Q2ptTk9ZMEI3a3lRc3N6UUtOQnFJ?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T12:30:35Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "f97b0f94096b",
-      "title": "Is It Smart To Buy Reinsurance Group of America, Incorporated (NYSE:RGA) Before It Goes Ex-Dividend?",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZUNWVGJJRUlwaWdWRkVGRUZmcjJxeC12RXVGS0thUHRTdzBlUnlTMlNSQk1LMkltTzlZMTRQdHNfcDFoZU13VUhELVVMWEx3WmdNWnl4ZUFBSlRKbUxyMURtbFpQX21NTUx1aVNiNWtPang2UlVEMUN6Sk84ZVBiOHdNd1U0UVlxZ3ByTko0ejA0a0FFZG5aN25CcTMtc3pBUVNqMVFDN0VVUGc2OElfMUtKby1Ea2ZtMEpLM19SRl9BOVVtVHpScGxXMUJ5VHpYcVBzaHJ1eFRtZ20weHfSAeMBQVVfeXFMTjJPdnFKQzM1QkhERkV4WDVId2ZLY3JNaWRhSkVEOU1yR3R6X1FTdE5idUZnbDI0UnVNRUpFdmc4ZmZaREloZjZZMm1udVFDWXlvWmRoYVNZU0pMdjZyazNXR2xKLXBpaThoYk15Z3Y4bWdqOWJOY1lCUHdndndIM04tbTNUQ1BuU3RJZ2NlSVEwVXFqOXh4eHVkSk1tVlhjQW9MTnNXUTRsZXB3VGJ4dHBneE5JTmZzQnk3ZkhybjVyNUNfM1pTSXRnSUktb0RpWEtqRlhlOWYyTkp3cXJYRXVBbGs?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T12:28:35Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

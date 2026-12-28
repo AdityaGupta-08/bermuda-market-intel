@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:35:16Z",
+  "updated": "2026-12-28T22:31:22Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "f4548e87080e",
+      "title": "Advisors Asset Management Inc. Makes New $170.97 Million Investment in Amazon.com, Inc. $AMZN",
+      "source": "InsuranceNewsNet",
+      "date": "2026-12-28T14:44:54Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSmd5WE50SlVSWTVoMUUwdjB3RVJrelI3aGQxLVY3MXZYM25WZjZGSjJ0S2hDbms3d1VfSzB0VEFKa2RaSWFQQ2pBbFp3d1hmSXY0NlNBYkhnQUxyMWx3WGZGZEQ2ZzBTVEJQTmJRZ0hINmVtQ1VsZzJRQ25iajhHZ3JpNUFyWnAyZTZJTmVOWm9kVjdFZlZNVGYtQTNsYU1fdVpsZ3o3anY1dHdnSkRMczRjNm15Z0lVRkVDN0pMUUhadHJY?oc=5",
+      "isNew": false
+    },
     {
       "id": "1fc3adc121bb",
       "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
@@ -295,16 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOE9vQWJaTS1iQUE5S3NkSU1UVXpGZXJyVXNCLXdvaUYwWnhDNThSc2lfQzlCcWI5T01yRUFwbnlrRWVSRlBteFdtUkduVjI0NXlXaHVfenl0LUI5TE1sdUlJOG9FNnlwSFpJS1NoVUFsMmloTVBXbUxHV3ExSEF5N2h1UzdHOHkxdG9aNENhNEdESUJSb1QxT3BKU1YxcEVaVjRmVTZaaVloemZXaW5WVHZnbGtfTXExRnVTRWkxSQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "84ea5a72196b",
-      "title": "South Carolina Code Does Not Invalidate Notice And Cooperation Clauses",
-      "source": "Legal 500",
-      "date": "2026-12-18T02:59:05Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHI1dFRNZXBaQVZ5RUhLWE94ZmpnaGZrMHlRYWU0UzUxSk5nYTFqeHBqZjNzaWUyZmFUWVBtUl9LWjlZYXBYMHNDQnlDQWdjRE5pcGpyUlZDYnE0dmNMczNJNnU4S2txNnpNVEYwSjhIYnlPV0VnMDN5dUNMdVNLSWJYcGthWjNnVUYtQTE4RUEyZXFpYVdVWEJTOHBqTTE0WHAwd093bk1Hc0JQQmQxNEUwVEpYd05NYVE4NTRpNHl2YndIUjFLN2k5QVo?oc=5",
       "isNew": false
     }
   ]

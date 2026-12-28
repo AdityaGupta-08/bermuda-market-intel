@@ -1,12 +1,13 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 43 items
-Generated Mon 28 Dec 2026, 07:35 AST
+Bermuda life & annuity watchlist — last 14 days — 41 items
+Generated Mon 28 Dec 2026, 18:31 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 57 items
+- ✅ **Google News (15 of 16 companies)** — 47 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -31,11 +32,6 @@ Generated Mon 28 Dec 2026, 07:35 AST
 ## Wilton Re
 
 - **2026-12-17** — Business Wire — [AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSE5fWG95ZFRvZmFCazVoYkt4OWZGOVR4ZzU1SVdYLWhZUnpLV01GaEJlZnR3RVBHYVFYVUx5RVdpLXhLWHNJRVh0SHQwNUJvQ1ZUQ2taZ3VJTWtyZmUzRm9BblRkcnBmRjkteXExeXlldXBqakFpdHBDQTd1MkxIc2stTmx1NWM4RUptTDlsSnFoX25taEFjdXdYUHdFaThXTUlQTGZtM1liQU4wb1IxeC1jcFVKZE9najdoOVI5WldJZGNR?oc=5)
-
-## Fortitude Re
-
-- **2026-12-14** — Royal Gazette | Bermuda — [BZS reaps $100,000 Fortitude Re donation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWpqdTFzRmhILS1oQzhoSVpBUDVWZUk3Tkk0eF9PU3RaSW5oLV9WTTFBamk0LWl2eVo2WEdJRU1HLUdzWkxlaWoxRzBvVEoteEVfQUlqbWQzVzc1bUhyRERoVXVRZEFvSjhnYUNwT2ZWXzNQM2R6bFQ4Y0l0NFNRLUxuMmtabTdKaDlja2tadUZjcHVraVJsbHQ2T242OHNxMUdfMg?oc=5)
-- **2026-12-14** — Business Wire — [Fortitude Re Donates $100,000 to Bermuda Zoological Society to Support Education and Conservation](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdy1qVUNCSHR2RE9GY21QbGJtSE1HMlFJV0N5Y2ZYV0E5WWZIdnZrbGlHd2t5T1VMSDdZQkxiSExJaHlERmhZLTNyMUtUeGRsb1FocTZudEMxbGkwNG1WNE1KdmQzNlBvTFhOSklWczE3Q2cyZWszcVo5NWotZHU5VHNGcmRXa2ozLUQ0VWFqX2gxQkR3dGZTTUFGbU5vWkpQaS1FeDdRdVZ0THU2RFcwOXJrcDJSX2JRdkRKYXJTelNtaXc4LVJaVXdIa2dqS2F2d1R6dlloeXJ5V0NrTlpMNWVadm5tQ183OHNj?oc=5)
 
 ## Monument Re
 
@@ -79,7 +75,7 @@ Generated Mon 28 Dec 2026, 07:35 AST
 - **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
 - **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
-_No news in the window: Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare, Catalina_
+_No news in the window: Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare, Catalina_
 
 ---
 

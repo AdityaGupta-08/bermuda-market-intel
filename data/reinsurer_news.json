@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:09:02Z",
+  "updated": "2026-12-28T11:35:18Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 19,
+      "count": 16,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "dbb63446895d",
+      "title": "Reinsurance Group of America (MEX:RGA) Total Current Liabilities",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVVNQd0JELVhxVnBWdGhnbG1hLTUwNFYxWHNWNGk0LVZHS2xkc1JJbnI3OFg3cDhCODRpNzNlWk5hejAwcHN4VlVtQlpxeG95aWFHQkMxLUZKNVdIT3drX2puX1Ntb1I1WG92ZzJRWDA4dw?oc=5",
+      "source": "GuruFocus",
+      "feed": "Google News: RGA",
+      "date": "2026-12-27T08:38:20Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
     {
       "id": "0e0d0cf9fe14",
       "title": "Sixth Street Completes Majority Stake Acquisition In Monument Re",
@@ -485,24 +497,24 @@
       ]
     },
     {
-      "id": "b7be5a0947ad",
-      "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ05zSVpWSEQzeFB1N0I4bG9HZnVod3dzWGpCMUVhdy1ycm1LVjlwSnl5N3dncGNUVFprMzB1dFpQaXJ1TU15VVFVV2RLZ3dxaE5wa1Y4TDFXTVRTaDNQejZOeDVRNXNkTS1zTThBWkpCMmlqUVEwVWRhLTFJTXJqZGtXQTE3dGRuMk1GWlFmdk5melNDZGtRck1wbHdteGwyVmwyZFlCdTJoVWcxdnAxS0Rn?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: RGA",
-      "date": "2026-12-17T14:40:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
       "id": "45e633d561dd",
       "title": "TD Cowen Maintains Reinsurance Group of America(RGA.US) With Hold Rating, Raises Target Price to $255",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdm11UXQ0VkRSQmRfdWdudUo0SUxWcmxDTVM2Uy1ZMVdvd3RnYVVxZU01WTNTUC16cVB1RWtuTmk3MjhzeU42eGdEUnNXRkZIUC1kWTdGR1BYZV93dW1LSTVJQUd5bFFDMEVGR3V0UFE2T1Jfb2JtdExINUh5YjdJbmpvemxNaDVCd0dKOUlLUVNXVmltY0RzSFp2VGozZWJBNU5nblNiUVREczQ?oc=5",
       "source": "Moomoo",
       "feed": "Google News: RGA",
       "date": "2026-12-17T12:33:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
+      "id": "b7be5a0947ad",
+      "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHNiWHFpV0NVNG1iT3hrUGtCM2NGYVRCS210WWx0R2NLMFNDMGUtUWd1b0lGakw1WHA2ZHFOdklVV0ItTC1BaVdVVkI4LUlmd3QyYVN2b1pkWEJfY1RvS29uMXFwaURFeFA3ZV9uR1lFN3dSOGg0QXd2RFBWZFFtQ19sdlQzN1h4clFMc29yMzc?oc=5",
+      "source": "Nasdaq",
+      "feed": "Google News: RGA",
+      "date": "2026-12-17T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -1871,54 +1883,6 @@
       "source": "Simply Wall St",
       "feed": "Google News: RGA",
       "date": "2026-11-13T12:28:35Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "3ad749eb8798",
-      "title": "What Sagicor Financial (SFC) Said on Its Q3 Earnings Call",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRTN4a2ZHRHhEaVkzdHc3NDVlVklpeDYwSWl0VEUtckdkMmRjNUpENWJsYnBHTlBlcUUxX2tSbkduYUs4Z1QzNFFSTk0tdlVvbm5CcDZZVnhJWm01VTNjb1VIQzVYVUx2d3N5N2x4WHl6eHY4anYzeTd0WkFjS3hlTmlrc2xnN05fLXp6Z3pzM28yOWtDOS1Tdk5PTkhGalpMS2FCMl96d2J0eEdMemgxdHIzUzFaOXc?oc=5",
-      "source": "TradingView",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-13T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
-      ]
-    },
-    {
-      "id": "4f77553ca287",
-      "title": "Reinsurance Group of America, Incorporated Share Price Live Today \u2013 NYSE:RGA Stock Price, Chart, News, History",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xejRLckJTSDhWYnpwNml0UXljYUt3TEFUU0d5WGVkeEpMeUFqdGRxZW4yZVNSdjJrelEyUE5wbXBkbWtRZmhDRXNWNWc2QjRkdzlMN0c4dDg?oc=5",
-      "source": "Upstox",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "48f760413558",
-      "title": "Reinsurance Group of America (NYSE:RGA) EVP Jonathan Porter Sells 3,852 Shares of Stock",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUzBfdU5NQTJTTWdYaENuUHNTc1l1cXhMRU01V1BsUURmNUV0QTIwanRXekU3ZGtpODItU3BUd3BaX01pUjZLd2M4T2hxMXJiZFVEeEk2NEFlcDZzZWtTUVEzQXNuT0RyTzFhV0M5TFAxZV9teVk4M2lTcWN6WEh4NnhlQVNHMW1vWnZwUXVGRTJuTXE0QUUwSmFNWEowRF9hQXQ4OF85ZWlHTWJlQW1lTTJ1UTkzNmEzVzYyenlFb3BLdEw1X3cxR0xWV0xjb2ZhNkZkMHpENGQ1R2RRMktZ?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "b3ce63a7ad5e",
-      "title": "Reinsurance Group (RGA) Gets a Buy from Wells Fargo",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzlMOFlnbjg0RHFNelpzdm5mTHZYT0N5SW5YZ1pHWUhJT004MGRWSTREUFZUUUJwX2pZQXRNdkl6aEY3WEMyWjA2SUZhQk5UZXl3Z21vTkdrWlFyWFdmbUp1SlZ0SEx2S3VLNWFVRDhmU3ZiUVpLV2ljR1hHMEU0SVhTY19rcjAxa0J1Z3ZucmhrLUR3X3V0dmcyMHZGZ3o5RGtRbGoxNExaM1FfdERKLWdKeWNMVm13Mks4MDlnVXk0MGZLdG9LT0xDc1BtUQ?oc=5",
-      "source": "The Globe and Mail",
-      "feed": "Google News: RGA",
-      "date": "2026-11-13T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:31:22Z",
+  "updated": "2026-12-29T07:10:45Z",
   "naic": [
     {
       "id": "4ac87ab9c68f",
@@ -546,6 +546,16 @@
       "isNew": false
     },
     {
+      "id": "0a35d048a71b",
+      "title": "Cayman insurance: growth meets greater scrutiny",
+      "date": "2026-12-02",
+      "cat": "Capital/Solvency",
+      "summary": "",
+      "source": "Captive International",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2pYandBeElYdlZwY2NhQTA2UnVHcmpPNkZsOHhUak1CNHlCdTVSMjBVZVUtOFdiSUxzWmdUQVAtYVFianhKRjgyZl9XVzVYNEJvMG5sMGxqWW51ckI2dnFrU3VWZjlSS3FvT3Fjb25HcWFaS0dKUnlwcFhLUlNCR2poQ29WdU41TG1j?oc=5",
+      "isNew": false
+    },
+    {
       "id": "c10dcb23965a",
       "title": "Cayman Regulator Proposes Revoking Francis Drake Licence",
       "date": "2026-12-01",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "Cayman News Service",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWtQR25DUlFIMWV0d25acjVVTWtncDFkSE0tdDZ0a281dDBMaHYwUFpKaHl5OU95ZHBYQktXZVJqV1pseDV5ZGk0MzZ0YjlRTmRCdGZLRndJcmZaMnRyVFhxTEhXb1pvcFhoNmNIbFJVYmNtQmo4RWU2ZjhBM2Y5ci01SjB1QjloMUU4and2WTk?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "19e52e2060af",
-      "title": "Cayman Islands Digital Assets - October 2026 Update",
-      "date": "2026-10-14",
-      "cat": "Investment",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWg2UUYxY3pnOUZyZ1RoTVhraEItazQ5SVFsdDNzZVlrZlJKdDRHZU9nS2F2dnpVWUJ4blZDNm83UlVhTTZ1M1djYzRNZVZQSlpBa2tQNGtvdzh0cU4yVTktVC0tT25XdTFYeEY0VnRPdzNwTzdWQTd3Zkg5QldiVE8zLXN2MF9qdnJvMWpHX01Vd0I2d0VmaUFtaTQ4ZnhJaDFuWlh5OUxGdElkb2RWbmw2Vy1LcTV3eHdEOFR4RQ?oc=5",
       "isNew": false
     }
   ]

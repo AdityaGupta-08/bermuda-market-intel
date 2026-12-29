@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:31:25Z",
+  "updated": "2026-12-29T07:10:47Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "name": "Google News: Prismic Re",
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": null
     },
     {
@@ -129,7 +129,7 @@
       "title": "Sixth Street Completes Majority Stake Acquisition In Monument Re",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWVGYzBtSVl4SWZEd1dPbk5zd3d0c2dGMVRkRHFhd3c5UTF2Q1pHMUpCczBaRGNINXQ0UlBKQVVQc3RKNW1oU2dKOTJYclpTZGt4Q21HUkdwQlFHYjJKdXBETzdPaVFlcVIyamhKSnZBMEtqWS1Xci0xWWhieVduR1UxdV9vdXFaS1ZRNg?oc=5",
       "source": "Pulse 2.0",
-      "feed": "Google News: Talcott",
+      "feed": "Google News: Monument Re",
       "date": "2026-12-26T14:49:08Z",
       "summary": "",
       "companies": [
@@ -158,6 +158,18 @@
       "summary": "",
       "companies": [
         "Venerable"
+      ]
+    },
+    {
+      "id": "62b6e0846a07",
+      "title": "Reinsurance Group Of America Stock Price Forecast. Should You Buy RGA?",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45aTFRT2lnNkpldjFaRGNEM0JtMk5KRGpOWjU3eXRBaFQxYWpLTEhubXdUQms1WWt0QjVNZEhaX0VFWW5kU1Jr?oc=5",
+      "source": "StockInvest.us",
+      "feed": "Google News: RGA",
+      "date": "2026-12-24T22:45:07Z",
+      "summary": "",
+      "companies": [
+        "RGA"
       ]
     },
     {
@@ -509,6 +521,18 @@
       ]
     },
     {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaVk2V3lqeFAzb0VGdjRMdENveExDZEhiaWNYNUx4S1FDUDhfZEFpNUFhOHpsRV83Y3pHNjJJYTNwczhwT2htOHloZ0dvTDB5eDBfM1hLZzRfNXVqSFlBTzExclhSTU5WTEgtTVdleVRXLUZ3WkJkQWg3dzdJVUd0bnQ1TXVhNXlmWU5PMm1CQVNtM2lTSUFqdHNqQ3U2elVEc3JGWVZLejdnX1dHWFE?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-17T12:27:55Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
       "id": "b7be5a0947ad",
       "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHNiWHFpV0NVNG1iT3hrUGtCM2NGYVRCS210WWx0R2NLMFNDMGUtUWd1b0lGakw1WHA2ZHFOdklVV0ItTC1BaVdVVkI4LUlmd3QyYVN2b1pkWEJfY1RvS29uMXFwaURFeFA3ZV9uR1lFN3dSOGg0QXd2RFBWZFFtQ19sdlQzN1h4clFMc29yMzc?oc=5",
@@ -662,18 +686,6 @@
       "summary": "",
       "companies": [
         "Athene"
-      ]
-    },
-    {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-15T13:19:28Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     },
     {
@@ -1754,30 +1766,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "7e368f9c9c41",
-      "title": "Reinsurance Group (RGA) Q3 2026 Earnings Report - Results, Call & Slides",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VWHhVNEY1S0g3eEZxd2JuOWlGdzV4TVVCMVhXd0pxNWpISllQN3d0LTVNcF9wRktIMUgwMVFNRGVUUkN4VkdVR3l6blplYTZHVDhJM0FKU0JtYXZhZHpoRzlVMXJJQXZHNE9r?oc=5",
-      "source": "TipRanks",
-      "feed": "Google News: RGA",
-      "date": "2026-11-14T00:30:03Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "40b17082cccd",
-      "title": "Athene and Apollo entities report shared power over 608,000 Calamos (CSQ) Series F preferred shares.",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPay1TbGthYW1HQVpLZGx2ZENEck5YeWJ3RTVkajk4MU4tanVmMDhuNFBmRFBEei1RSXU3ZFlqZTVkQlpxWGUwalNHV2pTLWlpcXZEeGFyVW1zSUhsb0RLbmtsYUlNZTlaNUVDbkRZdXJuQjJIWmxOYy1jUTMzQUNUOTZEQ2FBZ2F4aUF1U1o3VW5pUGtGSTZpVWdpZ1hkc0JHR0pYTHFHbnYyQzlRajktN0NiMlU3SjJVTjZkTTZtWUROYnU1TFVvSm13?oc=5",
-      "source": "Stock Titan",
-      "feed": "Google News: Athene",
-      "date": "2026-11-13T23:59:05Z",
-      "summary": "",
-      "companies": [
-        "Athene"
       ]
     }
   ]

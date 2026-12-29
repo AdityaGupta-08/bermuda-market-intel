@@ -1,13 +1,12 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 41 items
-Generated Mon 28 Dec 2026, 18:31 AST
+Generated Tue 29 Dec 2026, 03:10 AST
 
 ## Feed status
 
-- ✅ **Google News (15 of 16 companies)** — 47 items
+- ✅ **Google News (16 of 16 companies)** — 54 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
@@ -45,7 +44,7 @@ Generated Mon 28 Dec 2026, 18:31 AST
 
 ## Talcott
 
-- **2026-12-15** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
+- **2026-12-17** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaVk2V3lqeFAzb0VGdjRMdENveExDZEhiaWNYNUx4S1FDUDhfZEFpNUFhOHpsRV83Y3pHNjJJYTNwczhwT2htOHloZ0dvTDB5eDBfM1hLZzRfNXVqSFlBTzExclhSTU5WTEgtTVdleVRXLUZ3WkJkQWg3dzdJVUd0bnQ1TXVhNXlmWU5PMm1CQVNtM2lTSUFqdHNqQ3U2elVEc3JGWVZLejdnX1dHWFE?oc=5)
 
 ## Venerable
 
@@ -56,6 +55,7 @@ Generated Mon 28 Dec 2026, 18:31 AST
 ## RGA
 
 - **2026-12-27** — GuruFocus — [Reinsurance Group of America (MEX:RGA) Total Current Liabilities](https://news.google.com/rss/articles/CBMickFVX3lxTE1uVVNQd0JELVhxVnBWdGhnbG1hLTUwNFYxWHNWNGk0LVZHS2xkc1JJbnI3OFg3cDhCODRpNzNlWk5hejAwcHN4VlVtQlpxeG95aWFHQkMxLUZKNVdIT3drX2puX1Ntb1I1WG92ZzJRWDA4dw?oc=5)
+- **2026-12-24** — StockInvest.us — [Reinsurance Group Of America Stock Price Forecast. Should You Buy RGA?](https://news.google.com/rss/articles/CBMiR0FVX3lxTE45aTFRT2lnNkpldjFaRGNEM0JtMk5KRGpOWjU3eXRBaFQxYWpLTEhubXdUQms1WWt0QjVNZEhaX0VFWW5kU1Jr?oc=5)
 - **2026-12-24** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-23** — GuruFocus — [MEX:RGA FCF Margin %: 17.56% — Near Median](https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q3FITXl0dUFtQ3pla2g1bGZ6a2dMSjRzM3JIc1Y4RG0yeUlfSjlneE9PVUV3YjM2d3I4NjA0OVFwRlFHV01wVzFQcEEzbHFrNkdKZHh6d1owWENmYWc?oc=5)
 - **2026-12-23** — GuruFocus — [Reinsurance Group of America Inc Stock Warning Signs | MEX:RGA](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdEk0VnlMNEFCVFFLVjFnTzF3amdPNFhNVTRoRzI2R1dDdXFkcWR0TzlkRGthZmJFajRGUlRWSGRXeXpsTkNiS0RNYVF4TmYyeFlVZGJQUHdSR3gxMFhOMjI5d2FKVXZMR0ZjWmNEaw?oc=5)
@@ -66,7 +66,6 @@ Generated Mon 28 Dec 2026, 18:31 AST
 - **2026-12-20** — GuruFocus — [VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5)
 - **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
 - **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
-- **2026-12-17** — Moomoo — [TD Cowen Maintains Reinsurance Group of America(RGA.US) With Hold Rating, Raises Target Price to $255](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdm11UXQ0VkRSQmRfdWdudUo0SUxWcmxDTVM2Uy1ZMVdvd3RnYVVxZU01WTNTUC16cVB1RWtuTmk3MjhzeU42eGdEUnNXRkZIUC1kWTdGR1BYZV93dW1LSTVJQUd5bFFDMEVGR3V0UFE2T1Jfb2JtdExINUh5YjdJbmpvemxNaDVCd0dKOUlLUVNXVmltY0RzSFp2VGozZWJBNU5nblNiUVREczQ?oc=5)
 
 ## Sagicor
 

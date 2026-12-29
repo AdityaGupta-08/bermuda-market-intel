@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:31:27.466212Z",
+  "updated": "2026-12-29T07:10:48.979821Z",
   "summary": {
     "active": 16,
     "fallback": 1,
@@ -9,7 +9,7 @@
     {
       "source": "Artemis.bm",
       "feeds": "Bermuda reinsurer news monitor",
-      "last_attempt": "2026-12-28T22:31:27.462608Z",
+      "last_attempt": "2026-12-29T07:10:48.976772Z",
       "last_success": "2026-11-17T16:04:04.184468Z",
       "fallback": "own_history",
       "note": "HTTPError: HTTP Error 403: Forbidden",
@@ -18,7 +18,7 @@
     {
       "source": "Bank of England",
       "feeds": "GBP gilt curve",
-      "last_attempt": "2026-12-28T22:29:03.713990Z",
+      "last_attempt": "2026-12-29T07:08:43.059322Z",
       "last_success": null,
       "fallback": "Investing/TE scrape",
       "note": null,
@@ -27,7 +27,7 @@
     {
       "source": "BIS (CPI)",
       "feeds": "JP / UK / IN inflation fallback",
-      "last_attempt": "2026-12-28T22:30:42.705341Z",
+      "last_attempt": "2026-12-29T07:10:24.046199Z",
       "last_success": "2026-12-23T01:27:58.387973Z",
       "fallback": null,
       "note": null,
@@ -36,7 +36,7 @@
     {
       "source": "BMA",
       "feeds": "EBS discount rates",
-      "last_attempt": "2026-12-28T22:30:16.064733Z",
+      "last_attempt": "2026-12-29T07:10:12.819200Z",
       "last_success": "2026-08-04T19:58:15.923077Z",
       "fallback": null,
       "note": "latest quarter 2026-03-31; expected 2026-09-30",
@@ -45,8 +45,8 @@
     {
       "source": "BMA updates",
       "feeds": "BMA regulatory publications",
-      "last_attempt": "2026-12-28T22:31:24.730840Z",
-      "last_success": "2026-12-28T22:31:24.730840Z",
+      "last_attempt": "2026-12-29T07:10:46.821693Z",
+      "last_success": "2026-12-29T07:10:46.821693Z",
       "fallback": null,
       "note": "25 items",
       "status": "active"
@@ -54,8 +54,8 @@
     {
       "source": "Cayman updates",
       "feeds": "Cayman regulatory publications",
-      "last_attempt": "2026-12-28T22:31:25.742331Z",
-      "last_success": "2026-12-28T22:31:25.742331Z",
+      "last_attempt": "2026-12-29T07:10:47.684897Z",
+      "last_success": "2026-12-29T07:10:47.684897Z",
       "fallback": null,
       "note": "25 items",
       "status": "active"
@@ -63,8 +63,8 @@
     {
       "source": "ECB SDW",
       "feeds": "EUR AAA govt curve",
-      "last_attempt": "2026-12-28T22:29:21.518101Z",
-      "last_success": "2026-12-28T22:29:21.518101Z",
+      "last_attempt": "2026-12-29T07:09:17.587890Z",
+      "last_success": "2026-12-29T07:09:17.587890Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -72,7 +72,7 @@
     {
       "source": "FBIL",
       "feeds": "India G-Sec curve",
-      "last_attempt": "2026-12-28T22:29:22.579299Z",
+      "last_attempt": "2026-12-29T07:09:18.692916Z",
       "last_success": null,
       "fallback": "Investing/TE/FRED",
       "note": null,
@@ -81,8 +81,8 @@
     {
       "source": "FiscalData Treasury",
       "feeds": "USA WAM (MSPD)",
-      "last_attempt": "2026-12-28T22:31:13.894408Z",
-      "last_success": "2026-12-28T22:31:13.894408Z",
+      "last_attempt": "2026-12-29T07:10:37.965551Z",
+      "last_success": "2026-12-29T07:10:37.965551Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -90,8 +90,8 @@
     {
       "source": "FRED",
       "feeds": "rates / spreads / FX reference data; credit spreads (ICE BofA OAS)",
-      "last_attempt": "2026-12-28T22:31:06.453232Z",
-      "last_success": "2026-12-28T22:31:06.453232Z",
+      "last_attempt": "2026-12-29T07:10:32.452152Z",
+      "last_success": "2026-12-29T07:10:32.452152Z",
       "fallback": null,
       "note": "9/9 series returned data; credit status=ok",
       "status": "active"
@@ -99,8 +99,8 @@
     {
       "source": "Google News (market)",
       "feeds": "market & insurance news feed",
-      "last_attempt": "2026-12-28T22:31:22.249545Z",
-      "last_success": "2026-12-28T22:31:22.249545Z",
+      "last_attempt": "2026-12-29T07:10:45.133007Z",
+      "last_success": "2026-12-29T07:10:45.133007Z",
       "fallback": null,
       "note": "4/4 topic feeds returned data",
       "status": "active"
@@ -108,16 +108,16 @@
     {
       "source": "Google News (reinsurers)",
       "feeds": "Bermuda reinsurer news monitor",
-      "last_attempt": "2026-12-28T22:31:27.462610Z",
-      "last_success": "2026-12-28T22:31:27.462598Z",
-      "fallback": "own_history",
-      "note": "47 items; HTTPError: HTTP Error 429: Too Many Requests",
+      "last_attempt": "2026-12-29T07:10:48.976762Z",
+      "last_success": "2026-12-29T07:10:48.976762Z",
+      "fallback": null,
+      "note": "54 items",
       "status": "active"
     },
     {
       "source": "Investing.com",
       "feeds": "yield scrapes",
-      "last_attempt": "2026-12-28T22:29:22.725791Z",
+      "last_attempt": "2026-12-29T07:09:18.839522Z",
       "last_success": "2026-12-27T19:48:44.246817Z",
       "fallback": null,
       "note": null,
@@ -126,8 +126,8 @@
     {
       "source": "MOF Japan",
       "feeds": "JGB curve",
-      "last_attempt": "2026-12-28T22:28:59.831297Z",
-      "last_success": "2026-12-28T22:28:59.831297Z",
+      "last_attempt": "2026-12-29T07:08:40.300677Z",
+      "last_success": "2026-12-29T07:08:40.300677Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -135,7 +135,7 @@
     {
       "source": "MOF Japan (WAM)",
       "feeds": "JGB weighted avg maturity",
-      "last_attempt": "2026-12-28T22:31:16.100717Z",
+      "last_attempt": "2026-12-29T07:10:40.559335Z",
       "last_success": null,
       "fallback": "cache",
       "note": null,
@@ -144,17 +144,17 @@
     {
       "source": "My Annuity Store",
       "feeds": "MYGA new-money spreads by rating",
-      "last_attempt": "2026-12-28T22:30:45.008299Z",
-      "last_success": "2026-12-28T22:30:45.008299Z",
+      "last_attempt": "2026-12-29T07:10:25.130207Z",
+      "last_success": "2026-12-29T07:10:25.130207Z",
       "fallback": null,
-      "note": "190 carrier quotes from 375 products, state FL",
+      "note": "cached (<20h); rates move weekly at most",
       "status": "active"
     },
     {
       "source": "NAIC updates",
       "feeds": "NAIC regulatory publications",
-      "last_attempt": "2026-12-28T22:31:23.563268Z",
-      "last_success": "2026-12-28T22:31:23.563268Z",
+      "last_attempt": "2026-12-29T07:10:46.113916Z",
+      "last_success": "2026-12-29T07:10:46.113916Z",
       "fallback": null,
       "note": "25 items",
       "status": "active"
@@ -162,7 +162,7 @@
     {
       "source": "NSE",
       "feeds": "USD/INR forwards",
-      "last_attempt": "2026-12-28T22:30:24.756934Z",
+      "last_attempt": "2026-12-29T07:10:18.878188Z",
       "last_success": null,
       "fallback": "Investing forwards / Yahoo futures",
       "note": null,
@@ -171,8 +171,8 @@
     {
       "source": "NY Fed",
       "feeds": "SOFR rates",
-      "last_attempt": "2026-12-28T22:29:33.264820Z",
-      "last_success": "2026-12-28T22:29:33.264820Z",
+      "last_attempt": "2026-12-29T07:09:27.620256Z",
+      "last_success": "2026-12-29T07:09:27.620256Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -180,8 +180,8 @@
     {
       "source": "OECD (CPI)",
       "feeds": "JP / UK / IN inflation",
-      "last_attempt": "2026-12-28T22:30:44.371722Z",
-      "last_success": "2026-12-28T22:30:44.371722Z",
+      "last_attempt": "2026-12-29T07:10:25.102658Z",
+      "last_success": "2026-12-29T07:10:25.102658Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -189,7 +189,7 @@
     {
       "source": "OECD (WAM)",
       "feeds": "Germany weighted avg maturity (EUR proxy)",
-      "last_attempt": "2026-12-28T22:31:16.100731Z",
+      "last_attempt": "2026-12-29T07:10:40.559349Z",
       "last_success": null,
       "fallback": "cache",
       "note": null,
@@ -198,7 +198,7 @@
     {
       "source": "Reinsurance News",
       "feeds": "Bermuda reinsurer news monitor",
-      "last_attempt": "2026-12-28T22:31:27.462612Z",
+      "last_attempt": "2026-12-29T07:10:48.976774Z",
       "last_success": "2026-11-15T06:35:28.380179Z",
       "fallback": "own_history",
       "note": "HTTPError: HTTP Error 403: Forbidden",
@@ -207,8 +207,8 @@
     {
       "source": "SEC EDGAR",
       "feeds": "PE reinsurer spread disclosures",
-      "last_attempt": "2026-12-28T22:31:17.974087Z",
-      "last_success": "2026-12-28T22:31:17.974087Z",
+      "last_attempt": "2026-12-29T07:10:42.039697Z",
+      "last_success": "2026-12-29T07:10:42.039697Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -216,8 +216,8 @@
     {
       "source": "TradingEconomics",
       "feeds": "bond yield tables; Gold spot",
-      "last_attempt": "2026-12-28T22:30:16.581367Z",
-      "last_success": "2026-12-28T22:30:16.581367Z",
+      "last_attempt": "2026-12-29T07:10:13.227679Z",
+      "last_success": "2026-12-29T07:10:13.227679Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -225,7 +225,7 @@
     {
       "source": "UK DMO (WAM)",
       "feeds": "gilt weighted avg maturity",
-      "last_attempt": "2026-12-28T22:31:16.100729Z",
+      "last_attempt": "2026-12-29T07:10:40.559347Z",
       "last_success": null,
       "fallback": "cache",
       "note": null,
@@ -234,8 +234,8 @@
     {
       "source": "US Treasury",
       "feeds": "UST curve",
-      "last_attempt": "2026-12-28T22:28:59.233447Z",
-      "last_success": "2026-12-28T22:28:59.233447Z",
+      "last_attempt": "2026-12-29T07:08:39.624386Z",
+      "last_success": "2026-12-29T07:08:39.624386Z",
       "fallback": null,
       "note": null,
       "status": "active"
@@ -243,8 +243,8 @@
     {
       "source": "Yahoo Finance",
       "feeds": "futures / spot prices",
-      "last_attempt": "2026-12-28T22:30:24.196758Z",
-      "last_success": "2026-12-28T22:30:22.728925Z",
+      "last_attempt": "2026-12-29T07:10:18.253259Z",
+      "last_success": "2026-12-29T07:10:17.181978Z",
       "fallback": null,
       "note": null,
       "status": "active"

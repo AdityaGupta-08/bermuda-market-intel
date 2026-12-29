@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 41 items
-Generated Tue 29 Dec 2026, 13:18 AST
+Generated Tue 29 Dec 2026, 19:41 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 48 items
+- ✅ **Google News (16 of 16 companies)** — 49 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -30,7 +30,7 @@ Generated Tue 29 Dec 2026, 13:18 AST
 
 ## Wilton Re
 
-- **2026-12-17** — Business Wire — [AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSE5fWG95ZFRvZmFCazVoYkt4OWZGOVR4ZzU1SVdYLWhZUnpLV01GaEJlZnR3RVBHYVFYVUx5RVdpLXhLWHNJRVh0SHQwNUJvQ1ZUQ2taZ3VJTWtyZmUzRm9BblRkcnBmRjkteXExeXlldXBqakFpdHBDQTd1MkxIc2stTmx1NWM4RUptTDlsSnFoX25taEFjdXdYUHdFaThXTUlQTGZtM1liQU4wb1IxeC1jcFVKZE9najdoOVI5WldJZGNR?oc=5)
+- **2026-12-17** — Yahoo Finance — [AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzNRYzJBOG4xaTdSNHdQSW9QZWtrdDYwdHlyNHo3QWxJOUV1eXJkYVk2c1BVQWQ4c2dtV3ZnbjdzVlpVSkRueXRTbFhsWWRFbDNSWl8tZGYzQVJwZlVPSDVqZFVjek1DNE42MjFGSzZDbEdOQ29TSTZ1dVVBeXY5S0pUZVNBZmZLa3R6MTY0alVTc25RMHc?oc=5)
 
 ## Monument Re
 
@@ -44,7 +44,7 @@ Generated Tue 29 Dec 2026, 13:18 AST
 
 ## Talcott
 
-- **2026-12-17** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaVk2V3lqeFAzb0VGdjRMdENveExDZEhiaWNYNUx4S1FDUDhfZEFpNUFhOHpsRV83Y3pHNjJJYTNwczhwT2htOHloZ0dvTDB5eDBfM1hLZzRfNXVqSFlBTzExclhSTU5WTEgtTVdleVRXLUZ3WkJkQWg3dzdJVUd0bnQ1TXVhNXlmWU5PMm1CQVNtM2lTSUFqdHNqQ3U2elVEc3JGWVZLejdnX1dHWFE?oc=5)
+- **2026-12-22** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQy1PRTAwcC0xd0VDSG9NQlBZUXFwZlZVZC0wZnNBZDlveFYzd2hOaXFXNWZzREF3bHlNRXlWd3dPeFNTeUprRDlsTmpZazVDb283LXNJZU42MHVRV0JSQTJJLVN2U1NCeUVKSy1vQUFNUzNmdlNQTzBINTRueERwNGVhUm1qQ1hPRE90M05OTjA1NVAxVmdRdVFuY3V0QzRDdHZHc3dOWk82M3pydWc?oc=5)
 
 ## Venerable
 
@@ -59,13 +59,13 @@ Generated Tue 29 Dec 2026, 13:18 AST
 - **2026-12-24** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
 - **2026-12-23** — GuruFocus — [MEX:RGA FCF Margin %: 17.56% — Near Median](https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Q3FITXl0dUFtQ3pla2g1bGZ6a2dMSjRzM3JIc1Y4RG0yeUlfSjlneE9PVUV3YjM2d3I4NjA0OVFwRlFHV01wVzFQcEEzbHFrNkdKZHh6d1owWENmYWc?oc=5)
 - **2026-12-23** — GuruFocus — [Reinsurance Group of America Inc Stock Warning Signs | MEX:RGA](https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdEk0VnlMNEFCVFFLVjFnTzF3amdPNFhNVTRoRzI2R1dDdXFkcWR0TzlkRGthZmJFajRGUlRWSGRXeXpsTkNiS0RNYVF4TmYyeFlVZGJQUHdSR3gxMFhOMjI5d2FKVXZMR0ZjWmNEaw?oc=5)
+- **2026-12-23** — StockTitan — [Reinsurance Group of America EVP To Receives 519 Shares](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVlXV3lkemlGV096MUJQYmRKZkxIM1BkWjhvNVZlSG9YajhrNjVwbjhKaGU1V2RWdmVaMVVyZUdqQmQ3MUd1QndpTW1RbGgwUDRXRlg1eDY1TXhtM3RXdldFbEN1RlItTFhFTGp1Vl9qZXhhaDVzcGFUWjFmYjZFMV85SXI2ZzJrN2I1N0hUS3hZQVpIRWgyNEhvNmNIWmRIQWV2OG9xdmdrRHkza1FHeWZJU25PYnRmV2pyalZxNW5jRWM?oc=5)
 - **2026-12-23** — Yahoo Finance — [Reinsurance Group of America, I (RGA) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUozSGNvcGJMendNdW9kem1kSEpxZ19jbDVoMHJXdXNkMXFOY05lX3JzT1VySUJtZGEwQ3pnSVJwaDh5M0R1WGdLWmRPbDhFNU9ZZHRxdVlKa3N0YmZZWlRBYXBPX20wOGgtV3B4ZEhwX0djRG5VMzY1YU1LOC0xOUFwLWhtM3Z5c3c2WDhmMlk?oc=5)
 - **2026-12-22** — Stocks Down Under — [Reinsurance Group of America Inc (NYSE:RGA) Share Price, Forecast & Analysis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNjlzd240dEZGUHYtZmRtNzc0TlNDb0lGeG0wdVVDcll2bEtfU25pckxVQUhSX1Z1eTBJZW1LV00zbUI1a1NUTkVJcHF2WXMtdkE?oc=5)
 - **2026-12-22** — TradingView — [Reinsurance Group of America, Incorporated Market Cap – NYSE:RGA](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5)
 - **2026-12-22** — Yahoo Finance — [Should Value Investors Buy Reinsurance Group of America (RGA) Stock?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQclZSMUM0SzdFanlWM3o0dGNlX0RUZzhpdTI2eURnUy0yZlVpRG9qbnB6cUt6a0RmdFMzblJ4N2trbHdhNVhOMEU2dzlobjIzY3V3MHBBWUhFSF9PVzV4eUJrU2hEWUtOdWRfeVJNOFVBc3YwVWZIU09Vdk5FOEUzZlBVMWhFSTlNaldrdmIzZWlNNGp3V1ptRFRNdWpUbnR1X3hhQg?oc=5)
 - **2026-12-20** — GuruFocus — [VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5)
 - **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
-- **2026-12-18** — MarketBeat — [RGA News Today | Why did Reinsurance Group of America stock go down today? $RGA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTkZMQmR5MUVtYnBhZTFYUjFsejdhWmhCMUM5eTNSOFdoQUJDQTVod0V6RC1yMGNnOWRCajUxUmEyTEtlcUNVUWZ0LUFoLXpuTVl3NUJ5bkI5bFFv?oc=5)
 
 ## Sagicor
 

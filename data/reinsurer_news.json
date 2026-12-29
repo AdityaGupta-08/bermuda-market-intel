@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:18:20Z",
+  "updated": "2026-12-29T23:41:37Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -233,6 +233,18 @@
       ]
     },
     {
+      "id": "bf839be559a9",
+      "title": "Reinsurance Group of America EVP To Receives 519 Shares",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVlXV3lkemlGV096MUJQYmRKZkxIM1BkWjhvNVZlSG9YajhrNjVwbjhKaGU1V2RWdmVaMVVyZUdqQmQ3MUd1QndpTW1RbGgwUDRXRlg1eDY1TXhtM3RXdldFbEN1RlItTFhFTGp1Vl9qZXhhaDVzcGFUWjFmYjZFMV85SXI2ZzJrN2I1N0hUS3hZQVpIRWgyNEhvNmNIWmRIQWV2OG9xdmdrRHkza1FHeWZJU25PYnRmV2pyalZxNW5jRWM?oc=5",
+      "source": "StockTitan",
+      "feed": "Google News: RGA",
+      "date": "2026-12-23T21:29:40Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "3a766db1b597",
       "title": "Sixth Street completes Monument Re acquisition",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0twanlvdmRkTlFOUXpBem5HVlllazhqU3UyeVRxUTZ6aG82WXlaVFUyQWE5RGpPRmZGaEZRS0dvTE5iY2lwS0dRdl82czgzZTJLWTR1ejdJUUVMQlJMUjFXckh5eE43UE9LYUFxTGIycUU0RWdnUWxJdlJzZ1JVTE1ob2hfdnBJckVSdURSbzZCNktGb3lqbWdJZnhfNDZINkI0cVl1T0F5VlJ5Tm85aEt4TXg?oc=5",
@@ -365,6 +377,18 @@
       ]
     },
     {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQy1PRTAwcC0xd0VDSG9NQlBZUXFwZlZVZC0wZnNBZDlveFYzd2hOaXFXNWZzREF3bHlNRXlWd3dPeFNTeUprRDlsTmpZazVDb283LXNJZU42MHVRV0JSQTJJLVN2U1NCeUVKSy1vQUFNUzNmdlNQTzBINTRueERwNGVhUm1qQ1hPRE90M05OTjA1NVAxVmdRdVFuY3V0QzRDdHZHc3dOWk82M3pydWc?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-22T07:25:48Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
+      ]
+    },
+    {
       "id": "b8e9b0e5996f",
       "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5",
@@ -475,8 +499,8 @@
     {
       "id": "0250951178c5",
       "title": "AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSE5fWG95ZFRvZmFCazVoYkt4OWZGOVR4ZzU1SVdYLWhZUnpLV01GaEJlZnR3RVBHYVFYVUx5RVdpLXhLWHNJRVh0SHQwNUJvQ1ZUQ2taZ3VJTWtyZmUzRm9BblRkcnBmRjkteXExeXlldXBqakFpdHBDQTd1MkxIc2stTmx1NWM4RUptTDlsSnFoX25taEFjdXdYUHdFaThXTUlQTGZtM1liQU4wb1IxeC1jcFVKZE9najdoOVI5WldJZGNR?oc=5",
-      "source": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzNRYzJBOG4xaTdSNHdQSW9QZWtrdDYwdHlyNHo3QWxJOUV1eXJkYVk2c1BVQWQ4c2dtV3ZnbjdzVlpVSkRueXRTbFhsWWRFbDNSWl8tZGYzQVJwZlVPSDVqZFVjek1DNE42MjFGSzZDbEdOQ29TSTZ1dVVBeXY5S0pUZVNBZmZLa3R6MTY0alVTc25RMHc?oc=5",
+      "source": "Yahoo Finance",
       "feed": "Google News: Wilton Re",
       "date": "2026-12-17T23:43:00Z",
       "summary": "",
@@ -518,18 +542,6 @@
       "summary": "",
       "companies": [
         "RGA"
-      ]
-    },
-    {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaVk2V3lqeFAzb0VGdjRMdENveExDZEhiaWNYNUx4S1FDUDhfZEFpNUFhOHpsRV83Y3pHNjJJYTNwczhwT2htOHloZ0dvTDB5eDBfM1hLZzRfNXVqSFlBTzExclhSTU5WTEgtTVdleVRXLUZ3WkJkQWg3dzdJVUd0bnQ1TXVhNXlmWU5PMm1CQVNtM2lTSUFqdHNqQ3U2elVEc3JGWVZLejdnX1dHWFE?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-17T12:27:55Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:10:47Z",
+  "updated": "2026-12-29T17:18:20Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 15,
+      "count": 13,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {

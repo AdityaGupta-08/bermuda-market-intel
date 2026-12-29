@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:10:45Z",
+  "updated": "2026-12-29T17:18:17Z",
   "naic": [
     {
       "id": "4ac87ab9c68f",
@@ -506,6 +506,16 @@
   ],
   "cayman": [
     {
+      "id": "1c2c23b0db63",
+      "title": "Top 5 Cayman Islands Publications Of 2026",
+      "date": "2026-12-29",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUYtZ2haLXQwTUpxbThfcU90a0gtNmFvMC1NMHBnUUp4RF9IelN0NHVqYlI1bXVzdWFPdHlFdDBNcFExMGcxczJHYnMzejRscVF2b0djemNOMjBheEF6Z01QTXV5YjJxNUhHc1gxMXZ0ZXdEWWpYQkxFNnNTWmVyV2hSNHYtMm56SmFZUTlKd0VjSU5fTzFjTFJUdjhELUxtRzF0ZjRFZDcyMXktZUlwNGZocnAzTG5NZ0NV?oc=5",
+      "isNew": true
+    },
+    {
       "id": "15368dcc13e7",
       "title": "New CIMA Rule And Statement Of Guidance On Reinsurance Arrangements",
       "date": "2026-12-26",
@@ -636,6 +646,16 @@
       "isNew": false
     },
     {
+      "id": "5801c8aad957",
+      "title": "What CIMA\u2019s 2026 Thematic Review Means For Cayman Reinsurers",
+      "date": "2026-11-02",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFltd05FcHpSTmxjby1uSzBYZWhJOGZZbGV6dGtHX0hVQlduX0VRcUV5Qk56Q3RiX1RtSDdyTXN3LU5URTNSZ3l1NTVnV3lkLXhqb0VtTmJPcjJLRGRCclFiZjQ4UUF3bThFeC1kaWJuQnhvRWlybkF4dWNOTXY4MkdvTnRqdDFTeFc1LUlsOXFhejZhNjVIUUg4SUVNNXlXMm1td2hTb2pKcUZCckpTNmRCLXZpUi1MTU8xZTR0TQ?oc=5",
+      "isNew": false
+    },
+    {
       "id": "e2316d4c509d",
       "title": "Cayman regulator mandates strict recovery plans for banks to prevent public bailouts",
       "date": "2026-11-02",
@@ -733,26 +753,6 @@
       "summary": "",
       "source": "Legal 500",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmhfVzJXZ29jc1ZwWEtocDlPRFdMQ2Q5RFR6YWdjT19lcjVWREJqN3U1RHRoWGdXWGxvZHNNemJsQmhEaE1rWERGSWlQZjJyZ1NZdTNyekdUWTZ2UndhZklQQ2FYcHNMOXdPQmc5NmhYcDdsQVZfclhWMENScDJ0eDdFQW51RWNva25EdHNTVGV4RmJxZVJ6d2VaYnNNSEpBRm9GY0NPUm5PNmMwa3AybFR4VkZ5MHRTZndyazU5VXRYbEZhOGxSLWJGcFM4MEk?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f76375888f43",
-      "title": "New CIMA AML Rule and Sanctions Rule: what regulated funds need to consider",
-      "date": "2026-10-15",
-      "cat": "General",
-      "summary": "",
-      "source": "JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUFaeEdfal9ScWxTZFRsT21BT1V5M196WWIyb1owa2o3aWFWdWhEOF9lLW11VzJ6QUxjWlZXaWV4eEQxXzBMcjZkelgwXzBQN0VSRFBYWXo3cUQ0dmJBSWlWLUFhcW0wdUR3VE1TVTJENXl5dVdqajB3VDN1UWlQMjl0RVU4QQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "a6e0af326a69",
-      "title": "CIMA warns of external risks in stability report",
-      "date": "2026-10-15",
-      "cat": "General",
-      "summary": "",
-      "source": "Cayman News Service",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNWtQR25DUlFIMWV0d25acjVVTWtncDFkSE0tdDZ0a281dDBMaHYwUFpKaHl5OU95ZHBYQktXZVJqV1pseDV5ZGk0MzZ0YjlRTmRCdGZLRndJcmZaMnRyVFhxTEhXb1pvcFhoNmNIbFJVYmNtQmo4RWU2ZjhBM2Y5ci01SjB1QjloMUU4and2WTk?oc=5",
       "isNew": false
     }
   ]

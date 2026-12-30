@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:41:37Z",
+  "updated": "2026-12-30T06:32:03Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -52,20 +52,20 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Prismic Re",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {

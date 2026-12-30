@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:41:34Z",
+  "updated": "2026-12-30T06:31:59Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "025fa164ad86",
+      "title": "Private credit in 2027: ABF and secondaries tipped to lead growth",
+      "source": "Alternative Credit Investor",
+      "date": "2026-12-30T05:36:13Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjUyWTFHNHYtSmRTWWx5Mk8zY04tdTJDMTM2alk4OHd3bjM5YkpKT0g1cnhXS3AtOGM1eGJhU0w3UnpTdzdEcW01ZHJ5OHVvSGhYRWI1TXZ1b1dlZmpGZXkyZkU5RE4zQjk3SmlUY0RIcGNmT3hwcXAtVVhyd2lxTTZ4dmZBY3diakJISy1TamhkQWduSWNlYkhBdVFqUkJjQTBvUjJkWXFSQ0U1YjMwcVZmUXA?oc=5",
+      "isNew": false
+    },
     {
       "id": "67475dc6e3f8",
       "title": "Munich Re Specialty Report: Key Private Management Liability Concerns",
@@ -295,16 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "78146dc26752",
-      "title": "The \"Mole Tunnel\" Problem in U.S. Private Credit... PE Firms Buy Life Insurers to Fund Loans",
-      "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
-      "date": "2026-12-18T09:58:00Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EakFHemZWelM5NlZiTElYUGFTWUFuYkFTcmRmcDdCd3JJTmpOT0ZoMDNjY2VQYl92MjVXR25rOFZGd2ZZcXJaUkpMWmNyMDRQNURvMnVpYV9XamdpcUgzTnRpVUE?oc=5",
       "isNew": false
     }
   ]

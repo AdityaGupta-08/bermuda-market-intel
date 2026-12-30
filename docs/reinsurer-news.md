@@ -1,11 +1,11 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 41 items
-Generated Wed 30 Dec 2026, 13:03 AST
+Bermuda life & annuity watchlist — last 14 days — 40 items
+Generated Wed 30 Dec 2026, 19:40 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 61 items
+- ✅ **Google News (16 of 16 companies)** — 49 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
@@ -22,11 +22,6 @@ Generated Wed 30 Dec 2026, 13:03 AST
 - **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
 - **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
 - **2026-12-17** — https://internationalfinance.com/ — [AI cyberattacks hit Allstate, MetLife And Athene, disrupting insurance operations](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnkzaWdEQnptZktaTDBHelpiZHdxN3kxbC1OQ0xRV2NJdTBHZGNhMHRKTkpabktKUmNmOW9pcDZIVlJiWmZmNmhzaEJMTWhCUFNuaTBvSHV4RS1BX0NyUDBGOGZLUGwtTE9abm5NRmJ3cW54eGQ0cEd3aFpHblZTUUktZ0llMF9aVmFUbWU5UTdqcDZmWTdIVUZaSm9PazM4dGkyRUdOWWE1dWU3aHFPWG5aOVY5YUJBWkR1WnlkWmQ?oc=5)
-- **2026-12-16** — plansponsor — [Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUpsUFROSm9TR3lfUTRaVkFGSEg3aEJ6SUFzMXRSa2pnMWplNjkyMFFvSmFEX0dYMkFOM1E1bk1LUVlfWm04RUdRYm1ITHlQeHNZekI5X1FreER0SmNjUnQtMXNvS2pwbFpvRlJkeXQ2UlhiaV91UWpjOTVLSy1nX2hTVkh0c2tMYVp1bzRMcmFKSktWY19aWnNRX3FWejdhU2l2MldSYXM?oc=5)
-
-## Global Atlantic
-
-- **2026-12-16** — InvestmentNews — [Demand for annuities tied to income and unforeseen needs booming: Global Atlantic](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOby1fT1V5S19PTG90Wnk1ZFdqSzlvR1BvYlVuaXNCX3l3NlpIb1NtbmFiZmljenplTHFpM2ZMQ1JwWS1NN2psT0ZqNTcwZXllTWZDcTNqazdRTUlWX0owSlBKQ0FvdUl5SDhoNnM3dnA0S2RpX1RZUU93dG9hcEhQVTZuOG9TVF9Hd25oUnlGRkVWcUF2NW5RQzNCV1E2V2R5SlNWeEVxZUhTczBkN2tMSWR2eE9xRzItbVBacDhMdzdwQy1oaFkwTmZ6WFk2YU41X2QtTg?oc=5)
 
 ## Wilton Re
 
@@ -74,7 +69,11 @@ Generated Wed 30 Dec 2026, 13:03 AST
 - **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
 - **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
-_No news in the window: Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare, Catalina_
+## Catalina
+
+- **2026-12-23** — Yahoo Finance — [Catalina Ford Joins Cahill as Corporate Partner](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEVnTWZXNVh5S2hqRl9ObklYVzg4am1BTEtTaEpKenFuWGw5VFk2a0hJTi1JTTJGRTJnM2NKVVJEbmZEM191SmRwSldLVjRfNFJmTnR4ekduUHZLR0FzOTdzSWk5OGhJcVFMVWdVT0x5eDNmaDVyUS1qYWh3QjU2V2NsUnlXamg0MVdYSUJsSTlwaXg2TlB2OTdGV1JINWtzRHBj?oc=5)
+
+_No news in the window: Global Atlantic, Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
 
 ---
 

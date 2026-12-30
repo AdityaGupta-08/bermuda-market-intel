@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:03:04Z",
+  "updated": "2026-12-30T23:40:28Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -11,19 +11,19 @@
     {
       "name": "Google News: Aspida",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 24,
+      "count": 11,
       "error": null
     },
     {
       "name": "Google News: Catalina",
       "ok": true,
-      "count": 0,
+      "count": 5,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -281,6 +281,18 @@
       ]
     },
     {
+      "id": "b23f8a6b46f6",
+      "title": "Catalina Ford Joins Cahill as Corporate Partner",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEVnTWZXNVh5S2hqRl9ObklYVzg4am1BTEtTaEpKenFuWGw5VFk2a0hJTi1JTTJGRTJnM2NKVVJEbmZEM191SmRwSldLVjRfNFJmTnR4ekduUHZLR0FzOTdzSWk5OGhJcVFMVWdVT0x5eDNmaDVyUS1qYWh3QjU2V2NsUnlXamg0MVdYSUJsSTlwaXg2TlB2OTdGV1JINWtzRHBj?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Catalina",
+      "date": "2026-12-23T16:00:00Z",
+      "summary": "",
+      "companies": [
+        "Catalina"
+      ]
+    },
+    {
       "id": "4a97db59c107",
       "title": "AI Cyberattacks Disrupt Allstate MetLife and Athene",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTmtNb1NNeUoxdFdzWEZYMEVBblVJd2x6RjROU1p4c1liamZoQmNwYmJxLUpqOUdfdFgwNE82RkJxOE9EN3RzZmVIZ1hrTThWOV81RFd0THRGR3JyV19iLWFEMmx0MkdTNUdyWEt4bUJmLWRYSVhqTERZaw?oc=5",
@@ -430,7 +442,7 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclZSMUM0SzdFanlWM3o0dGNlX0RUZzhpdTI2eURnUy0yZlVpRG9qbnB6cUt6a0RmdFMzblJ4N2trbHdhNVhOMEU2dzlobjIzY3V3MHBBWUhFSF9PVzV4eUJrU2hEWUtOdWRfeVJNOFVBc3YwVWZIU09Vdk5FOEUzZlBVMWhFSTlNaldrdmIzZWlNNGp3V1ptRFRNdWpUbnR1X3hhQg?oc=5",
       "source": "Yahoo Finance",
       "feed": "Google News: RGA",
-      "date": "2026-12-22T13:40:04Z",
+      "date": "2026-12-22T08:00:00Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -557,18 +569,6 @@
       ]
     },
     {
-      "id": "0250951178c5",
-      "title": "AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzNRYzJBOG4xaTdSNHdQSW9QZWtrdDYwdHlyNHo3QWxJOUV1eXJkYVk2c1BVQWQ4c2dtV3ZnbjdzVlpVSkRueXRTbFhsWWRFbDNSWl8tZGYzQVJwZlVPSDVqZFVjek1DNE42MjFGSzZDbEdOQ29TSTZ1dVVBeXY5S0pUZVNBZmZLa3R6MTY0alVTc25RMHc?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: Wilton Re",
-      "date": "2026-12-17T23:43:00Z",
-      "summary": "",
-      "companies": [
-        "Wilton Re"
-      ]
-    },
-    {
       "id": "8f8d0268eca0",
       "title": "Athene Holding cyberattack may have exposed personal data of many individuals",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5",
@@ -605,6 +605,18 @@
       ]
     },
     {
+      "id": "74fc167508e2",
+      "title": "Reinsurance Group of America (NYSE:RGA) Stock Forecast & Analyst Predictions",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXVZQktZLVBmSVlrX3JyLWgzaFBSZmY2ekYzei05OTJReW5FWXVHVHYybjFzNVh0ZUNaVnlpdnZraXV6WC1UcVJkc2Z6WXh4aDZHRlZyQTBYSUhTb2c2X25aLWcyWVJ5UFBFbHRFSThabUNXbHpDb1hvc1Q4TnY5OTVDWUVnYk9MMWhocFFlbw?oc=5",
+      "source": "Simply Wall St",
+      "feed": "Google News: RGA",
+      "date": "2026-12-17T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
+    {
       "id": "b7be5a0947ad",
       "title": "Can RGA's Investment Portfolio Sustain Earnings Momentum?",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbHNiWHFpV0NVNG1iT3hrUGtCM2NGYVRCS210WWx0R2NLMFNDMGUtUWd1b0lGakw1WHA2ZHFOdklVV0ItTC1BaVdVVkI4LUlmd3QyYVN2b1pkWEJfY1RvS29uMXFwaURFeFA3ZV9uR1lFN3dSOGg0QXd2RFBWZFFtQ19sdlQzN1h4clFMc29yMzc?oc=5",
@@ -614,6 +626,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "0250951178c5",
+      "title": "AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzNRYzJBOG4xaTdSNHdQSW9QZWtrdDYwdHlyNHo3QWxJOUV1eXJkYVk2c1BVQWQ4c2dtV3ZnbjdzVlpVSkRueXRTbFhsWWRFbDNSWl8tZGYzQVJwZlVPSDVqZFVjek1DNE42MjFGSzZDbEdOQ29TSTZ1dVVBeXY5S0pUZVNBZmZLa3R6MTY0alVTc25RMHc?oc=5",
+      "source": "Yahoo Finance",
+      "feed": "Google News: Wilton Re",
+      "date": "2026-12-17T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Wilton Re"
       ]
     },
     {

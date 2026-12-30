@@ -1,18 +1,21 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 41 items
-Generated Wed 30 Dec 2026, 02:32 AST
+Generated Wed 30 Dec 2026, 13:03 AST
 
 ## Feed status
 
-- ✅ **Google News (14 of 16 companies)** — 40 items
+- ✅ **Google News (16 of 16 companies)** — 61 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Monument Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
-- ❌ **Google News: Prismic Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 - ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
 
 ## Athene
 
+- **2026-12-30** — Substack — [Athene’s Login Has Been Down Since December 9. Athene Has Been Dark for 21 Days. Here's What It Still Won't Tell You.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9BQlFNLXpQeTVtTk1HRVJ1UXkxRU9Sc3NWN0phVkdhNGVXYVktaEpKam9IWUpNV1UzVWdDS1NXMGZZVTJDdXNkWFBKelBIaGdEYk1DRnJfbTFqbkpOYTA4b2pQS0cxaEF6LV9VVWtOOTlpbWh5ZVlmUE5uc3NMUQ?oc=5)
+- **2026-12-24** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcDdZY3lURHgybjVRVEFPWHBsdVpRaHZsMU9lZDdOS2hibHFrY0VJQWNTTXdrdVJHUEtVaWRFam10eDkyem9UWGo5ZzhJMjN2NGhaUQ?oc=5)
+- **2026-12-23** — Limapagi — [AI Cyberattacks Disrupt Allstate MetLife and Athene](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTmtNb1NNeUoxdFdzWEZYMEVBblVJd2x6RjROU1p4c1liamZoQmNwYmJxLUpqOUdfdFgwNE82RkJxOE9EN3RzZmVIZ1hrTThWOV81RFd0THRGR3JyV19iLWFEMmx0MkdTNUdyWEt4bUJmLWRYSVhqTERZaw?oc=5)
+- **2026-12-23** — BeritaJejaring.co.id — [Allstate, MetLife and Athene Disclose AI Cyberattacks](https://news.google.com/rss/articles/CBMid0FVX3lxTE52LUFOWjY3dGtkaDZaT2xOWDdQWXcxSG1Sa2hTTl9Ia0F2V3BTaEk1VGZWcEd2bHpwbTM1dFNndUU1UmxaTDRYNnplSFB5Wk1sYXhsdnJNNzdFcnh5cDhrRlNvajhrSUhpaVZaa21wT2RfTUVSLUxB?oc=5)
+- **2026-12-23** — cwibc.co.id — [AI Cyberattacks Disrupt Allstate MetLife and Athene Operations](https://news.google.com/rss/articles/CBMidkFVX3lxTE00ZGFDR3N2V080eUdsTFVkZjh4c3BlNzRpU2d5RWhPVmVfTndBemZvSVFzR3VFblF3UTlsZUVaeEtWVmpDcmhDR280ZUVQcmJZb19MVXB6S00yT3liUDZSWDlWUXhWNzFLZlRpaHVyZ0dOek9NVVE?oc=5)
 - **2026-12-23** — Money Talks News — [Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4zSVExdDUteTg5RUdyYnhOZWxwUnl2ODV3UEJ5SnI3VDdJeVljNDA4TVdfTW0yem9yZmpiLWtoNVloSDhfV2Y5bGtQVlpUcmp0bWpZc0k1WVZkY24wM1N1bkc0RHVNUE9CQUdUZ2ZBV2F5eXE2OUU5anlzdUMxOFlKWE5SWkFEX2taVV9LZ0taS0ZzejhiSTRjMmJIdUVZZXNCMERFZk4?oc=5)
 - **2026-12-21** — Substack — [AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5)
 - **2026-12-18** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5)
@@ -20,11 +23,6 @@ Generated Wed 30 Dec 2026, 02:32 AST
 - **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
 - **2026-12-17** — https://internationalfinance.com/ — [AI cyberattacks hit Allstate, MetLife And Athene, disrupting insurance operations](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnkzaWdEQnptZktaTDBHelpiZHdxN3kxbC1OQ0xRV2NJdTBHZGNhMHRKTkpabktKUmNmOW9pcDZIVlJiWmZmNmhzaEJMTWhCUFNuaTBvSHV4RS1BX0NyUDBGOGZLUGwtTE9abm5NRmJ3cW54eGQ0cEd3aFpHblZTUUktZ0llMF9aVmFUbWU5UTdqcDZmWTdIVUZaSm9PazM4dGkyRUdOWWE1dWU3aHFPWG5aOVY5YUJBWkR1WnlkWmQ?oc=5)
 - **2026-12-16** — plansponsor — [Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUpsUFROSm9TR3lfUTRaVkFGSEg3aEJ6SUFzMXRSa2pnMWplNjkyMFFvSmFEX0dYMkFOM1E1bk1LUVlfWm04RUdRYm1ITHlQeHNZekI5X1FreER0SmNjUnQtMXNvS2pwbFpvRlJkeXQ2UlhiaV91UWpjOTVLSy1nX2hTVkh0c2tMYVp1bzRMcmFKSktWY19aWnNRX3FWejdhU2l2MldSYXM?oc=5)
-- **2026-12-16** — The Des Moines Register — ['Substantial number' of customers hit in cyberattack, Athene says](https://news.google.com/rss/articles/CBMiygFBVV95cUxNekpZTlhrck5XekVPM3pjY0JqOF9Nbl9NZUZ5dHVWeFFmUl9KZXphQmQxdnVNX2Y0blV3d3RjT09zX0hkWFBpM0VzSmlkaHFKNEJLQXlOZlF1cGc5a1BkamJKQnNfcEFyVGxWd2dPbEtTRmh5cHZWakVyWnFjMktLSzFYWVZEWUJVdEp6NkM1OUhWSDN2UnFZU2lneHpNYlNuZUt1bFl0MlFTbUJTalo3LV9oT2tEemRKVC02aGZ5azZxSFY4SGpYNXZB?oc=5)
-- **2026-12-16** — Cybersecurity Dive — [Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1AzVlg5VEZiSVJEelJFX0ljQVdRLXdRVnZ4VjRPdTlGb1JFV3BscER2Q01ud0xEN2lvYmE5UVJOa3kydFkwLUxVNWU3SjgzSWZESDFnS1pLZ1BpdWx0TTlyYkxYdk10TU56QlRxS1JndXJQYm1EWlNfSGVLWVhQZFEtVmdJRlpBLWlxdXRJX0RxZEcwVGNFSVh2Wmc5Zw?oc=5)
-- **2026-12-16** — 2-Spyware — [MetLife, Athene and Allstate disclose cyber incidents](https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2FtY1JjUW9COHZ5b0JIZXFWZXVmOEpxUjJBZ2x1OWtVZDVhbFRLMGJsUVBhaGtGQjlEUzBDVnkzVWs1TnNnSFR5R2ZZeWZaQXZGZGdReWpQY0VqMVVfdXp6c3hNN2Q0Z2JlbWVNdUl2cG85cXl3Qm9Yc3VUZFlocmhISkplTmZtZ00wTGxkS1VOdw?oc=5)
-- **2026-12-16** — Security Affairs — [After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks](https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnRkUW8yTzZDNXhUdy0yZTlMdThuTWZ3Yjd3YWFBaFhKY285cEJBUl9reDJkcEJMal9wSmZkOF92V2hmQ3lQSnk1dXAxcHlma1pKQ3BqeTdXckU0TC1vM3NDUFpDWFBHYk5rMklLSFp4OC11d0V2Nl9XOTEzeXh2TWg1UElLX083TUZONGx2WjJ4NjJnMWhMRlpwT0JGNTlyTTh0VmF1RHZzRHFfU1pGWVhPd1VVcEEtTGFMTU1vTnEwREZUb3pOQkNwM0JkbGvSAdQBQVVfeXFMT3oyelVNUEpFSXlBbXVPNkd0TGFROC1tVk1FVTZGb2U0cV8tQlo1NHpNSE12b3l3RDJMU0hLbjVmMXVlbDhrVUlmcTAxUFpaMFZRZW1zYjM4R2VjUmN1QnNJNHVUNWtUemloUUNsai0tdjZfb0h5ZnpsQ1Jjd2s2VllEa1JZR3pYZ0F4d0JoQkNCanBHZF9iT3E1ZnFTaU55dTBLZTBSOF9lNVBOd1VHWDlwVlJNYVBPdmZpeV9fNW1ES0h5OU5rUnJNQ25ySXFJemFQYzU?oc=5)
-- **2026-12-16** — SecurityWeek — [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXh4ejFaWTJ2UkxyeERWTWRPRXNRd3NsLVVMTjZ3ZndnTEgxWjloT0Q4dkV0RUl0dzlPam53djRGcEhYcS0xQTBDRmNUaGQwUFpiMFgyM2g2M3VDTlhaRzFadGl3UUZKYktzN0g5TjFpTS1wSDVBUEcyTDVZQURjcmFVOFBvRHFJRTNGMDFOaUVVNkFaS0hCbGhjOHZNM2p4cDFVd1Jn0gGrAUFVX3lxTFBjUzZDNlBzbWViUnZBeDFmTWhRa01yLTR2NFgwdWt1b3dudmpWOHRpV25yaGhDTVZOTmhyaDczU1JDVjkzUFh6REM3T3lBSHFaZ1QxcjFkWWNwbS15cFJaQXdMNFFsdHh4M3J3SlQydTRFRkFNak1XUDZ3THJqaEtJV1EtUTFYMWl1TFc2Ri12LWRJcThyNVFiWjVEaXhpOVh2UmVSa2Q5MFgtMA?oc=5)
 
 ## Global Atlantic
 

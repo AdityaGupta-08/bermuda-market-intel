@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:31:59Z",
+  "updated": "2026-12-30T17:03:02Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -120,11 +120,11 @@
     {
       "id": "6f645240bf28",
       "title": "Prudential Taps PGIM Expertise to Capture Private Credit Growth",
-      "source": "Nasdaq",
+      "source": "TradingView",
       "date": "2026-12-23T15:23:00Z",
       "topic": "Insurance AM",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWm5XeDYzYkZidUR1QTJqb1hxWFpVS0pydzJfRmY4ZDhCOGlLMVN6MVNnZlFVcTVDMm5YaV90MkNqVU5rRFd6bV9JT2RNcHlFSEp1UU1saGhIZmhCVUtMdVFXY2V2VDZxMk1kTllSS3pVcmM1dGh5dTY1V1pKa1hEaWxzNDRIaFAwV3BETFMtOXNJem1WdzFN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXYtQWRYRmw2aHluX0ItTXVyREZxd1YxYi1RaFZlWGJvbjhqQU5jcklUbHRjRXNCSWdlOW5BZ0RiRWdxWnpBc083a0tjQmsxby1SenUwMWkxMmh6SW53eURGSV9JVDlXcHZUa0xYdmt4UVB4NTBrb0xpV2Yybnhlb2hPdGxfSFpfZW1QSFhhNUpZM0h6MGFrMWVHNFNOa1doaU1XVy14WjV0YlVPZE5zZXNRWDlhdjRJOHpZ?oc=5",
       "isNew": false
     },
     {
@@ -195,6 +195,16 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR2pjTHpaMkpadW5iUGF1Tkhkd2laRnlxNkhGWWV0cnE2LUplYjg0QUtXdkVLRC0tZ0duN3ppQ09lU1VNZDN2V3I3MVN5NEtfTVF0ZGNBMzBNbDNHalV6N1M1VEMzaGZRM0h5NWdFV24ydVdEMmtFTVQ2RXZVdlNyLXNSU2s4YU1sTnpqUWs2a2I0ZEU5RGFfcTYwMEhGcno5UTd1bDJBQTBGVkl3SHNuZXBDT3V4Z21qeFlad2hPd3hkbnRiSV93V3VjQzE3dGJUVlZNb1JDdEVQeElrdWd6Q3VnNTdmb1NBaU5vTVlaUjBTdndLUGtHZ1NRUnphQnhJWE9oa1NEZHJYa01qN0NCUjI0dEVKSkZU?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "587129fd058b",
+      "title": "What\u2019s happening this week in economics?",
+      "source": "Deloitte",
+      "date": "2026-12-22T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
       "isNew": false
     },
     {
@@ -295,16 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qZm9QanNBY0RWVDBRaGRfeG9WMTUyR2ozbmVLck5lcmtqOGM2TWhmMmotZ0hHODU0Z0NoNzdKTm92dkEycjhfekFtVHZHeEZ0R0JsMFdiT1pUQl9xY2wwenZVU1ZobGREei12cE5EQldXTTJu?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "baa3352d0e64",
-      "title": "Behind Bank of Japan Rate Hikes Sits a Yield Gap Favoring the Dollar",
-      "source": "www.stonex.com",
-      "date": "2026-12-18T12:01:56Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVI5bndqU2hUUDJnR0tRQUVkRkZ4bEdvbEtLS3BlSVNDRnNWdzB0QXdKNGZOMFVYd05Tc0tXS1c5dnpaamtlb1VIU2taaEJGYmFsYXl5Zjlhb2haUF9wQVpJb2lHbkdBM05MdF9LTzBrNE5ManU5a3hfU0RHVjlWT1I1UkpVMlFNUUNNNW5sN0gzMEh2N09uWngzUndRWUVOaVJHWWNaYkViejg?oc=5",
       "isNew": false
     }
   ]

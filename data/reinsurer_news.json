@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:32:03Z",
+  "updated": "2026-12-30T17:03:04Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -11,13 +11,13 @@
     {
       "name": "Google News: Aspida",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 12,
+      "count": 24,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -52,15 +52,15 @@
     },
     {
       "name": "Google News: Monument Re",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 9,
+      "error": null
     },
     {
       "name": "Google News: Prismic Re",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: RGA",
@@ -71,7 +71,7 @@
     {
       "name": "Google News: Resolution Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "9f6ccadbaca9",
+      "title": "Athene\u2019s Login Has Been Down Since December 9. Athene Has Been Dark for 21 Days. Here's What It Still Won't Tell You.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BQlFNLXpQeTVtTk1HRVJ1UXkxRU9Sc3NWN0phVkdhNGVXYVktaEpKam9IWUpNV1UzVWdDS1NXMGZZVTJDdXNkWFBKelBIaGdEYk1DRnJfbTFqbkpOYTA4b2pQS0cxaEF6LV9VVWtOOTlpbWh5ZVlmUE5uc3NMUQ?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-30T16:32:26Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
     {
       "id": "dbb63446895d",
       "title": "Reinsurance Group of America (MEX:RGA) Total Current Liabilities",
@@ -185,6 +197,18 @@
       ]
     },
     {
+      "id": "32d7d3a81f78",
+      "title": "Athene Holding Ltd. (ATH-PA) Stock Price, News, Quote & History",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcDdZY3lURHgybjVRVEFPWHBsdVpRaHZsMU9lZDdOS2hibHFrY0VJQWNTTXdrdVJHUEtVaWRFam10eDkyem9UWGo5ZzhJMjN2NGhaUQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "feed": "Google News: Athene",
+      "date": "2026-12-24T18:00:02Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
       "id": "dacd4e130df5",
       "title": "Bond Out, Loan In: Sagicor Financial (TSX:SFC) Retires Senior Notes Ahead of Schedule",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjUxNFJjU1FoNWlYUGVEbHpDT1VhcGxOUl85SW04YjU0NEd2dW1BWG42VDdtSWI4YmhpRG9mSGJTaG4tTHN1ZUtKd2plUTdFQzhZdlBOZENqNE9xVHNxTzkwYkdoWjVDSFFvVDBSZ20wTktrblJsdVJRTGstZFVpRWNRbmlKd1JYUkhLTzdOREw3SG5hbVlIaEN5QU9heVlmUnNVeWNVTFVkLU56Q1V0TE1XTHg?oc=5",
@@ -254,6 +278,42 @@
       "summary": "",
       "companies": [
         "Monument Re"
+      ]
+    },
+    {
+      "id": "4a97db59c107",
+      "title": "AI Cyberattacks Disrupt Allstate MetLife and Athene",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTmtNb1NNeUoxdFdzWEZYMEVBblVJd2x6RjROU1p4c1liamZoQmNwYmJxLUpqOUdfdFgwNE82RkJxOE9EN3RzZmVIZ1hrTThWOV81RFd0THRGR3JyV19iLWFEMmx0MkdTNUdyWEt4bUJmLWRYSVhqTERZaw?oc=5",
+      "source": "Limapagi",
+      "feed": "Google News: Athene",
+      "date": "2026-12-23T14:45:50Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "07baf4216162",
+      "title": "Allstate, MetLife and Athene Disclose AI Cyberattacks",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52LUFOWjY3dGtkaDZaT2xOWDdQWXcxSG1Sa2hTTl9Ia0F2V3BTaEk1VGZWcEd2bHpwbTM1dFNndUU1UmxaTDRYNnplSFB5Wk1sYXhsdnJNNzdFcnh5cDhrRlNvajhrSUhpaVZaa21wT2RfTUVSLUxB?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "feed": "Google News: Athene",
+      "date": "2026-12-23T14:44:45Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "498470af84d9",
+      "title": "AI Cyberattacks Disrupt Allstate MetLife and Athene Operations",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00ZGFDR3N2V080eUdsTFVkZjh4c3BlNzRpU2d5RWhPVmVfTndBemZvSVFzR3VFblF3UTlsZUVaeEtWVmpDcmhDR280ZUVQcmJZb19MVXB6S00yT3liUDZSWDlWUXhWNzFLZlRpaHVyZ0dOek9NVVE?oc=5",
+      "source": "cwibc.co.id",
+      "feed": "Google News: Athene",
+      "date": "2026-12-23T14:44:16Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -1766,18 +1826,6 @@
       "summary": "",
       "companies": [
         "Global Atlantic"
-      ]
-    },
-    {
-      "id": "c8bba80b44b2",
-      "title": "Reinsurance Group of America, Incorporated (NYSE:RGA) Plans Quarterly Dividend of $0.98",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTTZXMDZZV3VYUmRGUm1ELWxIZERpNVpDX0dhbnN5YVhDVjNmeXlqN1hjUm9tY1ZYWER2YjJEYkxtaERZNEN3cWJ5TG1Ja1ZJb1pyT0xmLUdqMl9XeFBNNThUS0ZPLUdyOHlvOFpZWHZDQWxpZk9RX0thc0xsTkxyZXRWUHIzV2RWVnduclllaFljS01GS0hWMUFwRGlZRVZudVBnLU5QQmp1MkxLbU83cmNLbnRzUUhtM2Njbk02OFNudzRCNkZmdGIzSzBucmlhQUN4blN3bFgtYjFMaVE?oc=5",
-      "source": "MarketBeat",
-      "feed": "Google News: RGA",
-      "date": "2026-11-15T15:28:20Z",
-      "summary": "",
-      "companies": [
-        "RGA"
       ]
     }
   ]

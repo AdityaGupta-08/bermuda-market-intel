@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:25:37Z",
+  "updated": "2026-12-31T17:14:58Z",
   "naic": [
     {
       "id": "e789ebb6585d",
@@ -344,6 +344,16 @@
       "isNew": false
     },
     {
+      "id": "8eaed0a5390d",
+      "title": "Gold Tokenisation In Bermuda",
+      "date": "2026-11-20",
+      "cat": "General",
+      "summary": "",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTI1V192aTFkZFEyMXV3VEM3Rmk2NkN2WUY0MEh1dU5LVVZqN05NMEgtemJMcHNyWDg0QVhFRENFZHRxUzlQM1l2dDFJS3dxNUF5TUQtZnp3S0pGTTJQNzJIdmlxM2VXamM4dDRXTnI5SURUOUZ4dFFlZ2tnVUFzQWVGU0hhVDNRd2swUkVR?oc=5",
+      "isNew": false
+    },
+    {
       "id": "a3a7fa1ca151",
       "title": "Fund Financing And Bermuda\u2019s Fund-structuring Toolkit",
       "date": "2026-11-19",
@@ -491,16 +501,6 @@
       "summary": "",
       "source": "JD Supra",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVlRoR0NDcXlFMnFaeV91b1dJZHVPdGRhWjRCc0Fnc3Y3dXJVSV9Va2ZWbHJkZEI1MlUzZFVsUnJDcEZMWFY1azlfTlJHc0ZhSnc3SFgzcmZxWHZQcWE5TlFTV3ZBNDdqY2Q2U0RoX0dEcjc3R3FrUFZNaXVqZ0pDdHBvbHA?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "fffe47f76d62",
-      "title": "Modernising And Internationalising Bermuda\u2019s Banking Sector",
-      "date": "2026-10-14",
-      "cat": "General",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUzMtdFpYMU5XeUlKLWlYZzVVbVFaSVNvN2RuVzk2UzNVaFNmVGNMaElhY0x3ajQ0N2FKZGI2WTVIbUE0VTFKak5kTjVYekhibjNXcFRPYWNjMnVLOEZrd2hkbHN6V0xhbnRjUjJxQ0o0bVRHRTNyc2tvamx6UjJNRW5jbjhfVHVxQ2UyM2t1cFE2aUVXdlR3WFgwLUhTbE92T2ZGcTF4b1o4MGNhTFo2M2VfblQwNWJSUnFLNVJQaV9VZw?oc=5",
       "isNew": false
     }
   ],

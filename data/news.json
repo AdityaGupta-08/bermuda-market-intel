@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:25:37Z",
+  "updated": "2026-12-31T17:14:58Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -70,7 +70,7 @@
     {
       "id": "b5d71775c04a",
       "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-25T11:06:16Z",
       "topic": "Rates & Macro",
       "summary": "",
@@ -151,10 +151,10 @@
       "id": "bd7b81279633",
       "title": "What to Expect from Gold in 2027",
       "source": "Morningstar",
-      "date": "2026-12-23T08:09:02Z",
+      "date": "2026-12-23T07:57:44Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VXFza09fM3FJX2dtZGVPeFplaUd3ZVgySDJUOGpkaWFNU0JvclZGa0pIZ0pQd0hiOWJKN2ZRZmhOVUFOVG5WNm9iaHd5VGk3MHh0VWRMR21vLTdfTU1mNmh0dDBZUHNQX0s3bk9OaGJodlJ4?oc=5",
       "isNew": false
     },
     {
@@ -228,6 +228,16 @@
       "isNew": false
     },
     {
+      "id": "9a11982eb828",
+      "title": "High inflation shifts balance in global markets toward bonds",
+      "source": "Anadolu Ajans\u0131",
+      "date": "2026-12-22T08:00:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUJJclAwYkd1ckQzTGNqUWQzVE5FX0FpenNob013U3RLcC1ROS1LZlg2bjljYTRCbVBXcjVEcGlMeDU1UXoyUldGSS1SYWZEV01fdGpVN2JCU19tZjEtbjlFcFI4aVpYTUE4TTNQRnZQOHF6b1NqOE1zMnZFMkxidHVzdHI0cXdxeENFWVBjRmdZRklMMFhQa1pNUEQ0bS1FQ3pv?oc=5",
+      "isNew": false
+    },
+    {
       "id": "e28985de51b7",
       "title": "Allianz\u2019s Wimmer Deepens Asset Management Push as Rivals Exit",
       "source": "Bloomberg.com",
@@ -258,6 +268,16 @@
       "isNew": false
     },
     {
+      "id": "9ba3549fe15e",
+      "title": "Asset Management: the year that was",
+      "source": "Financial Times",
+      "date": "2026-12-20T08:00:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObVZWS2tuN2lGWlA1WUttSmFZRzNPaVByQjEwdWtESmJLd0V6SHRKMl94VXdPVFFNSE5uNjE5U1NtcW41MmhDYTZqOVZHbTdtX2RaZXhKV0VSTmZGZXZ2TU1WclFmaDJCYVFMRmctM2pWWDdOazgtUDl4Zl9Cb1NWTmtjaUY?oc=5",
+      "isNew": false
+    },
+    {
       "id": "f2c8f12ba956",
       "title": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
       "source": "The Dark Side Of The Boom",
@@ -285,26 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFhvNG10YWMtbWhzRFBPQUMxWV94NXY5OVpCM090SlMydVNqNnZ5eHpMTlNuTGtqU0dQbVltRU1XSFl0RkVMVUozNzBTYlRIZ3Z0V2N3aFlnWG8xT2JhOUhFeUhPXzZMRkdOemItblBHMHMwbU0wNjYweG1nMEV4NGEzR21qbEVQeXdfRFBtV1FpTFdfU0RvRTQzakJNbjZC?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "01ffd724ad6a",
-      "title": "Federal Court Finds No Occurrence For Delivery Of Sour Milk",
-      "source": "Legal 500",
-      "date": "2026-12-19T00:34:42Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzh2U3ZUbENJX3VZOVFnRU5waXozWXVRdFFVMVpHWVlJUFNKdTBSbU1WanVFRG9rMXNZSnFlSkcwN0dodWF2eFozODZBVG5Kc3F0Q2NYQzlYVk0zZ1p2UlZaWnpjVDlMUU5CUW1oS1RVNm1FMm43Qnk3a1JBUWFaZ2RuZGlsT0huWlJrV3JzZVpjVktkcU83Mm8zLVk4dTdmSFRtc0VfWkdKUGdMX2dKTWZ2cnlsVWNQY0ZKZ3ln?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "41ad6eca888f",
-      "title": "New Year, New Scale: Taking Private Capital Further into Emerging Markets",
-      "source": "International Finance Corporation (IFC)",
-      "date": "2026-12-18T17:50:47Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXA4RG1JSXZWdUFGUklfWmk5SXJQWF9wdHRHS2dLdXh6QmFIU3lVbm8tVG9Ca2NXZWtTbHJ5ZlpLRkM4S2YzTEh6WnlYTk1vQ29XdzF4Z21CQ3NfYVgyRHRPekhLWXRqQlppbm5FQjBmVlJiRE5UV3g0QlFxV0lER3F1eGpXWWI1RXdreUpIVGpZaVNhLXZObXNfU0VUdTBETWUxanlZbVBVdG8?oc=5",
       "isNew": false
     }
   ]

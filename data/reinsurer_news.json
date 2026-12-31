@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:25:39Z",
+  "updated": "2026-12-31T17:15:01Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "Google News: Fortitude Re",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -70,14 +70,14 @@
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -101,17 +101,29 @@
     {
       "name": "Google News: Wilton Re",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Reinsurance News",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 10,
+      "error": null
     }
   ],
   "items": [
+    {
+      "id": "155bf4a3bfa0",
+      "title": "RGA Redeems This Coupon at the First Date the Paper Allows",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUldSUWJzLUlXNjlNSHIteVl3S2xONm9VbmtNdERDTnBzbnI5SmtDR3RSa3pEVjBmQm9wM1E4eUZoTXVSQVdmQUdsV2xyMnMwN0FwVGZBa3hDMWFfSGNxY2QyOXk3MmJzajNwSmhmczdfajk1N3BDSzZMT2M1clNQWHptckUxVGtPTElmMUU0aUVURXBaSy1DNDRNNWNMb2V1VHhhRG9RUWJqeUJhTDY0?oc=5",
+      "source": "Quantisnow",
+      "feed": "Google News: RGA",
+      "date": "2026-12-31T14:30:22Z",
+      "summary": "",
+      "companies": [
+        "RGA"
+      ]
+    },
     {
       "id": "9f6ccadbaca9",
       "title": "Athene\u2019s Login Has Been Down Since December 9. Athene Has Been Dark for 21 Days. Here's What It Still Won't Tell You.",
@@ -119,6 +131,18 @@
       "source": "Substack",
       "feed": "Google News: Athene",
       "date": "2026-12-30T16:32:26Z",
+      "summary": "",
+      "companies": [
+        "Athene"
+      ]
+    },
+    {
+      "id": "ac33ebc57d9f",
+      "title": "Athene Preferreds: Why I Would Buy The 9% Yield And Forget About Par (NYSE:ATH.PR.D)",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGh0RUpFeEtoTjRFM3dvRnk2T0lfaWJCcE1xQ1hqNFNEZkVRZjlTN0dNY1RvSWpvMHMtUkg4UjN0dFhyYUlSSGc2S3hGWWZuekp6R2JXbkczeXluLUd1aTRVaTlESG9KeUpDYnJDS0Q5SUpkSTUxbkJfOWxfZkF5dHVuV3NwS0NUdUlnbVdNTHpVSndRbVBqcTd0MFdQUHZQSUUxYXpkR3hRR3daVDZ6TVl0Y2tMQQ?oc=5",
+      "source": "Seeking Alpha",
+      "feed": "Google News: Athene",
+      "date": "2026-12-29T18:07:19Z",
       "summary": "",
       "companies": [
         "Athene"
@@ -474,8 +498,8 @@
     },
     {
       "id": "38bad8d7dd82",
-      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5",
+      "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million Senior Notes Due 2028",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmllMmowbkVNTnFMZjNLcnJLblNMVXVOaGlIS080V0pyY0xrZ01TbXdMYThIUnNoMlBtdnBfWk5id2RXOFJmMUlGaDZUc3d2ak9McFpEOGQ3NnpKaFJadTdLUjIyWVBhVk1sWE44UTdGeEZCWm5PckVWMnJicllab3h3MFlNSEs3a3FQSFBKODRzckFfTGNDQlNjd0Y3dmZsSHRFMUhoWm1ZQXZqc0hOTFQ3MXNDUDNYM0l5Yi1FN1dXUmNUWF9pLVlB?oc=5",
       "source": "kalkine.ca",
       "feed": "Google News: Sagicor",
       "date": "2026-12-21T10:03:00Z",
@@ -1802,54 +1826,6 @@
       "summary": "",
       "companies": [
         "Venerable"
-      ]
-    },
-    {
-      "id": "0c7182d645f9",
-      "title": "Global Atlantic launches ForeIncome Flex",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXZCLXdNU0dYbVpCODFWUlV0SjZiVlJsRjR4Yjltem5XMFRWNDh5bXdicldBUVpfME1KRmZnVC0tcmRhdkJERkFqQ1pBaDJUaXh4aE9NUjZnOUZLTFNzYzdKZGplSjdGWVFUWjRCT0ZBZUF3WlNnNW9hS0FqSzNnYnhLYUY3bVE?oc=5",
-      "source": "InsuranceNewsNet",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-16T13:12:46Z",
-      "summary": "",
-      "companies": [
-        "Global Atlantic"
-      ]
-    },
-    {
-      "id": "387a36594988",
-      "title": "Reinsurance Group Of America (RGA), Why Is The Market Paying Closer Attention?",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTVRaU1g4QmhVUlp3ZXlmQmlMeHNYTm9LSFRqSmptWmZVM0dIU1QzbTlZMTNSYnpmQjd1WDFvTHYzd29KRlVySGxRbm0xd1l0Y2hMTGFucWJXVTZEN0F0SkxxNFl3RVI0cW1OUGV2RzIwYmE4VFdZbC1ISkhNN2tFWW4wRXlUTG5lWlBsdU0yMkZDU1Q1OFJMNzdnSDZob1JKcUgzTlI5WHFtT21ZMFUyMnNwRGxGTllpX1d1T1FSTW1icUxBeXd6Si05TVF5YWNndV9lUHFSUldBN0IwMkHSAeMBQVVfeXFMUFJ5d0ZuUmZ0N1lpNW1TdmxHYTBwbndkWW9wQUFpeTVMZHhwbmw4eHZPbmpZTEZqTGZQSGF6d2s2UVBnWkR4UTF3S3V6NW1IajVTMk5Makhjb2R6Rms2RGVRTzRYZ29RQVdSNUdlUjNyZUlJcUFHM3FWY000U2tYUXJFNVlYRVJPY25YbFVhTlVmbjNFWlI4OFBGcXBTdmJCcG93YVUyOENJZkVwX21Zd2lUMGIxci1IeGxfUmV4RVppU2hqRjJIYVRqcnZwRkVTMU9hOWlaZzlyMXNiSnF2VllRek0?oc=5",
-      "source": "Simply Wall St",
-      "feed": "Google News: RGA",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "18a5f8ae2ea2",
-      "title": "Is Reinsurance Group of America (RGA) Stock Undervalued Right Now?",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVU5aM1htZ1Y1RlE5cmZUaXZ4MmFfNnR2R2RxeW1saEcyQ3RrUEhOYUdfcGFyZWdnZ1dZWlR2Z2NlVjJ2V3lPWkhJZ09oNGd0dzB1VGdOd0FicVgwR1NQNVBaOU80bE5HOW03aG4xTHVkTG1sVjhoMHhpTFFtUU52UkdQYm9mYmdfbzVxNjluUU5MUi0zdmlXQ2tCMEgyN1h4Y3c?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "b1463ef87ff9",
-      "title": "Global Atlantic Expands Retirement Income Suite with the Introduction of ForeIncome Flex",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWJkSTZrdUg2S0JmQmRsZlpmQi1LYUtfUlQ5WTZjVk1GX0d5MmxjcTFoVHNxR0d6djE1OVMtb0RMMTg1SGIxeFA5QlhoVjhzQ240bWxoN0JXNGUxYkFDd2ExZnVSQjM4Y0J4V3IwaWRSU0ZnSGlDUjNXZlpQaTdxT2JWLVQ4SFRocGNqb1JTUTQ1MkZma0Z5SEE4QTEtNGItU2JCbHU5M0JDYm9CZUpKenVZWlZfMDdOZ0tPYVZfeENDdURJN2F2Y1VrN0ZXSFNSS2sxYXRZOVlMMjNkRmc?oc=5",
-      "source": "Business Wire",
-      "feed": "Google News: Global Atlantic",
-      "date": "2026-11-16T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Global Atlantic"
       ]
     }
   ]

@@ -1,17 +1,19 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 40 items
-Generated Thu 31 Dec 2026, 02:25 AST
+Generated Thu 31 Dec 2026, 13:15 AST
 
 ## Feed status
 
-- ✅ **Google News (16 of 16 companies)** — 44 items
+- ✅ **Google News (15 of 16 companies)** — 38 items
+- ✅ **Reinsurance News** — 10 items
 - ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Reinsurance News** — failed: HTTPError: HTTP Error 403: Forbidden
+- ❌ **Google News: Resolution Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 
 ## Athene
 
 - **2026-12-30** — Substack — [Athene’s Login Has Been Down Since December 9. Athene Has Been Dark for 21 Days. Here's What It Still Won't Tell You.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9BQlFNLXpQeTVtTk1HRVJ1UXkxRU9Sc3NWN0phVkdhNGVXYVktaEpKam9IWUpNV1UzVWdDS1NXMGZZVTJDdXNkWFBKelBIaGdEYk1DRnJfbTFqbkpOYTA4b2pQS0cxaEF6LV9VVWtOOTlpbWh5ZVlmUE5uc3NMUQ?oc=5)
+- **2026-12-29** — Seeking Alpha — [Athene Preferreds: Why I Would Buy The 9% Yield And Forget About Par (NYSE:ATH.PR.D)](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGh0RUpFeEtoTjRFM3dvRnk2T0lfaWJCcE1xQ1hqNFNEZkVRZjlTN0dNY1RvSWpvMHMtUkg4UjN0dFhyYUlSSGc2S3hGWWZuekp6R2JXbkczeXluLUd1aTRVaTlESG9KeUpDYnJDS0Q5SUpkSTUxbkJfOWxfZkF5dHVuV3NwS0NUdUlnbVdNTHpVSndRbVBqcTd0MFdQUHZQSUUxYXpkR3hRR3daVDZ6TVl0Y2tMQQ?oc=5)
 - **2026-12-24** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcDdZY3lURHgybjVRVEFPWHBsdVpRaHZsMU9lZDdOS2hibHFrY0VJQWNTTXdrdVJHUEtVaWRFam10eDkyem9UWGo5ZzhJMjN2NGhaUQ?oc=5)
 - **2026-12-23** — Limapagi — [AI Cyberattacks Disrupt Allstate MetLife and Athene](https://news.google.com/rss/articles/CBMie0FVX3lxTE8zTmtNb1NNeUoxdFdzWEZYMEVBblVJd2x6RjROU1p4c1liamZoQmNwYmJxLUpqOUdfdFgwNE82RkJxOE9EN3RzZmVIZ1hrTThWOV81RFd0THRGR3JyV19iLWFEMmx0MkdTNUdyWEt4bUJmLWRYSVhqTERZaw?oc=5)
 - **2026-12-23** — BeritaJejaring.co.id — [Allstate, MetLife and Athene Disclose AI Cyberattacks](https://news.google.com/rss/articles/CBMid0FVX3lxTE52LUFOWjY3dGtkaDZaT2xOWDdQWXcxSG1Sa2hTTl9Ia0F2V3BTaEk1VGZWcEd2bHpwbTM1dFNndUU1UmxaTDRYNnplSFB5Wk1sYXhsdnJNNzdFcnh5cDhrRlNvajhrSUhpaVZaa21wT2RfTUVSLUxB?oc=5)
@@ -22,10 +24,6 @@ Generated Thu 31 Dec 2026, 02:25 AST
 - **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
 - **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
 - **2026-12-17** — https://internationalfinance.com/ — [AI cyberattacks hit Allstate, MetLife And Athene, disrupting insurance operations](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnkzaWdEQnptZktaTDBHelpiZHdxN3kxbC1OQ0xRV2NJdTBHZGNhMHRKTkpabktKUmNmOW9pcDZIVlJiWmZmNmhzaEJMTWhCUFNuaTBvSHV4RS1BX0NyUDBGOGZLUGwtTE9abm5NRmJ3cW54eGQ0cEd3aFpHblZTUUktZ0llMF9aVmFUbWU5UTdqcDZmWTdIVUZaSm9PazM4dGkyRUdOWWE1dWU3aHFPWG5aOVY5YUJBWkR1WnlkWmQ?oc=5)
-
-## Wilton Re
-
-- **2026-12-17** — Yahoo Finance — [AM Best Affirms Credit Ratings of Wilton Re Ltd. and Its Subsidiaries](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzNRYzJBOG4xaTdSNHdQSW9QZWtrdDYwdHlyNHo3QWxJOUV1eXJkYVk2c1BVQWQ4c2dtV3ZnbjdzVlpVSkRueXRTbFhsWWRFbDNSWl8tZGYzQVJwZlVPSDVqZFVjek1DNE42MjFGSzZDbEdOQ29TSTZ1dVVBeXY5S0pUZVNBZmZLa3R6MTY0alVTc25RMHc?oc=5)
 
 ## Monument Re
 
@@ -49,6 +47,7 @@ Generated Thu 31 Dec 2026, 02:25 AST
 
 ## RGA
 
+- **2026-12-31** — Quantisnow — [RGA Redeems This Coupon at the First Date the Paper Allows](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUldSUWJzLUlXNjlNSHIteVl3S2xONm9VbmtNdERDTnBzbnI5SmtDR3RSa3pEVjBmQm9wM1E4eUZoTXVSQVdmQUdsV2xyMnMwN0FwVGZBa3hDMWFfSGNxY2QyOXk3MmJzajNwSmhmczdfajk1N3BDSzZMT2M1clNQWHptckUxVGtPTElmMUU0aUVURXBaSy1DNDRNNWNMb2V1VHhhRG9RUWJqeUJhTDY0?oc=5)
 - **2026-12-27** — GuruFocus — [Reinsurance Group of America (MEX:RGA) Total Current Liabilities](https://news.google.com/rss/articles/CBMickFVX3lxTE1uVVNQd0JELVhxVnBWdGhnbG1hLTUwNFYxWHNWNGk0LVZHS2xkc1JJbnI3OFg3cDhCODRpNzNlWk5hejAwcHN4VlVtQlpxeG95aWFHQkMxLUZKNVdIT3drX2puX1Ntb1I1WG92ZzJRWDA4dw?oc=5)
 - **2026-12-24** — StockInvest.us — [Reinsurance Group Of America Stock Price Forecast. Should You Buy RGA?](https://news.google.com/rss/articles/CBMiR0FVX3lxTE45aTFRT2lnNkpldjFaRGNEM0JtMk5KRGpOWjU3eXRBaFQxYWpLTEhubXdUQms1WWt0QjVNZEhaX0VFWW5kU1Jr?oc=5)
 - **2026-12-24** — Yahoo! Finance Canada — [Reinsurance Group of America, Incorporated (RGA) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qamdrTE91Y3FMZFdXWkp6N2hGVlFXY08zdXdsUmlQM0tnMjg0V2o5UmRFTHVIdEdTbnlUSm9vem5BbHZ5MmE5LVpHZWJ3LXh5?oc=5)
@@ -60,20 +59,19 @@ Generated Thu 31 Dec 2026, 02:25 AST
 - **2026-12-22** — TradingView — [Reinsurance Group of America, Incorporated Market Cap – NYSE:RGA](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OcHVRMUdLb3RvcVV3dHFrUC0tOEVxWmFaS0t5eUlKRGhxanhqNkp2V3JfYXJKcDd4U3AwTDU1SEFGZzZGQmZpZ1pJdkgwRGQwN2NYSWpjZ3QwaHduQTVKZHJSd0szRksxY0p1cnBhMnZvRXBwWmc?oc=5)
 - **2026-12-22** — Yahoo Finance — [Should Value Investors Buy Reinsurance Group of America (RGA) Stock?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQclZSMUM0SzdFanlWM3o0dGNlX0RUZzhpdTI2eURnUy0yZlVpRG9qbnB6cUt6a0RmdFMzblJ4N2trbHdhNVhOMEU2dzlobjIzY3V3MHBBWUhFSF9PVzV4eUJrU2hEWUtOdWRfeVJNOFVBc3YwVWZIU09Vdk5FOEUzZlBVMWhFSTlNaldrdmIzZWlNNGp3V1ptRFRNdWpUbnR1X3hhQg?oc=5)
 - **2026-12-20** — GuruFocus — [VIP VALUE STRATEGIES PORTFOLIO's Reinsurance Group of America Inc(RGA) Holding History](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHRoT0NqTWNKRm5vQ1NROF9hMkVZYllkUzlDSXpBeVk1Rk4yNVJJbFhaSXFQWjRBVUYwLUNYS1MwQlNVZGNIY2RwcWwwMXZOTWVpWU9lVDV0VnJLUzlCbzVrd1YxeV9POFF3alM0cTR3OGtXWWJDSDB6dkRZLVo2RmpaWlYweExl?oc=5)
-- **2026-12-18** — The Globe and Mail — [Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5)
 
 ## Sagicor
 
 - **2026-12-24** — kalkine.ca — [Bond Out, Loan In: Sagicor Financial (TSX:SFC) Retires Senior Notes Ahead of Schedule](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjUxNFJjU1FoNWlYUGVEbHpDT1VhcGxOUl85SW04YjU0NEd2dW1BWG42VDdtSWI4YmhpRG9mSGJTaG4tTHN1ZUtKd2plUTdFQzhZdlBOZENqNE9xVHNxTzkwYkdoWjVDSFFvVDBSZ20wTktrblJsdVJRTGstZFVpRWNRbmlKd1JYUkhLTzdOREw3SG5hbVlIaEN5QU9heVlmUnNVeWNVTFVkLU56Q1V0TE1XTHg?oc=5)
 - **2026-12-22** — TradingView — [Sagicor Financial Co. Ltd. Class A Market Cap – TSX:SFC](https://news.google.com/rss/articles/CBMidEFVX3lxTE1lTmZjSUt0U1l6RmhwTWw3WVVwWHVaa0wxTFBKTU1UbnhwOFlDLTk4bVc1Y0NaSE5KUHpydnUxeU5OM1NIMVhnQkRfZlpRUXR0WWhrYWttWEZZdHFzS3llTkNBNUNBN3NlOVZnT2ZrWHRjVVRM?oc=5)
-- **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million 5.300% Senior Notes Due 2028 Using New Term Loan](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZGhfMzJQTkFUOGk1MDRtMHExVjZIT2tiYkMyaWxQWkMzc2Q3S2V2VFViUGxqdy1VRzNKd3ZGQlJwM0NRQUR6Q3BTblpSQzF3R1J1Zzk3Y1NBNFFUdUNscENXQzRHdVpfMmppdTNIZGE2blNhWFdxM0xSVTJVYmwtdWU0dHFtcGdvTHJiU0tsdC04ZlVISFFjWHRuY2xMazdkSUFhdzl2SklmLWk1V05FMEdFZ0tfVUJua2JWQ1p3dHphenN6cVFNSEx6TF9nQ1VJek1NWlRpQVhESy1WTy1FY1NpSHFDLVlUM25N?oc=5)
+- **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million Senior Notes Due 2028](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmllMmowbkVNTnFMZjNLcnJLblNMVXVOaGlIS080V0pyY0xrZ01TbXdMYThIUnNoMlBtdnBfWk5id2RXOFJmMUlGaDZUc3d2ak9McFpEOGQ3NnpKaFJadTdLUjIyWVBhVk1sWE44UTdGeEZCWm5PckVWMnJicllab3h3MFlNSEs3a3FQSFBKODRzckFfTGNDQlNjd0Y3dmZsSHRFMUhoWm1ZQXZqc0hOTFQ3MXNDUDNYM0l5Yi1FN1dXUmNUWF9pLVlB?oc=5)
 - **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
 ## Catalina
 
 - **2026-12-23** — Yahoo Finance — [Catalina Ford Joins Cahill as Corporate Partner](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEVnTWZXNVh5S2hqRl9ObklYVzg4am1BTEtTaEpKenFuWGw5VFk2a0hJTi1JTTJGRTJnM2NKVVJEbmZEM191SmRwSldLVjRfNFJmTnR4ekduUHZLR0FzOTdzSWk5OGhJcVFMVWdVT0x5eDNmaDVyUS1qYWh3QjU2V2NsUnlXamg0MVdYSUJsSTlwaXg2TlB2OTdGV1JINWtzRHBj?oc=5)
 
-_No news in the window: Global Atlantic, Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
+_No news in the window: Global Atlantic, Wilton Re, Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:40:26Z",
+  "updated": "2026-12-31T06:25:37Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,16 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "74ed35395104",
+      "title": "Broad Markets Fixed Income 2027 Outlook: Income, Optionality and Opportunity",
+      "source": "Morgan Stanley",
+      "date": "2026-12-30T16:59:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0YxMlN2S3pGbGFNQXZ2aS1jR1AyYzV1UzI5ZXR4MW80dEZ0eXBlcnFZdjhHZVBONFZKRkR0Q3I2TnRGd3l6cFhWbWZGUHczU25JSzkzSHFTU19ZMTZhcXVuTlVmODFTRGJQQW00b1dLU2lEd1BQOXIzWnFGUGJBbDFBdmJFS2VHbng5RWVtWnoxRDczeUNuUmdhRk82aGxYMk55clE5YWlYcXJUTEhCNllTTGRvQQ?oc=5",
+      "isNew": false
+    },
     {
       "id": "025fa164ad86",
       "title": "Private credit in 2027: ABF and secondaries tipped to lead growth",
@@ -60,7 +70,7 @@
     {
       "id": "b5d71775c04a",
       "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-25T11:06:16Z",
       "topic": "Rates & Macro",
       "summary": "",
@@ -228,6 +238,16 @@
       "isNew": false
     },
     {
+      "id": "0bc9dcb33182",
+      "title": "How private credit toughed out its annus horribilis",
+      "source": "The Economist",
+      "date": "2026-12-21T08:00:00Z",
+      "topic": "Private Credit",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
+      "isNew": false
+    },
+    {
       "id": "5cbdad970ffd",
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "source": "CNBC",
@@ -285,26 +305,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXA4RG1JSXZWdUFGUklfWmk5SXJQWF9wdHRHS2dLdXh6QmFIU3lVbm8tVG9Ca2NXZWtTbHJ5ZlpLRkM4S2YzTEh6WnlYTk1vQ29XdzF4Z21CQ3NfYVgyRHRPekhLWXRqQlppbm5FQjBmVlJiRE5UV3g0QlFxV0lER3F1eGpXWWI1RXdreUpIVGpZaVNhLXZObXNfU0VUdTBETWUxanlZbVBVdG8?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "d50b2cd1b1dd",
-      "title": "The uncertain nature of the natural rate of interest",
-      "source": "Equitable Growth",
-      "date": "2026-12-18T17:18:42Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlJRR0tDTnRReGRRaWpZa3FGRXNMdzFqUEFyeUpsTVV5RFlmdDA0TF9IRGpVeGgyNTMtSnRZWFJUVFpCMUVFXzJSMnF4NGtIalozMmk3OU1NelluSjl4ZE1Vc1JFQXYtc3NDbzZiVE1Nbmp5N01JTG43bjhXZUIwM1RIdW5uWFhZSmVHaUREUmZaMHZr?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f80c775fdef4",
-      "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
-      "source": "Substack",
-      "date": "2026-12-18T15:56:25Z",
-      "topic": "Structured Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5",
       "isNew": false
     }
   ]

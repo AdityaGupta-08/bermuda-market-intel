@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:40:28Z",
+  "updated": "2026-12-31T06:25:39Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -17,13 +17,13 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "name": "Google News: Catalina",
       "ok": true,
-      "count": 5,
+      "count": 0,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "Google News: Talcott",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {

@@ -1,14 +1,13 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 40 items
-Generated Thu 31 Dec 2026, 13:15 AST
+Bermuda life & annuity watchlist — last 14 days — 38 items
+Generated Thu 31 Dec 2026, 19:39 AST
 
 ## Feed status
 
-- ✅ **Google News (15 of 16 companies)** — 38 items
+- ✅ **Artemis.bm** — 10 items
+- ✅ **Google News (16 of 16 companies)** — 35 items
 - ✅ **Reinsurance News** — 10 items
-- ❌ **Artemis.bm** — failed: HTTPError: HTTP Error 403: Forbidden
-- ❌ **Google News: Resolution Re** — failed: HTTPError: HTTP Error 429: Too Many Requests
 
 ## Athene
 
@@ -22,8 +21,6 @@ Generated Thu 31 Dec 2026, 13:15 AST
 - **2026-12-21** — Substack — [AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5)
 - **2026-12-18** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5)
 - **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
-- **2026-12-17** — Beinsure — [Athene Holding cyberattack may have exposed personal data of many individuals](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5)
-- **2026-12-17** — https://internationalfinance.com/ — [AI cyberattacks hit Allstate, MetLife And Athene, disrupting insurance operations](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnkzaWdEQnptZktaTDBHelpiZHdxN3kxbC1OQ0xRV2NJdTBHZGNhMHRKTkpabktKUmNmOW9pcDZIVlJiWmZmNmhzaEJMTWhCUFNuaTBvSHV4RS1BX0NyUDBGOGZLUGwtTE9abm5NRmJ3cW54eGQ0cEd3aFpHblZTUUktZ0llMF9aVmFUbWU5UTdqcDZmWTdIVUZaSm9PazM4dGkyRUdOWWE1dWU3aHFPWG5aOVY5YUJBWkR1WnlkWmQ?oc=5)
 
 ## Monument Re
 
@@ -32,8 +29,8 @@ Generated Thu 31 Dec 2026, 13:15 AST
 - **2026-12-23** — Royal Gazette | Bermuda — [Sixth Street completes Monument Re acquisition](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0twanlvdmRkTlFOUXpBem5HVlllazhqU3UyeVRxUTZ6aG82WXlaVFUyQWE5RGpPRmZGaEZRS0dvTE5iY2lwS0dRdl82czgzZTJLWTR1ejdJUUVMQlJMUjFXckh5eE43UE9LYUFxTGIycUU0RWdnUWxJdlJzZ1JVTE1ob2hfdnBJckVSdURSbzZCNktGb3lqbWdJZnhfNDZINkI0cVl1T0F5VlJ5Tm85aEt4TXg?oc=5)
 - **2026-12-23** — Alternative Credit Investor — [Sixth Street seals majority stake in Monument Re](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1U5cWRzMDhpOW1DaWgzOUI2bGtsSjFjUmFTZUkwN0N2czdRQVMxdFZkSF85WWtobVJzNEk3ZWljOGtHR1NaNkxoejFnaXJ2eTNVNEs1aTNuSWU1dURnZjlqb3RVSmd0VmRzck1SS2w0REtya1h4OVlJTjJqWFRJTE84dGtid2ZhdVZTT28xT3MwX0hORlBxZGd0c29hYWM?oc=5)
 - **2026-12-23** — The Insurer — [Sixth Street completes acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhb0dqV1J3SWloR01oeEQwTzFmc19SNWZVbzlKcC1IdmNnSDE1dk1vVlhSMk5GNFVqSW4zU1V6Ym0wQTU5Mk5SbXV5Z2hHQm9fVEpwa0pVZHg5cmNUQnljX2FkamxCMnN4THdYQUh6TUdvbVZZT1hYYV83X0Y5N1I1d1duQ1hjYnRkT3BqZFVVTF9wWVJ5cVZpNmhWOWxSUXQ0OGYxbktKNUZuWnotX2VqNng?oc=5)
+- **2026-12-23** — Sixth Street — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5)
 - **2026-12-23** — Reinsurance News — [Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5)
-- **2026-12-23** — Business Wire — [Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5)
 
 ## Talcott
 

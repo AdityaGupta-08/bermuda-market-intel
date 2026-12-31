@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T17:15:01Z",
+  "updated": "2026-12-31T23:39:16Z",
   "lookback_days": 14,
   "feeds": [
     {
       "name": "Artemis.bm",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 10,
+      "error": null
     },
     {
       "name": "Google News: Aspida",
@@ -17,7 +17,7 @@
     {
       "name": "Google News: Athene",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -65,14 +65,14 @@
     {
       "name": "Google News: RGA",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "name": "Google News: Resolution Re",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "name": "Google News: Sagicor",
@@ -118,7 +118,7 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUldSUWJzLUlXNjlNSHIteVl3S2xONm9VbmtNdERDTnBzbnI5SmtDR3RSa3pEVjBmQm9wM1E4eUZoTXVSQVdmQUdsV2xyMnMwN0FwVGZBa3hDMWFfSGNxY2QyOXk3MmJzajNwSmhmczdfajk1N3BDSzZMT2M1clNQWHptckUxVGtPTElmMUU0aUVURXBaSy1DNDRNNWNMb2V1VHhhRG9RUWJqeUJhTDY0?oc=5",
       "source": "Quantisnow",
       "feed": "Google News: RGA",
-      "date": "2026-12-31T14:30:22Z",
+      "date": "2026-12-31T14:45:15Z",
       "summary": "",
       "companies": [
         "RGA"
@@ -389,24 +389,24 @@
       ]
     },
     {
-      "id": "4a88b0007401",
-      "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
-      "source": "Reinsurance News",
+      "id": "6b8bb3542320",
+      "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHhkOEl2c0FnUmFBcHF1VWpKMUhUOXZHcnZuLTlRVktERFdKR1ZoenlOUHZTbTBSVXBwMXN3UUUtQ0xWd3lJeXFYdjBGbDFvSUdTd21DZXRWd1hjMDhYeHF3MmFfT1dmTmk1aVp4eUpoT3IwV2UxNzRVNzJLOWVaV3dyYmJFREFkMDNMdUFXQVFqalNSNkI1N3laZkUtSHJYQlRiLTVGWTNLWFgwQUZkOHNobEYtclE5TGxrZEZpWk13VGE4QVYzNkFuTjhGZ1hUcmNvbGRzcFZ0QQ?oc=5",
+      "source": "Sixth Street",
       "feed": "Google News: Monument Re",
-      "date": "2026-12-23T10:01:47Z",
+      "date": "2026-12-23T10:44:30Z",
       "summary": "",
       "companies": [
         "Monument Re"
       ]
     },
     {
-      "id": "6b8bb3542320",
-      "title": "Investment Vehicles Managed or Advised by Sixth Street Completes Acquisition of Majority Stake in Monument Re",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdFprTTZPdm83Y1p4aXBKRnZtWmhnZmhSMTl3VThjZVZFRzNHZ2luS1d5aUFnRm5yQ0tvNVhPOWVYYXZaY3JKS1cyM1ZaMDltbThwbVF2bXhtcnBxVXJLUjlFNnNTZW9qV0o2Z0ZpS2FwNmhNaEFzOVVUZi0xbWUtTFFWMU9wLVNOV1RQam1ubTJkMUFDWVBZYW1EVHJlMW96UXRDNXVLQS1OMTNRRWRzT29neEZUaXVpTkltV0paQi1taUNIQXVSRGQ4YTNKZV82RGgxNmtjYmFQLUxoR1FkaEZSMmlFbThHREZ6ZFROSGlwVFo4ZGxDRlJB?oc=5",
-      "source": "Business Wire",
+      "id": "4a88b0007401",
+      "title": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
+      "source": "Reinsurance News",
       "feed": "Google News: Monument Re",
-      "date": "2026-12-23T09:15:00Z",
+      "date": "2026-12-23T10:01:47Z",
       "summary": "",
       "companies": [
         "Monument Re"

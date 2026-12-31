@@ -1632,8 +1632,8 @@
     {
       "date": "2026-12-30",
       "rate": 4.2,
-      "ust_3m": null,
-      "ust_1y": null
+      "ust_3m": 4.46,
+      "ust_1y": 4.74
     }
   ],
   "year_ago": {
@@ -1661,5 +1661,5 @@
     }
   },
   "note": "Published daily by NY Fed at ~8:00 AM ET. Averages are backward-looking compounded (30/90/180-day) via FRED.",
-  "_fetched": "2026-12-31T17:13:44.218692Z"
+  "_fetched": "2026-12-31T23:38:06.258902Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:39:16Z",
+  "updated": "2027-01-01T06:58:14Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -146,6 +146,18 @@
       "summary": "",
       "companies": [
         "Athene"
+      ]
+    },
+    {
+      "id": "ec15c9601c9b",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVVyekQzNjdoQ3dlbGpfR0tOOE11bkdnOVlRYmRvVk8zdUNWNFJZSGFJWS1YTDk0bV9sSm9sUVZGMjV1WTI3LVFkZEpQLXo4RlBGajVsZmNHel8wYlV3T2lYYTV2NWlneFVlOU9Bb2c4U0pZYU5pcGdvemN4aVhEWmVJNllpQ0llZ29wQU1Va2o1NFN1X2hMeTFKb29kUF9XX2lxRG83NnNwV0JsSWc?oc=5",
+      "source": "EY",
+      "feed": "Google News: Talcott",
+      "date": "2026-12-28T18:57:29Z",
+      "summary": "",
+      "companies": [
+        "Talcott"
       ]
     },
     {
@@ -473,18 +485,6 @@
       ]
     },
     {
-      "id": "ec15c9601c9b",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQy1PRTAwcC0xd0VDSG9NQlBZUXFwZlZVZC0wZnNBZDlveFYzd2hOaXFXNWZzREF3bHlNRXlWd3dPeFNTeUprRDlsTmpZazVDb283LXNJZU42MHVRV0JSQTJJLVN2U1NCeUVKSy1vQUFNUzNmdlNQTzBINTRueERwNGVhUm1qQ1hPRE90M05OTjA1NVAxVmdRdVFuY3V0QzRDdHZHc3dOWk82M3pydWc?oc=5",
-      "source": "EY",
-      "feed": "Google News: Talcott",
-      "date": "2026-12-22T07:25:48Z",
-      "summary": "",
-      "companies": [
-        "Talcott"
-      ]
-    },
-    {
       "id": "b8e9b0e5996f",
       "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5",
@@ -557,18 +557,6 @@
       ]
     },
     {
-      "id": "dcb55effddee",
-      "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5",
-      "source": "Substack",
-      "feed": "Google News: Athene",
-      "date": "2026-12-18T15:56:25Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "6948a2ec204b",
       "title": "Analysts Conflicted on These Financial Names: Reinsurance Group (RGA) and SoFi (SOFI)",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdFotbDcySGk1Yk5rcUJCU0lHaUJnQURXXzNhbGhvQXlSdDBYZVRIT3oxWFIxSEZyNjU3RjRjYW5zLVJsWE9yRDJpc25FQlFRWlp3R0MyNHFFVk9zREFJNEl6cWh5RzVQRllwcGtRRnA1akhWNFV2c21VYnN4dkh3WWNIUHBadnZEbEQ4d0hEbjd4YnpqRXNWd3E0emFvMmloREdkeXQzWWpiTHdWR0JoNG5mU1JZQWhzMnpvRnlxcV94UTE3RE5GX3RkZlZ1SzBHRGs3NTdaMFJjb3IyWHd3MlVpQWY1blZTaUc4SFBxblJlNGVMRi1SNmZn?oc=5",
@@ -590,6 +578,18 @@
       "summary": "",
       "companies": [
         "RGA"
+      ]
+    },
+    {
+      "id": "dcb55effddee",
+      "title": "Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-18T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {

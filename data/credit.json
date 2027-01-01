@@ -17,7 +17,7 @@
       "series_id": "BAMLC0A0CM",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "aaa": {
       "name": "US AAA",
@@ -28,7 +28,7 @@
       "series_id": "BAMLC0A1CAAA",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "aa": {
       "name": "US AA",
@@ -39,7 +39,7 @@
       "series_id": "BAMLC0A2CAA",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "a": {
       "name": "US A",
@@ -50,7 +50,7 @@
       "series_id": "BAMLC0A3CA",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "bbb": {
       "name": "US BBB",
@@ -61,7 +61,7 @@
       "series_id": "BAMLC0A4CBBB",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "hy": {
       "name": "US HY",
@@ -72,7 +72,7 @@
       "series_id": "BAMLH0A0HYM2",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "bb": {
       "name": "US BB",
@@ -83,7 +83,7 @@
       "series_id": "BAMLH0A1HYBB",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "b": {
       "name": "US B",
@@ -94,7 +94,7 @@
       "series_id": "BAMLH0A2HYB",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     },
     "ccc": {
       "name": "US CCC+",
@@ -105,10 +105,26 @@
       "series_id": "BAMLH0A3HYC",
       "date": "2026-12-30",
       "prior_date": "2026-12-29",
-      "age_days": 1
+      "age_days": 2
     }
   },
   "quarter_history": [
+    {
+      "quarter": "2026 Q4",
+      "date": "2026-12-31",
+      "spreads": {
+        "ig": 96,
+        "aaa": 46,
+        "aa": 68,
+        "a": 79,
+        "bbb": 121,
+        "hy": 356,
+        "bb": 209,
+        "b": 397,
+        "ccc": 1344
+      },
+      "source": "fred"
+    },
     {
       "quarter": "2026 Q3",
       "date": "2026-09-30",
@@ -156,24 +172,8 @@
         "ccc": 994
       },
       "source": "fred"
-    },
-    {
-      "quarter": "2025 Q4",
-      "date": "2025-12-31",
-      "spreads": {
-        "ig": 79,
-        "aaa": 34,
-        "aa": 49,
-        "a": 65,
-        "bbb": 101,
-        "hy": 281,
-        "bb": 169,
-        "b": 301,
-        "ccc": 885
-      },
-      "source": "fred"
     }
   ],
   "note": "ICE BofA option-adjusted spreads from FRED. Uses bounded CSV and graph API fallbacks over a recent window; cache is used only where FRED data is unavailable. Values are basis points.",
-  "_fetched": "2026-12-31T23:39:04.650693Z"
+  "_fetched": "2027-01-01T06:58:03.412642Z"
 }

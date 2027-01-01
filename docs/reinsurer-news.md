@@ -1,12 +1,12 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 38 items
-Generated Thu 31 Dec 2026, 19:39 AST
+Generated Fri 01 Jan 2027, 02:58 AST
 
 ## Feed status
 
 - ✅ **Artemis.bm** — 10 items
-- ✅ **Google News (16 of 16 companies)** — 35 items
+- ✅ **Google News (16 of 16 companies)** — 34 items
 - ✅ **Reinsurance News** — 10 items
 
 ## Athene
@@ -34,7 +34,7 @@ Generated Thu 31 Dec 2026, 19:39 AST
 
 ## Talcott
 
-- **2026-12-22** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQy1PRTAwcC0xd0VDSG9NQlBZUXFwZlZVZC0wZnNBZDlveFYzd2hOaXFXNWZzREF3bHlNRXlWd3dPeFNTeUprRDlsTmpZazVDb283LXNJZU42MHVRV0JSQTJJLVN2U1NCeUVKSy1vQUFNUzNmdlNQTzBINTRueERwNGVhUm1qQ1hPRE90M05OTjA1NVAxVmdRdVFuY3V0QzRDdHZHc3dOWk82M3pydWc?oc=5)
+- **2026-12-28** — EY — [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVVyekQzNjdoQ3dlbGpfR0tOOE11bkdnOVlRYmRvVk8zdUNWNFJZSGFJWS1YTDk0bV9sSm9sUVZGMjV1WTI3LVFkZEpQLXo4RlBGajVsZmNHel8wYlV3T2lYYTV2NWlneFVlOU9Bb2c4U0pZYU5pcGdvemN4aVhEWmVJNllpQ0llZ29wQU1Va2o1NFN1X2hMeTFKb29kUF9XX2lxRG83NnNwV0JsSWc?oc=5)
 
 ## Venerable
 

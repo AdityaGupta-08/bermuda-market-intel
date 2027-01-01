@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:58:12Z",
+  "updated": "2027-01-01T17:28:26Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -7,6 +7,26 @@
     "Structured Credit"
   ],
   "items": [
+    {
+      "id": "6bbd7820a14b",
+      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "source": "Belleville News-Democrat",
+      "date": "2026-12-31T12:22:07Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZW4wV0xmS1l6RGkwTnNzOGpnMFRQSXlZcFpwYkxPWEhYWHJVNVZEUDR1OFFyZHl4OVR3WW9Nem1YTy1YZ0VidC1Dc1B0ZS1acmVFMFhicHdTNDhVd1VET1JhdW1DS2VXM0xHdmRneFVTMG5oNThR?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "1ae45dfa886b",
+      "title": "Stone Ridge mutual ILS assets surpass $7.82bn. Cat bond fund returns 12.41%, Interval ~26%",
+      "source": "Artemis.bm",
+      "date": "2026-12-31T09:08:58Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON05uZ3EtS1lGR012Umh1R1M1RG1GdWdxWHBHaUVaOVJ0Sl9DTWQtWGJNei1BOTlWamtKdWJjVHRYUWJYamFCamN6cHpGZDFnMVRoSHR4VzBoS3VmTzctRkNaOUJ4N2dCUWRBajJvSldfRkRpRmp4a0o1WWZGb2JaRHZzdEY3T1ZZdFBpeWpRa3dQT0FTd3ZJTmh4OGwtcnZBT19jWWxFZWZOUUVyVmZXM0QxTQ?oc=5",
+      "isNew": false
+    },
     {
       "id": "74ed35395104",
       "title": "Broad Markets Fixed Income 2027 Outlook: Income, Optionality and Opportunity",
@@ -25,6 +45,16 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjUyWTFHNHYtSmRTWWx5Mk8zY04tdTJDMTM2alk4OHd3bjM5YkpKT0g1cnhXS3AtOGM1eGJhU0w3UnpTdzdEcW01ZHJ5OHVvSGhYRWI1TXZ1b1dlZmpGZXkyZkU5RE4zQjk3SmlUY0RIcGNmT3hwcXAtVVhyd2lxTTZ4dmZBY3diakJISy1TamhkQWduSWNlYkhBdVFqUkJjQTBvUjJkWXFSQ0U1YjMwcVZmUXA?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "ea76f47a0fa9",
+      "title": "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
+      "source": "The Daily Upside",
+      "date": "2026-12-30T05:01:00Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQy1Pcm9pMEhKRmoyQ3g3ZkVGVUwwWl9VRmhZMDEyQzM1OVpJd182N21MZk9sbC13TDFGR1pKX1BXdVBGMzZtZ2FwVlREcmgyZGhVeURXbWlzLUliUS1fQkxLcUdOTnNscm1odWVFREp6SGhUV2trZnZZamNscDUtVEx5OU9QZHlkalpWelFEUWtLYzVzSWlGTEFhY3k1d0VQejJ6cGdKN0x5UkVKaVI2aG85LTAxV05E?oc=5",
       "isNew": false
     },
     {
@@ -275,36 +305,6 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "5cbdad970ffd",
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "source": "CNBC",
-      "date": "2026-12-21T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "9ba3549fe15e",
-      "title": "Asset Management: the year that was",
-      "source": "Financial Times",
-      "date": "2026-12-20T08:00:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObVZWS2tuN2lGWlA1WUttSmFZRzNPaVByQjEwdWtESmJLd0V6SHRKMl94VXdPVFFNSE5uNjE5U1NtcW41MmhDYTZqOVZHbTdtX2RaZXhKV0VSTmZGZXZ2TU1WclFmaDJCYVFMRmctM2pWWDdOazgtUDl4Zl9Cb1NWTmtjaUY?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "f2c8f12ba956",
-      "title": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
-      "source": "The Dark Side Of The Boom",
-      "date": "2026-12-20T06:30:54Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFTdTdFVFpzMUwzSVJMU3AzWkhhdEJFVkQyOXlIanlXRklXUUJwQVZKVERCMmFtRFhTTl9HTjhaU05oV3Q0MXNKUUcwb0pGM0xSNFlkS1M4Qmh4QnJjUWJOdUpFWlBWMTl4ZDBvdGg1NUcyY3h2b3p0SDFZV1hCY2psOG0xV05wT3dPWGZVYw?oc=5",
       "isNew": false
     }
   ]

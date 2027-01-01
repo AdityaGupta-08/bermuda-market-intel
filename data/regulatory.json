@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:58:12Z",
+  "updated": "2027-01-01T17:28:26Z",
   "naic": [
     {
       "id": "e789ebb6585d",
@@ -506,6 +506,16 @@
   ],
   "cayman": [
     {
+      "id": "a6537cc8dcea",
+      "title": "CIMA Entity Search Cayman Islands: A Finance Team's Onboarding Playbook",
+      "date": "2027-01-01",
+      "cat": "Governance",
+      "summary": "",
+      "source": "Global Advisory Experts",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG1ldGVUZ0IySnRmMHEweXZRUXllLUNCQ2hiR2lyel9fcVd1b1VJeDZLcm1ONXRWbVNIaDFtc1MyLXo3dGUwZmlYQ2NTeWRsRjM3elZtYW84blN2VVlKZDFQNktHOGVNZ29sXzdRYXlQd2JXVjZyWjNBRThpZG82T0FpaDZmN2tzUkNHaHdjZmVzN2FXbVFMRmhR?oc=5",
+      "isNew": true
+    },
+    {
       "id": "1c2c23b0db63",
       "title": "Top 5 Cayman Islands Publications Of 2026",
       "date": "2026-12-29",
@@ -743,16 +753,6 @@
       "summary": "",
       "source": "JD Supra",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYV9NcVlvMDZtZnJCbHlPZDB3QXR2NERHalRTNFg5UDk2dTI2ODB0M3YzYkIzbVNtalNWcHI5N2xfLWx4dlplWVhFTVdvM0FWZDk5elE1YVpjdXhZVWZIWnd2N0VSTm5iUktCREtzZ2FzN0wxcXNXaGtHRHIzTXpGTjRTYjRqUUE?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "03d00f36763a",
-      "title": "CIMA's Revised Enforcement Manual: Key Takeaways For Boards Of Reinsurers",
-      "date": "2026-10-16",
-      "cat": "Governance",
-      "summary": "",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmhfVzJXZ29jc1ZwWEtocDlPRFdMQ2Q5RFR6YWdjT19lcjVWREJqN3U1RHRoWGdXWGxvZHNNemJsQmhEaE1rWERGSWlQZjJyZ1NZdTNyekdUWTZ2UndhZklQQ2FYcHNMOXdPQmc5NmhYcDdsQVZfclhWMENScDJ0eDdFQW51RWNva25EdHNTVGV4RmJxZVJ6d2VaYnNNSEpBRm9GY0NPUm5PNmMwa3AybFR4VkZ5MHRTZndyazU5VXRYbEZhOGxSLWJGcFM4MEk?oc=5",
       "isNew": false
     }
   ]

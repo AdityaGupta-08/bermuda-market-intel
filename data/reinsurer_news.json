@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:58:14Z",
+  "updated": "2027-01-01T17:28:29Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "Google News: Venerable",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "aa240926a904",
+      "title": "Venerable and Guardian Complete Transition of Assets to Venerable\u2019s Investment Advisory Platform",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkg5Z0U5Ykc4bFBzd3VrcGFFaXQtTEVUTVlMWmZLNWpXMFlqUEhQTENoNEtjeWhheXFBbXdzMkc3TWJ5MExxRDJ6WWxYUk8yMXEyNkh2amNRMXBFczdnVVpxa190cXhJbjBtMF9TSTBrRXNGOGQxaXhvelJBT3pmeDVDNkpUNUQ0NjUzVDBicWxJUXY3ZHVsSk85RWZkWWg1ZWZLWHU4Mk01dVRlLXFZeg?oc=5",
+      "source": "The National Law Review",
+      "feed": "Google News: Venerable",
+      "date": "2027-01-01T05:09:57Z",
+      "summary": "",
+      "companies": [
+        "Venerable"
+      ]
+    },
     {
       "id": "155bf4a3bfa0",
       "title": "RGA Redeems This Coupon at the First Date the Paper Allows",
@@ -485,18 +497,6 @@
       ]
     },
     {
-      "id": "b8e9b0e5996f",
-      "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5",
-      "source": "Substack",
-      "feed": "Google News: Athene",
-      "date": "2026-12-21T18:38:14Z",
-      "summary": "",
-      "companies": [
-        "Athene"
-      ]
-    },
-    {
       "id": "38bad8d7dd82",
       "title": "Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million Senior Notes Due 2028",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmllMmowbkVNTnFMZjNLcnJLblNMVXVOaGlIS080V0pyY0xrZ01TbXdMYThIUnNoMlBtdnBfWk5id2RXOFJmMUlGaDZUc3d2ak9McFpEOGQ3NnpKaFJadTdLUjIyWVBhVk1sWE44UTdGeEZCWm5PckVWMnJicllab3h3MFlNSEs3a3FQSFBKODRzckFfTGNDQlNjd0Y3dmZsSHRFMUhoWm1ZQXZqc0hOTFQ3MXNDUDNYM0l5Yi1FN1dXUmNUWF9pLVlB?oc=5",
@@ -506,6 +506,18 @@
       "summary": "",
       "companies": [
         "Sagicor"
+      ]
+    },
+    {
+      "id": "b8e9b0e5996f",
+      "title": "AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5",
+      "source": "Substack",
+      "feed": "Google News: Athene",
+      "date": "2026-12-21T08:00:00Z",
+      "summary": "",
+      "companies": [
+        "Athene"
       ]
     },
     {
@@ -1241,18 +1253,6 @@
       ]
     },
     {
-      "id": "aa240926a904",
-      "title": "Venerable and Guardian Complete Transition of Assets to Venerable\u2019s Investment Advisory Platform",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFNcktCd3ZzNW5DNzh1b3g0Q1lTOTBaVjAtZ1h5NDVWQnBGOVJJYXVTNENna1lDSFVMdVlaSkE3M1E3eUowU1dicVZURVp4WXo2OUU5RlhrWVItekVreldlQ1BzQ1c2T09OOFVoelQzMmdkZ1p2Rm1Zdm5wcVhfM3pmdGx5WmhpR2pPbGlRZEtEVUIydEtlUzA5Mm1VZklFcmlPazRMeXluTVJXVkVv?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: Venerable",
-      "date": "2026-12-07T14:00:00Z",
-      "summary": "",
-      "companies": [
-        "Venerable"
-      ]
-    },
-    {
       "id": "1a4a89a13cd7",
       "title": "Venerable and Guardian Complete $4.5 Billion Asset Transition to Investment Advisory Platform",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkhqUzM5b0ZxenFUcGhsNWxITXNXcy1STzhuSXRHcDVfTDJtSzROOHJjZWJpVktRYXRORU83d0I3Yk82SkNPaVBpUWRZanl4QmhZSU5CUGM0UzJITlhGTHpGZ0h4WVNRNThkN3FzR0FFdm8yN0VXUi1tY2VSX2VuMGVUa2lCbnBjQWYzdG5OR3B5OTdINjliUmhyMndfN2ZzVXN5LTBCRWNibDdqN3ZsMTVfbkRtaEtwYTN5bk5tdWZFUUpuajZhWVBVNA?oc=5",
@@ -1778,54 +1778,6 @@
       "summary": "",
       "companies": [
         "Sagicor"
-      ]
-    },
-    {
-      "id": "04433ffeac5b",
-      "title": "What Moved Reinsurance Group of America (NYSE:RGA) on the S&P MidCap 400: Shares Opened Flat Ahead of Tuesday's Ex-Dividend Date With No Company News",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObEY1cFgyOUlBZFNVOUVXXzBxcE5HclduSG5aTmRDNjhqb3FOa0ZHUFp4QjV5Q3FGcDZUcmRCekYzODZ5ZDV3T0ttUl94aEYwdWptU01rNEN0dVVKWkwtalhadE1KaDhrM0lHUnZuV0w5WG1IYlRQVHBNc1ZSdnBsYjZkTFo5ZHMteERldThMTDNGRkdHbUdZcVA4WEhNZTB3QV9OcWRITENvaDZocTIyZHpvOUg5UFlwQTJPMVp1dW9tM2NxUlpfWHZ5clZlb0dtckRZQnVXN2I3d1pONy1YTC1BeGRZZFNZLW5PVDkxTExDcHBsX0VrQm11aEpuWTFzQ0VMa3JiYlNsUQ?oc=5",
-      "source": "kalkine.com",
-      "feed": "Google News: RGA",
-      "date": "2026-11-17T10:12:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "aca4c6cc8d75",
-      "title": "Reinsurance Group of America (NYSE:RGA) Fits Minervini Trend Template With High-Growth Momentum",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaDREX2Q0ZGw3OUMtdzN6QTFrR2M3UGZYRVhUQkVBVEg3d0l0Tkw0UWwtb2hGT3R0djJCYzNQeXFNR3BMZ1lKRmd3SmdvNUlSRDE3WUxvbGx5Y3dxT0ZvZzJtTlhmQTRrZ05IQWw3QmxKQnlieVRKZVg3OVNSOGNxQ25hWUZWMnpjQ3U3RGgzc252V1I1NFVxZEFPNnM4ckxsbGMwODdfQmJNbDg1MDFTdTB3dFNVT05jRDJUbmd5cnhYYzFWam45TVp1eGplZ3RFWkotZGtTOXRvcXc?oc=5",
-      "source": "ChartMill",
-      "feed": "Google News: RGA",
-      "date": "2026-11-17T09:11:03Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "0d35077b67b8",
-      "title": "What Makes Reinsurance Group (RGA) a Strong Momentum Stock: Buy Now?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXdYVTBmTHp6a2U0OTgyQzNqWHNWdlJNaHhvWkVlNWcyZ0t1a3VRai1fTEFtZkZVZ3BZMUhFeGR5c3VXV1JyQmlxUVVBUThjMGlSQThQTFZkUmFBTTFBZzdYaW9OS0I0LVpuTmN1ODctUXJ2TFJIbkNORjlTc29lb0hoTmFiLWFmakZwdW9JU2Q1ZHVDbGREbktHXzhlVXdX?oc=5",
-      "source": "Yahoo Finance",
-      "feed": "Google News: RGA",
-      "date": "2026-11-17T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "RGA"
-      ]
-    },
-    {
-      "id": "132d37709b9d",
-      "title": "Venerable Names Miles Kaschalk and Charles Schwartz Co-Presidents",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUl9XemlwNTVwcGFjX21OUXFqejdyY3ZjT2hLMV8xLXlJUkNBN0h0cFhINnJyRlQ0VmxLdFBDcGZ4OW4xNFI4ZE53Yno5aW9oVlZULV8wbW5VU3BWa2ZQWHJMWG1IZ0tScjEtcE1YdWxoTDVBQ1VVMzBwRm5UVC14aDUzUVZFUWdwSzFieWwyU3A0T1U5VDZsdDE4ZXRIT2FCMzUwZ0o0NXJuQm9ZSkdnMTRzOTlhSjh3eWFibUxRTQ?oc=5",
-      "source": "Business Wire",
-      "feed": "Google News: Venerable",
-      "date": "2026-11-17T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Venerable"
       ]
     }
   ]

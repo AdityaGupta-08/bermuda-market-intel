@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
 Bermuda life & annuity watchlist — last 14 days — 38 items
-Generated Fri 01 Jan 2027, 02:58 AST
+Generated Fri 01 Jan 2027, 13:28 AST
 
 ## Feed status
 
@@ -20,7 +20,6 @@ Generated Fri 01 Jan 2027, 02:58 AST
 - **2026-12-23** — Money Talks News — [Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4zSVExdDUteTg5RUdyYnhOZWxwUnl2ODV3UEJ5SnI3VDdJeVljNDA4TVdfTW0yem9yZmpiLWtoNVloSDhfV2Y5bGtQVlpUcmp0bWpZc0k1WVZkY24wM1N1bkc0RHVNUE9CQUdUZ2ZBV2F5eXE2OUU5anlzdUMxOFlKWE5SWkFEX2taVV9LZ0taS0ZzejhiSTRjMmJIdUVZZXNCMERFZk4?oc=5)
 - **2026-12-21** — Substack — [AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5)
 - **2026-12-18** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5)
-- **2026-12-18** — Substack — [Apollo Has an Athene Problem. Your Employer Handed Your Pension to Apollo's Insurer. Is It Safe? The Federal Backstop is Gone.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbkszLWtfclQtaEJzVTJrZ3JTNFNaQkZxVXBVaUtIUGlVbmdJbkxuQldjSXJ5em5fUks2anB3SWdSUERKVUIxWVN6VDFUcGlpMU45SzhNXzhkZDBVNGJlbUtvblEyc1oxZEpvUHBqWE9sZ1ZQNlowYV85cVBhUQ?oc=5)
 
 ## Monument Re
 
@@ -38,6 +37,7 @@ Generated Fri 01 Jan 2027, 02:58 AST
 
 ## Venerable
 
+- **2027-01-01** — The National Law Review — [Venerable and Guardian Complete Transition of Assets to Venerable’s Investment Advisory Platform](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkg5Z0U5Ykc4bFBzd3VrcGFFaXQtTEVUTVlMWmZLNWpXMFlqUEhQTENoNEtjeWhheXFBbXdzMkc3TWJ5MExxRDJ6WWxYUk8yMXEyNkh2amNRMXBFczdnVVpxa190cXhJbjBtMF9TSTBrRXNGOGQxaXhvelJBT3pmeDVDNkpUNUQ0NjUzVDBicWxJUXY3ZHVsSk85RWZkWWg1ZWZLWHU4Mk01dVRlLXFZeg?oc=5)
 - **2026-12-25** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable Emerging Markets Equity Fund (VVDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RFdRdUwzVjdIa0dTR0QzckdGaWlJMy13cGJPYXJrZnpiZzFNNnhwUlRLYmFUMFdjVkxmdWV5NDJVaE5KejczbWd1YTVWdDhyOVN1TUpkMVVfa05pYlRRY0k2SQ?oc=5)
 - **2026-12-23** — Yahoo Finance — [VVLVX Interactive Stock Chart | Venerable Variable Insurance Trust - Venerable Large Cap Index Fund Stock](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XdVpQRjNNQWFoemZoWDJBNEJvTU9BeU4xMVpjcU1UMjY2ejU5WUhUVDBmenI2Rzg4RU1mU3JkQVM0alBFUWdoeDc2MFhEbGM?oc=5)
 - **2026-12-18** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable World Appreciation Allocation Fund (VEDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUEdrUVNMNy1vOHJ5a3I1NmRpZWllZC01MVRUNTliZFVDNEFkTUkzeDlPcGltcGRWcjF0UDVMRWotanJIX3czRHZQZmZEVUFrUXpqaVhMSWVBZ1pvWHBVY2ZzRQ?oc=5)

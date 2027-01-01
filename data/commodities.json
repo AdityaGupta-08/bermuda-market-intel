@@ -304,7 +304,7 @@
     "prior_2y_date": "2025-01-02",
     "futures": {
       "3M": {
-        "price": 94.08,
+        "price": 94.1,
         "price_date": "",
         "price_source": null,
         "expiry": "3M",
@@ -323,7 +323,7 @@
         "prior_2y_contract": "INRJ25"
       },
       "6M": {
-        "price": 94.5,
+        "price": 94.53,
         "price_date": "",
         "price_source": null,
         "expiry": "6M",
@@ -342,7 +342,7 @@
         "prior_2y_contract": "INRN25"
       },
       "12M": {
-        "price": 95.27,
+        "price": 95.32,
         "price_date": "",
         "price_source": null,
         "expiry": "12M",
@@ -361,7 +361,7 @@
         "prior_2y_contract": "INRF26"
       },
       "24M": {
-        "price": 96.94,
+        "price": 96.79,
         "price_date": "",
         "price_source": null,
         "expiry": "24M",
@@ -382,5 +382,5 @@
     }
   },
   "note": "Gold spot is physical XAU/USD (TradingEconomics, then Swissquote / gold-api.com), sanity-checked against the front-month future. WTI/Brent spot is the front-month future (Yahoo), with FRED's weekly EIA series as fallback. Spot priors come from the same series as spot (1d = previous session). Futures history is roll-aware by target date, backed by data/commodities_history.jsonl where Yahoo no longer lists expired contracts. USD/INR latest spot: FRED DEXINUS, then Yahoo INR=X / keyless FX APIs when FRED lags; forwards fall back to CIP derivation from India/UST curves when market quotes are unavailable.",
-  "_fetched": "2027-01-01T17:28:01.612552Z"
+  "_fetched": "2027-01-01T23:40:47.669753Z"
 }

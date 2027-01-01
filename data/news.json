@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:28:26Z",
+  "updated": "2027-01-01T23:41:15Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -28,13 +28,23 @@
       "isNew": false
     },
     {
+      "id": "96120a8ddcf6",
+      "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
+      "source": "The National",
+      "date": "2026-12-31T02:27:03Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5",
+      "isNew": false
+    },
+    {
       "id": "74ed35395104",
       "title": "Broad Markets Fixed Income 2027 Outlook: Income, Optionality and Opportunity",
       "source": "Morgan Stanley",
       "date": "2026-12-30T16:59:00Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlFvX3VuYXE4TndoMUU5ZmNBQzZSYVhKMjc4Q3Zyd0FqVjA5eEdLSmFGYWMyZEJMSkpwN2ZJRUp0NTQxbmtja1E5V01WVDFWaHQ4b0Z1SXcyY1Yxbk9YOC15TXgxVXlqNjZ3R0JGY3RqSkRNWDdsU0FRVXE1cGV4bHdYSVRxUGRid0xaS0w0VlQ5emlkTU1DU2p3SDhjeVdrTDR1QW5nVkVSempwN3dVVldNZWw3Q1UwMEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0YxMlN2S3pGbGFNQXZ2aS1jR1AyYzV1UzI5ZXR4MW80dEZ0eXBlcnFZdjhHZVBONFZKRkR0Q3I2TnRGd3l6cFhWbWZGUHczU25JSzkzSHFTU19ZMTZhcXVuTlVmODFTRGJQQW00b1dLU2lEd1BQOXIzWnFGUGJBbDFBdmJFS2VHbng5RWVtWnoxRDczeUNuUmdhRk82aGxYMk55clE5YWlYcXJUTEhCNllTTGRvQQ?oc=5",
       "isNew": false
     },
     {
@@ -155,6 +165,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbERaZDlYdGU0VVo2al9uTi1LeDFWYXJjVnNxR2ZVblpCcEJ2N0R4TElyb2F0MGEzRmtFMjBSZE9JbUt0Rk9sN0h4WWFCTlVpOXI1MEMwTzkza3NpTVBPcHlpeHJlNzAwUU1DdG1KWks0THE0cnZPR0R4ZUlHUms0cEV3N2tRNFJBaWc2elFPOXU0eV9tQmd2U2tSLXcxUWlLdFlWaWUxckRReWlXVzRsLS1NcVlsTU45UjJ2cGJiOFVVSllnZGl0VlZoVEduUm8?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "b4254eeb9bcc",
+      "title": "Japan Post Insurance to Lift Daiwa Asset Management Stake to 35% in $621 Million Deal",
+      "source": "BigGo Finance",
+      "date": "2026-12-24T07:25:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QR2s0Z1F5c2puTzdIVEcwbFl1b0NZdGVaam5vd0VuNkxiZTVjQzRDUEtmazhXUEZkUWtlU2FBOWhxYllyeGVGUU9mWmFWdUpJaE14VTdxdWd5ckVDTEJsVGhhQ2pFSlh1ZWJNdW5tYlpKMVBzdnc?oc=5",
       "isNew": false
     },
     {
@@ -285,26 +305,6 @@
       "topic": "Rates & Macro",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUJJclAwYkd1ckQzTGNqUWQzVE5FX0FpenNob013U3RLcC1ROS1LZlg2bjljYTRCbVBXcjVEcGlMeDU1UXoyUldGSS1SYWZEV01fdGpVN2JCU19tZjEtbjlFcFI4aVpYTUE4TTNQRnZQOHF6b1NqOE1zMnZFMkxidHVzdHI0cXdxeENFWVBjRmdZRklMMFhQa1pNUEQ0bS1FQ3pv?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "e28985de51b7",
-      "title": "Allianz\u2019s Wimmer Deepens Asset Management Push as Rivals Exit",
-      "source": "Bloomberg.com",
-      "date": "2026-12-22T05:45:00Z",
-      "topic": "Insurance AM",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1BENmJQWWlSSzhHbENGUi0zc0xZZmhyWkFfWnp6eHFsS2ZkX3h0WTkwRkFaQ0Y5dk50cXd3WUQyYVhGT0R3VDVMbVRrdUlmcWVKVFFTYVBIaEhWR2dtVWpxLXhEZUF5dmFJRVQ1amtoUDgwTmNraTRkSzZnMjFOUmFHV1NYZVY4cHJPazg3LVNSU18x?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "0bc9dcb33182",
-      "title": "How private credit toughed out its annus horribilis",
-      "source": "The Economist",
-      "date": "2026-12-21T08:00:00Z",
-      "topic": "Private Credit",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
       "isNew": false
     }
   ]

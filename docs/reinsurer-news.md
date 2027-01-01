@@ -1,7 +1,7 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 38 items
-Generated Fri 01 Jan 2027, 13:28 AST
+Bermuda life & annuity watchlist — last 14 days — 37 items
+Generated Fri 01 Jan 2027, 19:41 AST
 
 ## Feed status
 
@@ -19,7 +19,10 @@ Generated Fri 01 Jan 2027, 13:28 AST
 - **2026-12-23** — cwibc.co.id — [AI Cyberattacks Disrupt Allstate MetLife and Athene Operations](https://news.google.com/rss/articles/CBMidkFVX3lxTE00ZGFDR3N2V080eUdsTFVkZjh4c3BlNzRpU2d5RWhPVmVfTndBemZvSVFzR3VFblF3UTlsZUVaeEtWVmpDcmhDR280ZUVQcmJZb19MVXB6S00yT3liUDZSWDlWUXhWNzFLZlRpaHVyZ0dOek9NVVE?oc=5)
 - **2026-12-23** — Money Talks News — [Cyber Incidents at Allstate, MetLife, Athene: 6 Moves to Protect Your Accounts](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4zSVExdDUteTg5RUdyYnhOZWxwUnl2ODV3UEJ5SnI3VDdJeVljNDA4TVdfTW0yem9yZmpiLWtoNVloSDhfV2Y5bGtQVlpUcmp0bWpZc0k1WVZkY24wM1N1bkc0RHVNUE9CQUdUZ2ZBV2F5eXE2OUU5anlzdUMxOFlKWE5SWkFEX2taVV9LZ0taS0ZzejhiSTRjMmJIdUVZZXNCMERFZk4?oc=5)
 - **2026-12-21** — Substack — [AT&T, Lockheed, GE, and More: The Companies That Handed Pensions to Athene and What Happens If Athene Fails? Is Your Employer on the List?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1OMzJjMlc1NVVoOFVmVWY4eDA0Q3ItMVpQbHB6UjJRRFdaZDZXMHpYV3JWSUNzdkdiRjlKWEZjYnZjUl9ubmgxaVhKdk1wOEZnOVh0ZHRrMlBoTWxmY2ZKb012amxJcFpmX2hJQ3IyUXZZVkQzVFJLQVlrYVgwdw?oc=5)
-- **2026-12-18** — Yahoo! Finance Canada — [Athene Holding Ltd. (ATH-PD) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fSVhHeUp1OU5LMWxmZUNHQ25CZWJnM1ZiLUNuQ3luZXFlYk91U0dXaFMyUlViSFZUVVNfSEx2NjFoQjE4d1JSN3laQ3ZQa2Vkd21pWA?oc=5)
+
+## Global Atlantic
+
+- **2027-01-01** — yespress.io — [Global Atlantic - Retirement Insurance and Reinsurance](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jeWR3dTJwMzRjeE5Qek1iTFVWamtzSlMzT1FLSUxyQzgzS0lJZzZONkd3cmxTWk40ZjhpMFhSYW1EenRZZEVRV3NMUQ?oc=5)
 
 ## Monument Re
 
@@ -62,13 +65,12 @@ Generated Fri 01 Jan 2027, 13:28 AST
 - **2026-12-24** — kalkine.ca — [Bond Out, Loan In: Sagicor Financial (TSX:SFC) Retires Senior Notes Ahead of Schedule](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjUxNFJjU1FoNWlYUGVEbHpDT1VhcGxOUl85SW04YjU0NEd2dW1BWG42VDdtSWI4YmhpRG9mSGJTaG4tTHN1ZUtKd2plUTdFQzhZdlBOZENqNE9xVHNxTzkwYkdoWjVDSFFvVDBSZ20wTktrblJsdVJRTGstZFVpRWNRbmlKd1JYUkhLTzdOREw3SG5hbVlIaEN5QU9heVlmUnNVeWNVTFVkLU56Q1V0TE1XTHg?oc=5)
 - **2026-12-22** — TradingView — [Sagicor Financial Co. Ltd. Class A Market Cap – TSX:SFC](https://news.google.com/rss/articles/CBMidEFVX3lxTE1lTmZjSUt0U1l6RmhwTWw3WVVwWHVaa0wxTFBKTU1UbnhwOFlDLTk4bVc1Y0NaSE5KUHpydnUxeU5OM1NIMVhnQkRfZlpRUXR0WWhrYWttWEZZdHFzS3llTkNBNUNBN3NlOVZnT2ZrWHRjVVRM?oc=5)
 - **2026-12-21** — kalkine.ca — [Sagicor Financial Company Ltd. (TSX:SFC) Completes Redemption of US$550 Million Senior Notes Due 2028](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmllMmowbkVNTnFMZjNLcnJLblNMVXVOaGlIS080V0pyY0xrZ01TbXdMYThIUnNoMlBtdnBfWk5id2RXOFJmMUlGaDZUc3d2ak9McFpEOGQ3NnpKaFJadTdLUjIyWVBhVk1sWE44UTdGeEZCWm5PckVWMnJicllab3h3MFlNSEs3a3FQSFBKODRzckFfTGNDQlNjd0Y3dmZsSHRFMUhoWm1ZQXZqc0hOTFQ3MXNDUDNYM0l5Yi1FN1dXUmNUWF9pLVlB?oc=5)
-- **2026-12-18** — Yahoo Finance — [Sagicor Financial Completes Redemption of its US$550 Million 5.300% Senior Notes due 2028](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTg1QU9DTE52bmtaTnNIbEFaOGR0UDR1WC1RQ2JqWEFqWW9oYWhJVzFibW4tTTE2U1MzeVhVbzZUaXhuNC1KenVCTVcwRFppUGtoczJRTGhuaXRvYk55YlhVXzZKTEpza1ZKUEFrTWhYV0xiNk5nM0dlbVgtZzdvM0tCU3F2ZnBIWTZ0aEtCLUliMnhDQWw0X2FjdUJXM2k5aThRTFpod3dGdw?oc=5)
 
 ## Catalina
 
 - **2026-12-23** — Yahoo Finance — [Catalina Ford Joins Cahill as Corporate Partner](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEVnTWZXNVh5S2hqRl9ObklYVzg4am1BTEtTaEpKenFuWGw5VFk2a0hJTi1JTTJGRTJnM2NKVVJEbmZEM191SmRwSldLVjRfNFJmTnR4ekduUHZLR0FzOTdzSWk5OGhJcVFMVWdVT0x5eDNmaDVyUS1qYWh3QjU2V2NsUnlXamg0MVdYSUJsSTlwaXg2TlB2OTdGV1JINWtzRHBj?oc=5)
 
-_No news in the window: Global Atlantic, Wilton Re, Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
+_No news in the window: Wilton Re, Fortitude Re, Resolution Re, Somerset Re, Martello Re, Prismic Re, Aspida, Kuvare_
 
 ---
 

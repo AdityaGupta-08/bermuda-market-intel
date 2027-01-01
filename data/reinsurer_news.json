@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:28:29Z",
+  "updated": "2027-01-01T23:41:18Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Google News: Global Atlantic",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Google News: Sagicor",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -112,6 +112,18 @@
     }
   ],
   "items": [
+    {
+      "id": "1e6f7e637fa9",
+      "title": "Global Atlantic - Retirement Insurance and Reinsurance",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jeWR3dTJwMzRjeE5Qek1iTFVWamtzSlMzT1FLSUxyQzgzS0lJZzZONkd3cmxTWk40ZjhpMFhSYW1EenRZZEVRV3NMUQ?oc=5",
+      "source": "yespress.io",
+      "feed": "Google News: Global Atlantic",
+      "date": "2027-01-01T23:11:35Z",
+      "summary": "",
+      "companies": [
+        "Global Atlantic"
+      ]
+    },
     {
       "id": "aa240926a904",
       "title": "Venerable and Guardian Complete Transition of Assets to Venerable\u2019s Investment Advisory Platform",
@@ -430,7 +442,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FxSVVEZ3FqSVgzLTMwRGw5VUtWYkwxYUJKTWZudDAzSzZpd2RqbWNXeEJNbUhEb3AxXzExZVgwei1vaVhheHl3Rk1WUVNaWTVwQkE2XzRlNm1CbnlUUGowV0N0cEhWd1BzVFhVQkgybVdlMWx2Wk5jQUhHaVRjeVRWTlhTYkF4VHZaZGlKNDlLUlNmb3FXTWsxcU1SQTRVUTM4V195Z2pDSG03REVNdGNRSDF1VEsyNU54TmZQQXJRQQ?oc=5",
       "source": "Reinsurance News",
       "feed": "Google News: Monument Re",
-      "date": "2026-12-23T10:01:47Z",
+      "date": "2026-12-23T08:00:00Z",
       "summary": "",
       "companies": [
         "Monument Re"
@@ -1754,30 +1766,6 @@
       "summary": "",
       "companies": [
         "Fortitude Re"
-      ]
-    },
-    {
-      "id": "9f474b781aec",
-      "title": "Venerable Appoints Miles Kaschalk and Charles Schwartz Co-Presidents Effective January 2027",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalB1QVlUeE50ejdOWERLRW5Gd2VyLW9hb1FEWXZRakNXUG9yVXpzMGxnRkN1QVluZk03UTlBdXFMaXJZVWtJU2x6SGRUVVNsUGtYcUhfOVJBemJrMzE5UVJPRzQ4TWJEVDBrejdwTEVGMXFTMkpHaDF0MHBiZHFJOWQyLVRub3AzeHFFSzVPOUhWTWNqX20yZjZlNFIyZXMzLWJNNU1VdE50OE9Tel9LaU1ETVIyV1VLUnMtSEtkYzkzYVJVTlhJVGRR?oc=5",
-      "source": "citybiz",
-      "feed": "Google News: Venerable",
-      "date": "2026-11-17T21:21:09Z",
-      "summary": "",
-      "companies": [
-        "Venerable"
-      ]
-    },
-    {
-      "id": "5588bdb923e3",
-      "title": "Is Sagicor Financial (TSX:SFC) Turning Stronger Operating Results Into Sustainable Performance?",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV2J3Nnp3VmdHbjFRN19NcmREYTl3YUwySUdmcTJXM0JhNjZUbjYtU3htZlBJR1FaRTV6bGFIZGZBSHdTMkJhTExUWE90U2ZqS3ZxazRwMnlMS3RGNVFJYnlDeHV5MjJkd1dyYUJKb3Bqa0RrYlIzZzU2X2FkY21JWDkxOXNiT0tDLXpISGNjU1FtSkVqVGgxQ2hrM0xDdVB4cFc3el85ZjlxeW5ZRFVIUXBuT2FCZVF3eEVrc1BENGxpd0FhUFpGRjBoVl9XOGczR1E?oc=5",
-      "source": "Kalkine Media",
-      "feed": "Google News: Sagicor",
-      "date": "2026-11-17T21:09:00Z",
-      "summary": "",
-      "companies": [
-        "Sagicor"
       ]
     }
   ]

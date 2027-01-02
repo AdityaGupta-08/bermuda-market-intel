@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:41:15Z",
+  "updated": "2027-01-02T06:20:13Z",
   "topics": [
     "Insurance AM",
     "Private Credit",
@@ -10,11 +10,11 @@
     {
       "id": "6bbd7820a14b",
       "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "source": "Belleville News-Democrat",
-      "date": "2026-12-31T12:22:07Z",
+      "source": "Reuters",
+      "date": "2026-12-31T12:23:24Z",
       "topic": "Rates & Macro",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tZW4wV0xmS1l6RGkwTnNzOGpnMFRQSXlZcFpwYkxPWEhYWHJVNVZEUDR1OFFyZHl4OVR3WW9Nem1YTy1YZ0VidC1Dc1B0ZS1acmVFMFhicHdTNDhVd1VET1JhdW1DS2VXM0xHdmRneFVTMG5oNThR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
       "isNew": false
     },
     {
@@ -25,6 +25,16 @@
       "topic": "Insurance AM",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON05uZ3EtS1lGR012Umh1R1M1RG1GdWdxWHBHaUVaOVJ0Sl9DTWQtWGJNei1BOTlWamtKdWJjVHRYUWJYamFCamN6cHpGZDFnMVRoSHR4VzBoS3VmTzctRkNaOUJ4N2dCUWRBajJvSldfRkRpRmp4a0o1WWZGb2JaRHZzdEY3T1ZZdFBpeWpRa3dQT0FTd3ZJTmh4OGwtcnZBT19jWWxFZWZOUUVyVmZXM0QxTQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "85b33990d780",
+      "title": "Nippon Life Global Investors Americas",
+      "source": "yespress.io",
+      "date": "2026-12-31T08:00:00Z",
+      "topic": "Insurance AM",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xbEdHNUpmSW9kcUZEeXVPa2k5RXZmY1ZfRVMwaUdlc092WllQQkVDYU1qdDJUUkFzTUhHYzBhWHBtS1FHZnlDNHNSako4Y1dmZzZacUNfR3NTbTRNdFFQM2V0VG5rMWp2?oc=5",
       "isNew": false
     },
     {
@@ -115,6 +125,16 @@
       "topic": "Private Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQUJJelFsS1daN1lZVnl0b1lxdXlIM1cyUW1FUVh3aGtwUDlkSkhTYkxGeGQwYk1FWkRwb0VjSjFaM2dVQnRBeDgxQmFiMWlFWWk5Wl9OdGYxby1rN0UxY0Z6VEJqUEVvUDV0SWxKRkltdUxPYThudUt2MmtpMG41Q09HTHZ6OVBNQks5aUtHRXhXeWxZUDFlN2RlOEczcFdMdDhHZDZVMlAzREpkLXRUNFBfUQ?oc=5",
+      "isNew": false
+    },
+    {
+      "id": "b88cf58226e7",
+      "title": "China's central bank warns bond investors as yields sit near record lows",
+      "source": "Startup Fortune",
+      "date": "2026-12-27T00:19:20Z",
+      "topic": "Rates & Macro",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0o3MmFfNlpEN1BhMnI4S2xmX2d3YXNMMlRwODFZQ1RFLUJuOEt6b2NaajhOMUNDTXI4dEJOTEN2QmJCRWVfNzR5bjQxbmFzNVNKS19HLTA4U0sxMDh4TmU2dndvbVhvVmlMalpZU1Vya2wyeFF5SDVfNDRBT25sR3hFV2JjUUZHSGpiZGtyZnZiSVZpWjFjZzl4M014R0NZ?oc=5",
       "isNew": false
     },
     {
@@ -285,26 +305,6 @@
       "topic": "Structured Credit",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR2pjTHpaMkpadW5iUGF1Tkhkd2laRnlxNkhGWWV0cnE2LUplYjg0QUtXdkVLRC0tZ0duN3ppQ09lU1VNZDN2V3I3MVN5NEtfTVF0ZGNBMzBNbDNHalV6N1M1VEMzaGZRM0h5NWdFV24ydVdEMmtFTVQ2RXZVdlNyLXNSU2s4YU1sTnpqUWs2a2I0ZEU5RGFfcTYwMEhGcno5UTd1bDJBQTBGVkl3SHNuZXBDT3V4Z21qeFlad2hPd3hkbnRiSV93V3VjQzE3dGJUVlZNb1JDdEVQeElrdWd6Q3VnNTdmb1NBaU5vTVlaUjBTdndLUGtHZ1NRUnphQnhJWE9oa1NEZHJYa01qN0NCUjI0dEVKSkZU?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "587129fd058b",
-      "title": "What\u2019s happening this week in economics?",
-      "source": "Deloitte",
-      "date": "2026-12-22T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-      "isNew": false
-    },
-    {
-      "id": "9a11982eb828",
-      "title": "High inflation shifts balance in global markets toward bonds",
-      "source": "Anadolu Ajans\u0131",
-      "date": "2026-12-22T08:00:00Z",
-      "topic": "Rates & Macro",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUJJclAwYkd1ckQzTGNqUWQzVE5FX0FpenNob013U3RLcC1ROS1LZlg2bjljYTRCbVBXcjVEcGlMeDU1UXoyUldGSS1SYWZEV01fdGpVN2JCU19tZjEtbjlFcFI4aVpYTUE4TTNQRnZQOHF6b1NqOE1zMnZFMkxidHVzdHI0cXdxeENFWVBjRmdZRklMMFhQa1pNUEQ0bS1FQ3pv?oc=5",
       "isNew": false
     }
   ]

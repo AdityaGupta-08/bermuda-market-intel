@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "Investing.com / TradingEconomics / FRED / cache",
   "url": "https://www.investing.com/rates-bonds/india-government-bonds",
   "tenors": [
@@ -14,6 +14,17 @@
     "30Y"
   ],
   "yields": [
+    6.74,
+    6.97,
+    7.04,
+    7.21,
+    7.31,
+    7.33,
+    7.4425,
+    7.555,
+    7.78
+  ],
+  "prior_yields": [
     6.8,
     6.88,
     7.04,
@@ -24,27 +35,16 @@
     7.555,
     7.78
   ],
-  "prior_yields": [
-    6.758,
-    6.87,
-    6.989,
-    7.192,
-    7.28,
-    7.303,
-    7.48,
-    7.5693,
-    7.748
-  ],
-  "prior_date": "2026-12-31",
+  "prior_date": "2027-01-01",
   "prior_1m_yields": [
     6.833,
-    6.914,
+    6.918,
     7.018,
-    7.186,
-    7.298,
+    7.192,
+    7.297,
     7.313,
-    7.425,
-    7.55,
+    7.4425,
+    7.565,
     7.798
   ],
   "prior_1m_date": "",
@@ -59,13 +59,13 @@
     7.445,
     7.68
   ],
-  "prior_3m_date": "2026-10-02",
+  "prior_3m_date": "2026-10-03",
   "year_ago_yields": [
     5.637,
-    5.786,
+    5.79,
     6.07,
-    6.335,
-    6.579,
+    6.341,
+    6.578,
     6.604,
     null,
     null,
@@ -85,5 +85,5 @@
   "cached": [],
   "held": {},
   "note": "FBIL latest first, then Investing/TE/FRED, then local history / cache. India 3M curve is exact once local history accumulates.",
-  "_fetched": "2027-01-01T23:39:45.976025Z"
+  "_fetched": "2027-01-02T06:18:51.594466Z"
 }

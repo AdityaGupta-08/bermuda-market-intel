@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:41:18Z",
+  "updated": "2027-01-02T06:20:16Z",
   "lookback_days": 14,
   "feeds": [
     {
@@ -53,7 +53,7 @@
     {
       "name": "Google News: Monument Re",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -1751,18 +1751,6 @@
       "source": "Wisevoter",
       "feed": "Google News: Fortitude Re",
       "date": "2026-11-18T08:00:00Z",
-      "summary": "",
-      "companies": [
-        "Fortitude Re"
-      ]
-    },
-    {
-      "id": "bd8df5e7ecc7",
-      "title": "Fortitude Re ratings affirmed by Fitch with stable outlook",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFdNd1liMkMwTVhvekdoM0l5NmhkYUVPakxiT0tBVGgwc0FPekJMbGxMcE14T0R5UVN6Q1JYSjdjUEFaSnBacUcwQVM3b1BSbUhyZ3lPbm1mVGZfZGhneVQwa0VSLTFsbTJldTBIODZSLXpDQUZOa09DUDlTTjVlM2xFOTJxWDdWUVJzSk1ETl8?oc=5",
-      "source": "Traders Union",
-      "feed": "Google News: Fortitude Re",
-      "date": "2026-11-18T00:19:27Z",
       "summary": "",
       "companies": [
         "Fortitude Re"

@@ -1,12 +1,12 @@
 # Reinsurer News Monitor
 
-Bermuda life & annuity watchlist — last 14 days — 37 items
-Generated Fri 01 Jan 2027, 19:41 AST
+Bermuda life & annuity watchlist — last 14 days — 36 items
+Generated Sat 02 Jan 2027, 02:20 AST
 
 ## Feed status
 
 - ✅ **Artemis.bm** — 10 items
-- ✅ **Google News (16 of 16 companies)** — 34 items
+- ✅ **Google News (16 of 16 companies)** — 35 items
 - ✅ **Reinsurance News** — 10 items
 
 ## Athene
@@ -43,7 +43,6 @@ Generated Fri 01 Jan 2027, 19:41 AST
 - **2027-01-01** — The National Law Review — [Venerable and Guardian Complete Transition of Assets to Venerable’s Investment Advisory Platform](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkg5Z0U5Ykc4bFBzd3VrcGFFaXQtTEVUTVlMWmZLNWpXMFlqUEhQTENoNEtjeWhheXFBbXdzMkc3TWJ5MExxRDJ6WWxYUk8yMXEyNkh2amNRMXBFczdnVVpxa190cXhJbjBtMF9TSTBrRXNGOGQxaXhvelJBT3pmeDVDNkpUNUQ0NjUzVDBicWxJUXY3ZHVsSk85RWZkWWg1ZWZLWHU4Mk01dVRlLXFZeg?oc=5)
 - **2026-12-25** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable Emerging Markets Equity Fund (VVDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5RFdRdUwzVjdIa0dTR0QzckdGaWlJMy13cGJPYXJrZnpiZzFNNnhwUlRLYmFUMFdjVkxmdWV5NDJVaE5KejczbWd1YTVWdDhyOVN1TUpkMVVfa05pYlRRY0k2SQ?oc=5)
 - **2026-12-23** — Yahoo Finance — [VVLVX Interactive Stock Chart | Venerable Variable Insurance Trust - Venerable Large Cap Index Fund Stock](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XdVpQRjNNQWFoemZoWDJBNEJvTU9BeU4xMVpjcU1UMjY2ejU5WUhUVDBmenI2Rzg4RU1mU3JkQVM0alBFUWdoeDc2MFhEbGM?oc=5)
-- **2026-12-18** — Yahoo Finance UK — [Venerable Variable Insurance Trust - Venerable World Appreciation Allocation Fund (VEDVX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUEdrUVNMNy1vOHJ5a3I1NmRpZWllZC01MVRUNTliZFVDNEFkTUkzeDlPcGltcGRWcjF0UDVMRWotanJIX3czRHZQZmZEVUFrUXpqaVhMSWVBZ1pvWHBVY2ZzRQ?oc=5)
 
 ## RGA
 
